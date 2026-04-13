@@ -1,0 +1,658 @@
+{
+  "tables": [
+    {
+      "name": "sources",
+      "description": "Every source the Scout agent finds. One row per source. The bibliographic record.",
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Primary key, auto-generated"
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Full title of the work"
+        },
+        {
+          "name": "authors",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "Array of author names"
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "required": false,
+          "notes": "Publication year"
+        },
+        {
+          "name": "source_type",
+          "type": "ENUM",
+          "required": true,
+          "notes": "peer_reviewed | clinical_study | systematic_review | meta_analysis | book | practitioner_article | conference_paper | grey_literature | lived_experience"
+        },
+        {
+          "name": "publication_venue",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Journal, conference, publisher, website"
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "required": false,
+          "notes": "DOI if available \u2014 enables deduplication"
+        },
+        {
+          "name": "url",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Stable URL or archive link"
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Original abstract, not paraphrased"
+        },
+        {
+          "name": "full_text_available",
+          "type": "BOOLEAN",
+          "required": true,
+          "notes": "Whether full text has been retrieved"
+        },
+        {
+          "name": "full_text_path",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Local file path or storage reference"
+        },
+        {
+          "name": "evidence_tier",
+          "type": "ENUM",
+          "required": true,
+          "notes": "1_meta_analysis | 2_systematic_review | 3_rct | 4_cohort_study | 5_case_study | 6_expert_opinion | 7_practitioner | 8_lived_experience \u2014 based on Oxford EBM hierarchy"
+        },
+        {
+          "name": "sample_size",
+          "type": "INTEGER",
+          "required": false,
+          "notes": "Number of participants if applicable"
+        },
+        {
+          "name": "population_type",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "e.g. adults_adhd, children_adhd, women_adhd, combined_type, inattentive_type, neurotypical_control"
+        },
+        {
+          "name": "geography",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "Countries/regions of study population"
+        },
+        {
+          "name": "domain",
+          "type": "ENUM[]",
+          "required": true,
+          "notes": "neuroscience | clinical_psychology | ux_design | education | workplace | relationships | technology | philosophy"
+        },
+        {
+          "name": "design_relevance_score",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "1\u201310: how relevant is this source to Lif3 design decisions specifically. Set by Scout, reviewed by Critic."
+        },
+        {
+          "name": "credibility_score",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "1\u201310: methodological quality and source authority. Critic assigns."
+        },
+        {
+          "name": "recency_flag",
+          "type": "ENUM",
+          "required": true,
+          "notes": "current (2020+) | recent (2015\u20132019) | foundational (pre-2015, still cited) | outdated"
+        },
+        {
+          "name": "limitations_noted",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Known methodological weaknesses, population limitations, or conflicts of interest"
+        },
+        {
+          "name": "scout_agent_id",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Which agent instance found this source"
+        },
+        {
+          "name": "critic_reviewed",
+          "type": "BOOLEAN",
+          "required": true,
+          "notes": "Has the Critic agent reviewed this source?"
+        },
+        {
+          "name": "critic_notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Critic's assessment of quality and limitations"
+        },
+        {
+          "name": "status",
+          "type": "ENUM",
+          "required": true,
+          "notes": "discovered | retrieved | reviewed | approved | rejected | superseded"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": "Auto-generated"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": "Auto-generated"
+        },
+        {
+          "name": "notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Free-text agent or human notes on the source"
+        }
+      ]
+    },
+    {
+      "name": "attributes",
+      "description": "Reference table. The 59 ADHD attributes (and any added over time). Stable IDs used across all tables.",
+      "columns": [
+        {
+          "name": "attribute_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Primary key"
+        },
+        {
+          "name": "name",
+          "type": "TEXT",
+          "required": true,
+          "notes": "e.g. 'Working Memory Deficit'"
+        },
+        {
+          "name": "category",
+          "type": "ENUM",
+          "required": true,
+          "notes": "cognitive_challenge | cognitive_strength | emotional_challenge | impact_on_others | physical_environmental | burnout_systemic"
+        },
+        {
+          "name": "who_affected",
+          "type": "ENUM",
+          "required": true,
+          "notes": "primary_user | people_around | both"
+        },
+        {
+          "name": "lif3_relevance_score",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "1\u201310, from initial attribute scoring exercise"
+        },
+        {
+          "name": "description",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Plain language description of the attribute"
+        },
+        {
+          "name": "neurological_mechanism",
+          "type": "TEXT",
+          "required": false,
+          "notes": "What is happening in the brain \u2014 populated as research accumulates"
+        },
+        {
+          "name": "design_implication_summary",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Current working design implication \u2014 updated as findings accumulate"
+        },
+        {
+          "name": "finding_count",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "Computed: number of approved findings linked to this attribute"
+        },
+        {
+          "name": "source_count",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "Computed: number of approved sources covering this attribute"
+        },
+        {
+          "name": "research_confidence",
+          "type": "ENUM",
+          "required": true,
+          "notes": "insufficient | emerging | moderate | strong | consensus \u2014 updated by Connector agent after each synthesis run"
+        },
+        {
+          "name": "last_synthesised_at",
+          "type": "TIMESTAMP",
+          "required": false,
+          "notes": "When the Connector last ran synthesis on this attribute's findings"
+        },
+        {
+          "name": "open_questions",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "Outstanding research questions identified by the Critic"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "description": "Discrete, extractable research findings from approved sources. One row per distinct claim. The intellectual core of the database.",
+      "columns": [
+        {
+          "name": "finding_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Primary key"
+        },
+        {
+          "name": "source_id",
+          "type": "UUID (FK \u2192 sources)",
+          "required": true,
+          "notes": "The source this finding comes from"
+        },
+        {
+          "name": "finding_type",
+          "type": "ENUM",
+          "required": true,
+          "notes": "mechanism | prevalence_statistic | effect_size | design_principle | failure_pattern | strength_signal | comorbidity | intervention_outcome | practitioner_observation"
+        },
+        {
+          "name": "claim",
+          "type": "TEXT",
+          "required": true,
+          "notes": "The finding stated as a single falsifiable claim. Plain language. No jargon. Max 3 sentences."
+        },
+        {
+          "name": "direct_quote",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Verbatim quote from the source supporting this finding. With page/section reference."
+        },
+        {
+          "name": "page_or_section",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Where in the source this finding appears"
+        },
+        {
+          "name": "population_applicability",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "Which ADHD subpopulations this finding applies to \u2014 may differ from source's overall population"
+        },
+        {
+          "name": "strength_of_evidence",
+          "type": "ENUM",
+          "required": true,
+          "notes": "strong | moderate | preliminary | contested | anecdotal \u2014 the Critic assigns this per-finding, not just per-source"
+        },
+        {
+          "name": "design_implication",
+          "type": "TEXT",
+          "required": false,
+          "notes": "The Translator agent's rendering: 'Because [X], the interface must [Y], measured by [Z]'. Null until Translator runs."
+        },
+        {
+          "name": "design_domain",
+          "type": "ENUM[]",
+          "required": false,
+          "notes": "capture | planning | writing | decision_making | feedback | navigation | onboarding | relationships | focus_management | emotional_regulation | agent_interaction"
+        },
+        {
+          "name": "lif3_relevance_score",
+          "type": "INTEGER",
+          "required": true,
+          "notes": "1\u201310: how directly does this finding drive a design decision in Lif3"
+        },
+        {
+          "name": "novelty_score",
+          "type": "INTEGER",
+          "required": false,
+          "notes": "1\u201310: how much does this finding add beyond what we already know in the database. Critic assigns."
+        },
+        {
+          "name": "contradicts_finding_ids",
+          "type": "UUID[]",
+          "required": false,
+          "notes": "IDs of other findings this one contradicts \u2014 enables tension mapping"
+        },
+        {
+          "name": "supports_finding_ids",
+          "type": "UUID[]",
+          "required": false,
+          "notes": "IDs of other findings this one corroborates \u2014 enables confidence building"
+        },
+        {
+          "name": "specialist_agent_id",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Which specialist agent extracted this finding"
+        },
+        {
+          "name": "extraction_confidence",
+          "type": "ENUM",
+          "required": false,
+          "notes": "high | medium | low — Extractor's confidence in the extraction quality. High=claim clearly maps to type, direct_quote present. Low=ambiguous type, missing quote, or contested. Default: high"
+        },
+        {
+          "name": "critic_reviewed",
+          "type": "BOOLEAN",
+          "required": true,
+          "notes": "Has the Critic reviewed this finding?"
+        },
+        {
+          "name": "critic_notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Critic's challenge or qualification"
+        },
+        {
+          "name": "status",
+          "type": "ENUM",
+          "required": true,
+          "notes": "draft | under_review | approved | contested | superseded | rejected"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Free-text human or agent notes"
+        }
+      ]
+    },
+    {
+      "name": "finding_attributes",
+      "description": "Junction table. Many-to-many between findings and attributes. Each finding may be tagged to multiple attributes; each attribute accumulates many findings.",
+      "columns": [
+        {
+          "name": "finding_id",
+          "type": "UUID (FK \u2192 findings)",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "attribute_id",
+          "type": "UUID (FK \u2192 attributes)",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "relevance_to_attribute",
+          "type": "ENUM",
+          "required": true,
+          "notes": "primary | secondary | tangential \u2014 primary means the finding is centrally about this attribute; tangential means it touches on it"
+        },
+        {
+          "name": "tagged_by",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Agent ID or 'human' \u2014 who made the connection"
+        },
+        {
+          "name": "confidence",
+          "type": "ENUM",
+          "required": true,
+          "notes": "high | medium | low \u2014 how confident the tagger is in this link"
+        },
+        {
+          "name": "notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Why this finding is tagged to this attribute"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "source_attributes",
+      "description": "Junction table. Which ADHD attributes does each source cover? Set by Scout on intake.",
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "UUID (FK \u2192 sources)",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "attribute_id",
+          "type": "UUID (FK \u2192 attributes)",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "coverage_depth",
+          "type": "ENUM",
+          "required": true,
+          "notes": "central_topic | significant_coverage | passing_mention"
+        },
+        {
+          "name": "tagged_by",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Scout agent ID"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "synthesis_runs",
+      "description": "A record of every time the Connector agent ran synthesis across a batch of findings. Enables versioned, auditable synthesis.",
+      "columns": [
+        {
+          "name": "run_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Primary key"
+        },
+        {
+          "name": "triggered_by",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Agent ID or 'human'"
+        },
+        {
+          "name": "attribute_ids_in_scope",
+          "type": "UUID[]",
+          "required": true,
+          "notes": "Which attributes were included in this synthesis run"
+        },
+        {
+          "name": "finding_ids_in_scope",
+          "type": "UUID[]",
+          "required": true,
+          "notes": "Exact snapshot of findings used \u2014 ensures reproducibility"
+        },
+        {
+          "name": "clusters_produced",
+          "type": "JSONB",
+          "required": false,
+          "notes": "Structured cluster map output from the Connector"
+        },
+        {
+          "name": "tensions_identified",
+          "type": "JSONB",
+          "required": false,
+          "notes": "Conflicting design implications surfaced"
+        },
+        {
+          "name": "compound_effects",
+          "type": "JSONB",
+          "required": false,
+          "notes": "Where two attributes together create worse problems than either alone"
+        },
+        {
+          "name": "open_questions_surfaced",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "New research gaps the Connector identified"
+        },
+        {
+          "name": "connector_agent_id",
+          "type": "TEXT",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "name": "adversary_reviewed",
+          "type": "BOOLEAN",
+          "required": true,
+          "notes": "Has the Adversary challenged this synthesis?"
+        },
+        {
+          "name": "adversary_notes",
+          "type": "TEXT",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "name": "human_approved",
+          "type": "BOOLEAN",
+          "required": true,
+          "notes": "Human review gate \u2014 synthesis does not proceed to design phase until approved"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "name": "agent_runs",
+      "description": "Audit log. Every agent action that touches the database is recorded here \u2014 provenance for all records.",
+      "columns": [
+        {
+          "name": "run_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Primary key"
+        },
+        {
+          "name": "agent_id",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Identifier of the agent instance"
+        },
+        {
+          "name": "agent_role",
+          "type": "ENUM",
+          "required": true,
+          "notes": "scout | critic | specialist | connector | translator | adversary | archivist | mirror"
+        },
+        {
+          "name": "action_type",
+          "type": "ENUM",
+          "required": true,
+          "notes": "source_discovered | source_reviewed | finding_extracted | finding_reviewed | synthesis_run | design_implication_generated | tag_applied"
+        },
+        {
+          "name": "target_table",
+          "type": "TEXT",
+          "required": true,
+          "notes": "Which table was written to"
+        },
+        {
+          "name": "target_id",
+          "type": "UUID",
+          "required": true,
+          "notes": "Which record was created or modified"
+        },
+        {
+          "name": "input_summary",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Brief description of what the agent was given"
+        },
+        {
+          "name": "confidence_reported",
+          "type": "INTEGER",
+          "required": false,
+          "notes": "Agent's self-reported confidence 1\u201310 at time of action"
+        },
+        {
+          "name": "uncertainty_flags",
+          "type": "TEXT[]",
+          "required": false,
+          "notes": "Any uncertainty the agent explicitly raised"
+        },
+        {
+          "name": "model_used",
+          "type": "TEXT",
+          "required": false,
+          "notes": "Which LLM model was used for this run"
+        },
+        {
+          "name": "tokens_used",
+          "type": "INTEGER",
+          "required": false,
+          "notes": "For cost and efficiency tracking"
+        },
+        {
+          "name": "duration_ms",
+          "type": "INTEGER",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP",
+          "required": true,
+          "notes": "Immutable \u2014 audit log entries cannot be edited"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+❯ python run_pipeline.py --topic "working memory deficits in ADHD adults"
+INFO Applied comprehensive compatibility patch for Docker client on Python 3.12
+ERROR    Error checking if table exists: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         Multiple connection attempts failed. All failures were:
+         - host: 'localhost', port: 5532, hostaddr: '::1': connection failed: connection to server at "::1", port 5532 failed: could not receive data from server: Connection
+         refused
+         - host: 'localhost', port: 5532, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         (Background on this error at: https://sqlalche.me/e/20/e3q8)
+ERROR    Error checking if table exists: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         Multiple connection attempts failed. All failures were:
+         - host: 'localhost', port: 5532, hostaddr: '::1': connection failed: connection to server at "::1", port 5532 failed: could not receive data from server: Connection
+         refused
+         - host: 'localhost', port: 5532, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         (Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Running pipeline: 'working memory deficits in ADHD adults' (max_sources=10)
+
+INFO Found Docker socket at /Users/peteargent/.docker/run/docker.sock
+INFO Successfully connected to Docker daemon
+[Stage 1] Scout starting — searching for up to 10 sources on: 'working memory deficits in ADHD adults'
+[Scout]   Searching for source 1/10...
+[Scout]   ✓ Found: Working memory deficits in adults with ADHD: is there evidence for subtype diffe
+[Scout]   Searching for source 2/10...
+[Scout]   ✓ Found: Working memory related functional connectivity in adult ADHD and its amenability
+[Scout]   Searching for source 3/10...
+WARNING  Could not run function search_arxiv_and_return_articles(num_articles=5, query=working memory ADHD adults executive function)
+ERROR    Page request resulted in HTTP 429
+         (https://export.arxiv.org/api/query?search_query=working+memory+ADHD+adults+executive+function&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=10
+         0)
+         Traceback (most recent call last):
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 695, in _parse_feed
+             return self.__try_parse_feed(url, first_page=first_page, try_index=_try_index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 732, in __try_parse_feed
+             raise HTTPError(url, try_index, resp.status_code)
+         arxiv.HTTPError: Page request resulted in HTTP 429
+         (https://export.arxiv.org/api/query?search_query=working+memory+ADHD+adults+executive+function&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=10
+         0)
+
+         During handling of the above exception, another exception occurred:
+
+         Traceback (most recent call last):
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 695, in _parse_feed
+             return self.__try_parse_feed(url, first_page=first_page, try_index=_try_index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 732, in __try_parse_feed
+             raise HTTPError(url, try_index, resp.status_code)
+         arxiv.HTTPError: Page request resulted in HTTP 429
+         (https://export.arxiv.org/api/query?search_query=working+memory+ADHD+adults+executive+function&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=10
+         0)
+
+         During handling of the above exception, another exception occurred:
+
+         Traceback (most recent call last):
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 695, in _parse_feed
+             return self.__try_parse_feed(url, first_page=first_page, try_index=_try_index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 732, in __try_parse_feed
+             raise HTTPError(url, try_index, resp.status_code)
+         arxiv.HTTPError: Page request resulted in HTTP 429
+         (https://export.arxiv.org/api/query?search_query=working+memory+ADHD+adults+executive+function&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=10
+         0)
+
+         During handling of the above exception, another exception occurred:
+
+         Traceback (most recent call last):
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/agno/tools/function.py", line 1045, in execute
+             result = self.function.entrypoint(**entrypoint_args, **self.arguments)  # type: ignore
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/pydantic/_internal/_validate_call.py", line 39, in wrapper_function
+             return wrapper(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/pydantic/_internal/_validate_call.py", line 136, in __call__
+             res = self.__pydantic_validator__.validate_python(pydantic_core.ArgsKwargs(args, kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/agno/tools/arxiv.py", line 51, in search_arxiv_and_return_articles
+             for result in self.client.results(
+                           ^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 648, in _results
+             feed = self._parse_feed(page_url, first_page=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 703, in _parse_feed
+             return self._parse_feed(url, first_page=first_page, _try_index=_try_index + 1)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 703, in _parse_feed
+             return self._parse_feed(url, first_page=first_page, _try_index=_try_index + 1)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 703, in _parse_feed
+             return self._parse_feed(url, first_page=first_page, _try_index=_try_index + 1)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 705, in _parse_feed
+             raise err
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 695, in _parse_feed
+             return self.__try_parse_feed(url, first_page=first_page, try_index=_try_index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "/Users/peteargent/ai/adf/.venv/lib/python3.12/site-packages/arxiv/__init__.py", line 732, in __try_parse_feed
+             raise HTTPError(url, try_index, resp.status_code)
+         arxiv.HTTPError: Page request resulted in HTTP 429
+         (https://export.arxiv.org/api/query?search_query=working+memory+ADHD+adults+executive+function&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=10
+         0)
+[Scout]   ✓ Found: Neural Correlates of Working Memory Deficits in Different Adult Outcomes of ADHD
+[Scout]   Searching for source 4/10...
+[Scout]   ✓ Found: Comparison of Two Measures of Working Memory Impairments in 220 Adolescents and
+[Scout]   Searching for source 5/10...
+[Scout]   ✓ Found: Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: A
+[Scout]   Searching for source 6/10...
+[Scout]   ✓ Found: The neural correlations of spatial attention and working memory deficits in adul
+[Scout]   Searching for source 7/10...
+[Scout]   ✓ Found: Working memory and short-term memory deficits in ADHD: A bifactor modeling appro
+[Scout]   Searching for source 8/10...
+[Scout]   ✓ Found: The role of speed in ADHD-related working memory deficits: A time-based resource
+[Scout]   Searching for source 9/10...
+[Scout]   ✓ Found: The neural correlations of spatial attention and working memory deficits in adul
+[Scout]   Searching for source 10/10...
+[Scout]   ✓ Found: Neural processing of working memory in adults with ADHD in a visuospatial change
+[Stage 1] Complete — 10 sources discovered
+
+[Stage 2] Assessing 10 sources (Critic + 8 Specialists in parallel)...
+[Stage 2] Assessing: Working memory deficits in adults with ADHD: is there evidence for sub...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Working memory related functional connectivity in adult ADHD and its a...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Neural Correlates of Working Memory Deficits in Different Adult Outcom...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Comparison of Two Measures of Working Memory Impairments in 220 Adoles...
+WARNING: Specialist Workplace Specialist timed out after 60s
+[Critic]  credibility_score=6 (7 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Attention-deficit/hyperactivity disorder (ADHD) and working memory in ...
+[Critic]  credibility_score=8 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: The neural correlations of spatial attention and working memory defici...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Working memory and short-term memory deficits in ADHD: A bifactor mode...
+[Critic]  credibility_score=6 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: The role of speed in ADHD-related working memory deficits: A time-base...
+[Critic]  credibility_score=6 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: The neural correlations of spatial attention and working memory defici...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Neural processing of working memory in adults with ADHD in a visuospat...
+WARNING: Specialist Philosophy Specialist timed out after 60s
+[Critic]  credibility_score=5 (7 specialist assessments)
+[Gate]    ✓ Approved
+
+[Stage 3] Extracting findings from 10 approved source(s)...
+ERROR    Function query not found
+ERROR    Function query_db not found
+ERROR    Function query not found
+ERROR    Function query_database not found
+ERROR    Function query_database not found
+0:27: execution error: An error of type -10814 has occurred. (-10814)
+ERROR    Function query_sources not found
+[Specialist] Failed to parse FindingRecords: Expecting value: line 1 column 1 (char 0)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 1 column 2 (char 1)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 1 column 1 (char 0)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 3 column 1 (char 2)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 5 column 1 (char 4)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 1 column 1 (char 0)
+[Specialist] Failed to parse FindingRecords: Expecting value: line 3 column 1 (char 2)
+[Stage 3] Complete — 0 findings extracted
+
+[Pipeline] Complete in 2029.6s
+[Pipeline] Approved=10 Rejected=0 Held=0
+============================================================
+Topic:             working memory deficits in ADHD adults
+Runtime:           2029.4s
+Sources discovered:10
+Sources approved:  10
+Sources rejected:  0
+Sources held:      0
+============================================================
+
+Sources:
+
+  [approved    ] credibility=5 — Working memory deficits in adults with ADHD: is there evidence for subtype differences?
+  [approved    ] credibility=5 — Working memory related functional connectivity in adult ADHD and its amenability to training: A randomized controlled trial
+  [approved    ] credibility=5 — Neural Correlates of Working Memory Deficits in Different Adult Outcomes of ADHD: An Event-Related Potential Study
+  [approved    ] credibility=6 — Comparison of Two Measures of Working Memory Impairments in 220 Adolescents and Adults With ADHD
+  [approved    ] credibility=8 — Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: A meta-analytic review
+  [approved    ] credibility=5 — The neural correlations of spatial attention and working memory deficits in adults with ADHD
+  [approved    ] credibility=6 — Working memory and short-term memory deficits in ADHD: A bifactor modeling approach
+  [approved    ] credibility=6 — The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account
+  [approved    ] credibility=5 — The neural correlations of spatial attention and working memory deficits in adults with ADHD
+  [approved    ] credibility=5 — Neural processing of working memory in adults with ADHD in a visuospatial change detection task with distractors
+
+Errors (1):
+  - Stage 3 extraction returned 0 findings
+
+Suggested follow-up topics:
+  • ADHD assessment
+  • diffusion model
+  • neuroimaging
+  • neuropsychological assessment
+  • central executive

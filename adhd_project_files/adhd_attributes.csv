@@ -1,0 +1,60 @@
+Attribute,Category,Who Affected,Relevance Score,Design Implication
+Neurodivergent Burnout,Burnout & Systemic,Both,9,Distinct from occupational burnout; results from chronic masking and environmental mismatch; requires recovery time measured in months.
+Masking Behaviour,Burnout & Systemic,Primary User,9,Consciously hiding symptoms to meet neurotypical expectations; accelerates burnout; 22 lost workdays/year per unmanaged ADHD employee.
+System Collapse Pattern,Burnout & Systemic,Primary User,9,Organisational systems built with novelty energy collapse when novelty fades; requires adherence the user structurally lacks.
+Productivity Variability,Burnout & Systemic,Both,7,Neurodiverse employees can exceed neurotypical peers by up to 140% when well-matched; catastrophically underperform when mismatched (Deloitte).
+Comorbidity Complexity,Burnout & Systemic,Primary User,7,"ADHD co-occurs with anxiety, depression, autism spectrum traits, dyslexia; single-profile design must flex."
+Delayed Diagnosis,Burnout & Systemic,Primary User,6,Many adults undiagnosed until mid-life; years of internalised failure narrative before reframe as neurodivergence.
+Working Memory Deficit,Cognitive Challenge,Primary User,10,"Ideas, decisions, commitments evaporate unless externalised immediately. Core driver of capture-first design."
+Time Blindness,Cognitive Challenge,Primary User,10,No visceral sense of time passing; 20 min and 2 hrs feel identical. Drives Terrain Canvas and temporal anchoring.
+Task Initiation Paralysis,Cognitive Challenge,Primary User,10,Starting low-interest tasks feels neurologically impossible regardless of importance. Drives Daily 3 and single next action.
+Object Permanence for Tasks,Cognitive Challenge,Primary User,9,Out of sight = out of mind. Tasks not visible may as well not exist. Drives active surfacing over passive storage.
+Attention Dysregulation,Cognitive Challenge,Primary User,9,Selective attention — can hyperfocus on interest but cannot sustain on demand. Drives canvas-per-mode design.
+Shiny Object Gravity,Cognitive Challenge,Primary User,9,New stimuli carry dopamine charge making them feel more urgent than existing work. Drives park-and-return mechanic.
+Completion Deficit,Cognitive Challenge,Primary User,9,"Starts prolifically, finishes inconsistently; half-built things accumulate as emotional weight."
+Executive Dysfunction,Cognitive Challenge,Primary User,9,"Broad deficit in planning, prioritising, initiating, sequencing tasks. Underpins most other cognitive challenges."
+Working Memory Under Emotion,Cognitive Challenge,Primary User,8,Emotional states consume working memory capacity; impossible to hold multiple ideas during conflict or stress.
+Chronic Overestimation,Cognitive Challenge,Primary User,8,Consistently believes more will be done tomorrow than is achievable; genuine optimism + real disappointment cycle.
+Planning Aversion,Cognitive Challenge,Primary User,8,"Structured planning feels like a tax on thinking. Planner, Adherence, Organiser are weakest traits."
+Context Switching Cost,Cognitive Challenge,Primary User,8,High cognitive cost to switch between tasks; losing thread when interrupted can derail an entire session.
+Distraction Susceptibility,Cognitive Challenge,Primary User,7,"Environmental noise, notifications, and novel stimuli break focus rapidly and unpredictably."
+Inconsistent Performance,Cognitive Challenge,Primary User,7,"Output quality varies dramatically based on interest, environment, and neurological state — not effort."
+Decision Fatigue Amplification,Cognitive Challenge,Primary User,7,Decisions deplete faster; too many choices create paralysis. Drives opinionated defaults over open optionality.
+Prospective Memory Failure,Cognitive Challenge,Primary User,7,Difficulty remembering to do something at a future time even when the intention is strong.
+Hyperfocus,Cognitive Strength,Primary User,10,"Deep, sustained concentration on tasks of interest; identified as a top ADHD strength linked to better mental health (Univ of Bath, 2025)."
+Divergent Thinking,Cognitive Strength,Primary User,10,"Generates non-obvious connections and ideas rapidly; maps to Curiosity, Innovation, Creativity traits."
+Pattern Recognition,Cognitive Strength,Primary User,9,Systems thinking and cross-domain pattern recognition at speed; Strategic Awareness as a strength.
+Creativity,Cognitive Strength,Primary User,9,"Strongly endorsed ADHD strength; linked to better quality of life when recognised and applied (Univ of Bath, 2025)."
+Mission-Driven Resilience,Cognitive Strength,Primary User,9,"When meaning is alive, persists through setbacks; Bounceback and Mission as high strengths."
+Intuitive Leaps,Cognitive Strength,Primary User,8,Arrives at correct conclusions via non-linear reasoning that is difficult to trace but often right.
+Catalytic Energy,Cognitive Strength,Primary User,8,Brilliant at initiating; moves people and ideas from zero to alive; Catalyst as a top strength.
+Risk Tolerance,Cognitive Strength,Primary User,8,"Correlates with successful entrepreneurship; ADHD traits linked to innovation and crisis response (Tran & Wiklund, 2025)."
+Externalised Thinking,Cognitive Strength,Primary User,8,Verbalising and writing clarifies thinking; Narrator and Explainer as strengths; drives workspace-as-thinking-partner.
+Humour and Spontaneity,Cognitive Strength,Primary User,5,Top endorsed strengths in ADHD population; social glue and rapport builder.
+Rejection Sensitive Dysphoria (RSD),Emotional Challenge,Primary User,10,"Up to 70% of adults with ADHD report intense, disproportionate pain from perceived rejection or criticism. Shame architecture must be eliminated."
+Emotional Dysregulation,Emotional Challenge,Primary User,9,Emotions feel more intense and take longer to resolve due to circuit-level differences. Drives tone design throughout.
+Shame Spiral,Emotional Challenge,Primary User,9,Incomplete work triggers shame that makes starting again harder. 'Ready when you are' vs 'overdue' language.
+Execution Dread,Emotional Challenge,Primary User,8,The gap between vision (energising) and operational tasks (draining) creates avoidance and guilt.
+Idea Grief,Emotional Challenge,Primary User,8,Recurring loss of ideas that felt important before vanishing; creates background anxiety about unrealised potential.
+Perfectionism-Paralysis,Emotional Challenge,Primary User,8,High standards combined with initiation difficulty creates paralysis; nothing is 'good enough to start'.
+Anxiety Comorbidity,Emotional Challenge,Primary User,8,"ADHD adults have significantly greater odds of anxiety diagnosis than neurotypical adults (Nature, 2026)."
+Frustration Intolerance,Emotional Challenge,Primary User,7,Low threshold for frustration; obstacles can trigger disproportionate emotional responses and abandonment.
+Emotional Stickiness,Emotional Challenge,Primary User,7,Rumination — emotional states persist and intrude on unrelated work (hyperfocus on negative feelings).
+Comparison Paralysis,Emotional Challenge,Primary User,7,Seeing others ship while still planning creates acute demoralisation and identity threat.
+Distrust of Own Systems,Emotional Challenge,Primary User,7,Has built and abandoned many organisational systems; deep scepticism that any new tool will be different.
+Depression Comorbidity,Emotional Challenge,Primary User,7,Greater odds of depression diagnosis; often driven by chronic gap between capability and output.
+Accountability Dependency,Impact on Others,Both,9,Body doubling and external accountability are high-efficacy ADHD supports; the 'other' person is instrumental.
+Perceived Unreliability,Impact on Others,People Around Them,8,"Forgetting commitments, being late, disorganisation read as disrespect rather than symptoms; damages trust."
+Emotional Reactivity Spillover,Impact on Others,People Around Them,8,"Emotional dysregulation affects partners, collaborators, and colleagues who absorb unpredictable reactions."
+Professional Trust Erosion,Impact on Others,People Around Them,8,Missed deadlines and inconsistency in workplace erode credibility and opportunity even when output quality is high.
+Masking Exhaustion,Impact on Others,Both,8,"43% of neurodivergent employees experiencing burnout; masking to meet neurotypical expectations accelerates it (SuperFriend, 2025)."
+Communication Interruption,Impact on Others,People Around Them,7,Interrupting or finishing sentences; difficulty maintaining focus in conversations creates friction.
+Inconsistent Availability,Impact on Others,People Around Them,7,"Available and present during hyperfocus, absent and scattered otherwise; confusing pattern for others."
+Partner Burnout,Impact on Others,People Around Them,7,"Research shows higher conflict, depression, and relationship strain in households with ADHD adults."
+Stigma from Disclosure,Impact on Others,Both,7,93% of managers reported concerns after ADHD disclosure; stigma actively prevents support-seeking.
+Under-Diagnosis Burden (Women),Impact on Others,People Around Them,6,"Women with ADHD face systemic barriers and under-diagnosis; affects teams and workplaces disproportionately (Tran & Wiklund, 2025)."
+Energy Dysregulation,Physical/Environmental,Primary User,8,Boom-bust energy cycles; hours of hyperfocus followed by crashes. Drives Focus Reserve design.
+Sensory Sensitivity,Physical/Environmental,Primary User,7,"Noise, light, texture can be dysregulating; drives offline-first, distraction-free modes and calm UI design."
+Sleep Disruption,Physical/Environmental,Primary User,7,ADHD linked to circadian rhythm disruption; worsens all cognitive symptoms and emotional regulation.
+Hunger/Fatigue Blindness,Physical/Environmental,Primary User,6,"Biological triggers (hunger, tiredness) worsen emotional dysregulation but go unnoticed during hyperfocus."
+Movement Needs,Physical/Environmental,Primary User,5,Physical movement can regulate attention; some ADHD individuals need to move to think.

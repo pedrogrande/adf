@@ -1,0 +1,159 @@
+❯ python run_pipeline.py --topic "working memory deficits in ADHD adults"
+INFO Applied comprehensive compatibility patch for Docker client on Python 3.12
+ERROR    Error checking if table exists: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         Multiple connection attempts failed. All failures were:
+         - host: 'localhost', port: 5532, hostaddr: '::1': connection failed: connection to server at "::1", port 5532 failed: could not receive data from server: Connection
+         refused
+         - host: 'localhost', port: 5532, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         (Background on this error at: https://sqlalche.me/e/20/e3q8)
+ERROR    Error checking if table exists: (psycopg.OperationalError) connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         Multiple connection attempts failed. All failures were:
+         - host: 'localhost', port: 5532, hostaddr: '::1': connection failed: connection to server at "::1", port 5532 failed: could not receive data from server: Connection
+         refused
+         - host: 'localhost', port: 5532, hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5532 failed: could not receive data from
+         server: Connection refused
+         (Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+Running pipeline: 'working memory deficits in ADHD adults' (max_sources=10)
+
+INFO Found Docker socket at /Users/peteargent/.docker/run/docker.sock
+INFO Successfully connected to Docker daemon
+[Stage 1] Scout starting — searching for up to 10 sources on: 'working memory deficits in ADHD adults'
+[Scout]   Searching for source 1/10...
+[Scout]   ✓ Found: Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: a
+[Scout]   Searching for source 2/10...
+[Scout]   ✓ Found: Working memory deficits in adults with ADHD: is there evidence for subtype diffe
+[Scout]   Searching for source 3/10...
+[Scout]   ✓ Found: Working memory related functional connectivity in adult ADHD and its amenability
+[Scout]   Searching for source 4/10...
+[Scout]   ✓ Found: Eye Gaze Metrics and Analysis of AOI for Indexing Working Memory towards Predict
+[Scout]   Searching for source 5/10...
+[Scout]   ✓ Found: Gray matter networks associated with attention and working memory deficit in ADH
+[Scout]   Searching for source 6/10...
+[Scout]   ✓ Found: Brain activation deficit in increased-load working memory tasks among adults wit
+[Scout]   Searching for source 7/10...
+[Scout]   ✓ Found: Neural Correlates of Working Memory Deficits in Different Adult Outcomes of ADHD
+[Scout]   Searching for source 8/10...
+[Scout]   ✓ Found: Executive function deficits in attention-deficit/hyperactivity disorder and auti
+[Scout]   Searching for source 9/10...
+[Scout]   ✓ Found: Working memory and short-term memory deficits in ADHD: A bifactor modeling appro
+[Scout]   Searching for source 10/10...
+[Scout]   ✓ Found: The Effects of Working Memory Load on Auditory Distraction in Adults With Attent
+[Stage 1] Complete — 10 sources discovered
+
+[Stage 2] Assessing 10 sources (Critic + 8 Specialists in parallel)...
+[Stage 2] Assessing: Attention-deficit/hyperactivity disorder (ADHD) and working memory in ...
+[Critic]  credibility_score=8 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Working memory deficits in adults with ADHD: is there evidence for sub...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Working memory related functional connectivity in adult ADHD and its a...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Eye Gaze Metrics and Analysis of AOI for Indexing Working Memory towar...
+[Critic]  credibility_score=3 (8 specialist assessments)
+[Gate]    ✗ Rejected (credibility=3)
+[Stage 2] Assessing: Gray matter networks associated with attention and working memory defi...
+[Stage 2] ✗ Error for source sources:kdo8dp8qhu1svqc4qz32: 1 validation error for SpecialistAssessment
+key_insight_preview
+  String should have at most 300 characters [type=string_too_long, input_value='Neuroimaging study ident...t cognitive impairment.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_too_long
+[Stage 2] Assessing: Brain activation deficit in increased-load working memory tasks among ...
+WARNING: Specialist Clinical Psychology Specialist timed out after 60s
+WARNING: Specialist Ux Design Specialist timed out after 60s
+[Critic]  credibility_score=5 (6 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Neural Correlates of Working Memory Deficits in Different Adult Outcom...
+WARNING: Specialist Neuroscience Specialist timed out after 60s
+WARNING: Specialist Clinical Psychology Specialist timed out after 60s
+WARNING: Specialist Philosophy Specialist timed out after 60s
+[Critic]  credibility_score=6 (5 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Executive function deficits in attention-deficit/hyperactivity disorde...
+WARNING: Specialist Education Specialist timed out after 60s
+WARNING: Specialist Workplace Specialist timed out after 60s
+WARNING: Specialist Relationships Specialist timed out after 60s
+WARNING: Specialist Technology Specialist timed out after 60s
+[Critic]  credibility_score=7 (4 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: Working memory and short-term memory deficits in ADHD: A bifactor mode...
+WARNING: Specialist Clinical Psychology Specialist timed out after 60s
+WARNING: Specialist Relationships Specialist timed out after 60s
+[Critic]  credibility_score=6 (6 specialist assessments)
+[Gate]    ✓ Approved
+[Stage 2] Assessing: The Effects of Working Memory Load on Auditory Distraction in Adults W...
+[Critic]  credibility_score=5 (8 specialist assessments)
+[Gate]    ✓ Approved
+
+[Stage 3] Extracting findings from 8 approved source(s)...
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for neuroscience: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for clinical_psychology: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Specialist] DB write failed for ux_design: string indices must be integers, not 'str'
+[Stage 3] Complete — 0 findings extracted
+
+[Pipeline] Complete in 1333.6s
+[Pipeline] Approved=8 Rejected=2 Held=0
+============================================================
+Topic:             working memory deficits in ADHD adults
+Runtime:           1333.5s
+Sources discovered:10
+Sources approved:  8
+Sources rejected:  2
+Sources held:      0
+============================================================
+
+Sources:
+
+  [approved    ] credibility=8 — Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: a meta-analytic review
+  [approved    ] credibility=5 — Working memory deficits in adults with ADHD: is there evidence for subtype differences?
+  [approved    ] credibility=5 — Working memory related functional connectivity in adult ADHD and its amenability to training: A randomized controlled trial
+  [rejected    ] credibility=3 — Eye Gaze Metrics and Analysis of AOI for Indexing Working Memory towards Predicting ADHD
+  [rejected    ] no score — Gray matter networks associated with attention and working memory deficit in ADHD across adolescence and adulthood
+  [approved    ] credibility=5 — Brain activation deficit in increased-load working memory tasks among adults with ADHD using fMRI
+  [approved    ] credibility=6 — Neural Correlates of Working Memory Deficits in Different Adult Outcomes of ADHD: An Event-Related Potential Study
+  [approved    ] credibility=7 — Executive function deficits in attention-deficit/hyperactivity disorder and autism spectrum disorder
+  [approved    ] credibility=6 — Working memory and short-term memory deficits in ADHD: A bifactor modeling approach
+  [approved    ] credibility=5 — The Effects of Working Memory Load on Auditory Distraction in Adults With Attention Deficit Hyperactivity Disorder
+
+Errors (2):
+  - Stage 2 failed for source sources:kdo8dp8qhu1svqc4qz32: 1 validation error for SpecialistAssessment
+key_insight_preview
+  String should have at most 300 characters [type=string_too_long, input_value='Neuroimaging study ident...t cognitive impairment.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_too_long
+  - Stage 3 extraction returned 0 findings
+
+Suggested follow-up topics:
+  • ERP neuroimaging
+  • visual attention metrics
+  • gray matter networks
+  • short-term memory
+  • structural MRI

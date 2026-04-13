@@ -1,0 +1,71 @@
+#V2
+-- =============================================================================
+-- ADHD Research Database Schema
+-- SurrealDB 2.x
+-- Namespace: adhd_research  |  Database: research
+--
+-- Usage:
+--   surreal import --conn ws://localhost:8000 --user root --pass root --     --ns adhd_research --db research adhd_project_files/schema.surql
+-- =============================================================================
+-- -----------------------------------------------------------------------------
+-- sources
+-- Every source the Scout agent finds. One row per source.
+-- -----------------------------------------------------------------------------
+DEFINE TABLE sources SCHEMAFULL;
+DEFINE FIELD title                ON TABLE sources TYPE string;
+DEFINE FIELD authors              ON TABLE sources TYPE option<array<string>>;
+DEFINE FIELD year                 ON TABLE sources TYPE option<int>;
+DEFINE FIELD source_type          ON TABLE sources TYPE string
+INFO FOR DB;
+SELECT count() FROM attributes GROUP ALL;
+-- =============================================================================
+-- ADHD Research Database Schema
+-- SurrealDB 2.x
+-- Namespace: adhd_research  |  Database: research
+--
+-- Usage:
+--   surreal import --conn ws://localhost:8000 --user root --pass root --     --ns adhd_research --db research adhd_project_files/schema.surql
+-- =============================================================================
+-- -----------------------------------------------------------------------------
+-- sources
+-- Every source the Scout agent finds. One row per source.
+-- -----------------------------------------------------------------------------
+DEFINE TABLE sources SCHEMAFULL;
+DEFINE FIELD title                ON TABLE sources TYPE string;
+DEFINE FIELD authors              ON TABLE sources TYPE option<array<string>>;
+DEFINE FIELD year                 ON TABLE sources TYPE option<int>;
+DEFINE FIELD source_type          ON TABLE sources TYPE string
+-- =============================================================================
+-- ADHD Research Database Schema
+-- SurrealDB 2.x
+-- Namespace: adhd_research  |  Database: research
+--
+-- Usage:
+--   surreal import --conn ws://localhost:8000 --user root --pass root --     --ns adhd_research --db research adhd_project_files/schema.surql
+-- =============================================================================
+-- -----------------------------------------------------------------------------
+-- sources
+-- Every source the Scout agent finds. One row per source.
+-- -----------------------------------------------------------------------------
+DEFINE TABLE sources SCHEMAFULL;
+DEFINE FIELD title                ON TABLE sources TYPE string;
+DEFINE FIELD authors              ON TABLE sources TYPE option<array<string>>;
+DEFINE FIELD year                 ON TABLE sources TYPE option<int>;
+DEFINE FIELD source_type          ON TABLE sources TYPE string
+-- =============================================================================
+-- ADHD Research Database Schema
+-- SurrealDB 2.x
+-- Namespace: adhd_research  |  Database: research
+--
+-- Usage:
+--   surreal import --conn ws://localhost:8000 --user root --pass root --     --ns adhd_research --db research adhd_project_files/schema.surql
+-- =============================================================================
+-- -----------------------------------------------------------------------------
+-- sources
+-- Every source the Scout agent finds. One row per source.
+-- -----------------------------------------------------------------------------
+DEFINE TABLE sources SCHEMAFULL;
+DEFINE FIELD title                ON TABLE sources TYPE string;
+DEFINE FIELD authors              ON TABLE sources TYPE option<array<string>>;
+DEFINE FIELD year                 ON TABLE sources TYPE option<int>;
+DEFINE FIELD source_type          ON TABLE sources TYPE string

@@ -1,0 +1,62 @@
+[
+	{
+		"id": "p01",
+		"complexity": "high",
+		"problem": "How should an autonomous context management system handle a context card that conflicts with a newer policy?"
+	},
+	{
+		"id": "p02",
+		"complexity": "high",
+		"problem": "What should happen when two caste agents produce contradictory outputs?"
+	},
+	{
+		"id": "p03",
+		"complexity": "high",
+		"problem": "Design the retirement criteria for a pattern in the pattern library."
+	},
+	{
+		"id": "p04",
+		"complexity": "medium",
+		"problem": "How should an agent signal it has exceeded its context window?"
+	},
+	{
+		"id": "p05",
+		"complexity": "medium",
+		"problem": "What is the right quorum threshold for pattern crystallisation?"
+	},
+	{
+		"id": "p06",
+		"complexity": "high",
+		"problem": "Should the integrative agent be allowed to reject all caste outputs?"
+	},
+	{
+		"id": "p07",
+		"complexity": "high",
+		"problem": "How do we prevent approval fatigue in human-in-the-loop gates?"
+	},
+	{
+		"id": "p08",
+		"complexity": "medium",
+		"problem": "What is the minimum proof template for a low-stakes task?"
+	},
+	{
+		"id": "p09",
+		"complexity": "medium",
+		"problem": "What does 'done' mean for a context curation agent?"
+	},
+	{
+		"id": "p10",
+		"complexity": "low",
+		"problem": "How should agent caste assignments be stored in the ontology?"
+	},
+	{
+		"id": "p11",
+		"complexity": "low",
+		"problem": "What is the best data format for an audit log entry?"
+	},
+	{
+		"id": "p12",
+		"complexity": "high",
+		"problem": "What should a cold-start onboarding flow for a new autonomous context management system user look like?"
+	}
+]
