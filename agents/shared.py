@@ -3,6 +3,8 @@ Shared resources (DB, vector store, knowledge base) used across agents.
 Import from here to avoid creating duplicate connections.
 """
 
+import os
+
 from agno.db.postgres import PostgresDb
 from agno.knowledge.embedder.ollama import OllamaEmbedder
 from agno.knowledge.knowledge import Knowledge
@@ -10,7 +12,10 @@ from agno.vectordb.pgvector import PgVector
 
 from agents.research.db import make_session_db, make_surreal_mcp
 
-# Database connection
+# Database connection — Supabase (session pooler)
+# Agno uses SQLAlchemy format: postgresql+psycopg://
+# Supabase pooler format: postgresql://postgres.REF:PASS@aws-1-REGION.pooler.supabase.com:5432/postgres
+# DB_URL = os.environ.get("SUPABASE_DB_URL")
 DB_URL = "postgresql+psycopg://ai:ai@localhost:5532/ai"
 
 # Postgres-backed memory store — may be None if PostgreSQL is not available

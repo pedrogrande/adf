@@ -1,5 +1,5 @@
 from agno.agent import Agent
-from agno.models.anthropic import Claude
+from agno.models.ollama import Ollama
 from agno.tools.hackernews import HackerNewsTools
 
 from agents.shared import db
@@ -8,7 +8,7 @@ from tools.typedb_tools import TypeDBTools
 web_research_agent = Agent(
     id="web-research-agent",
     name="Web Research Agent",
-    model=Claude(id="claude-sonnet-4-5"),
+    model=Ollama(id="glm-5.1:cloud"),
     db=db,
     tools=[
         HackerNewsTools(),

@@ -6,6 +6,10 @@ Components defined here become available when composing agents, teams, and
 workflows in the control plane.
 """
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 import os
 
 from agno.models.ollama import Ollama
@@ -26,18 +30,12 @@ from agno.tools.webtools import WebTools
 
 from agents.shared import knowledge, postgres_db, vector_db
 
-_agno_docs_tools = MCPTools(
-    url="https://docs.agno.com/mcp", transport="streamable-http"
-)
-_agno_docs_tools.name = "agno-docs"
+mcp_tools = MCPTools(transport="streamable-http", url="https://docs.agno.com/mcp")
 
-_agno_adf_tools = MCPTools(url="http://localhost:7777/mcp", transport="streamable-http")
-_agno_adf_tools.name = "agno-adf"
 
 _tools = [
     # MCP servers
-    _agno_docs_tools,
-    _agno_adf_tools,
+    mcp_tools,
     # Search & research
     ExaTools(),
     ArxivTools(),
@@ -56,11 +54,6 @@ _tools = [
     SleepTools(),
 ]
 
-# LinkupTools requires LINKUP_API_KEY at init time; only register if key is set
-if os.getenv("LINKUP_API_KEY"):
-    from agno.tools.linkup import LinkupTools
-
-    _tools.append(LinkupTools())
 
 registry = Registry(
     name="ADF Registry",

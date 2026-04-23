@@ -1,9 +1,13 @@
 """Run all migrations in agentia/db/migrations/ in order."""
 
+import os
 import pathlib
 import psycopg
 
-DB_DSN = "postgresql://ai:ai@localhost:5532/ai"
+DB_DSN = os.environ.get(
+    "SUPABASE_DB_URL",
+    "postgresql://postgres.hlydtvtkscdbjrcjekdn:KttqF8qCVUxWqPPa@aws-1-ap-northeast-1.pooler.supabase.com:5432/postgres",
+)
 MIGRATIONS_DIR = pathlib.Path(__file__).parent / "db" / "migrations"
 
 
