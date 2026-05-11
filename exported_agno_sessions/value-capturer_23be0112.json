@@ -1,0 +1,120 @@
+{
+  "session_id": "23be0112-8d7e-4806-bf9d-b60811612a30",
+  "session_type": "agent",
+  "agent_id": "value-capturer",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 1247,
+            "total_tokens": 1446,
+            "output_tokens": 199,
+            "provider_metrics": {
+              "total_duration": 3332876454
+            }
+          }
+        ]
+      },
+      "input_tokens": 1247,
+      "total_tokens": 1446,
+      "output_tokens": 199
+    }
+  },
+  "agent_data": {
+    "name": "Value capturer",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "value-capturer"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Which tools do you have access to?"
+      },
+      "model": "glm-5.1:cloud",
+      "run_id": "faa96093-3bd5-4b44-8a0e-eea131073d26",
+      "status": "COMPLETED",
+      "content": "I have access to the following tools:\n\n1. **generate_json_file** - Generate a JSON file from provided data (dictionary, list, or JSON string), with an optional filename.\n\n2. **generate_csv_file** - Generate a CSV file from provided data (list of lists, list of dictionaries, or CSV string), with optional headers and filename.\n\n3. **generate_pdf_file** - Generate a PDF file from provided text content, with optional title and filename.\n\n4. **generate_text_file** - Generate a text file from provided text content, with an optional filename.\n\n5. **write_file** - Write content to a local file, with optional filename, directory, and file extension parameters.\n\nThese tools allow me to create and save files in various formats (JSON, CSV, PDF, TXT, and custom extensions) based on the content we discuss or generate together.",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 1247,
+              "total_tokens": 1446,
+              "output_tokens": 199,
+              "provider_metrics": {
+                "total_duration": 3332876454
+              }
+            }
+          ]
+        },
+        "duration": 4.537146709044464,
+        "input_tokens": 1247,
+        "total_tokens": 1446,
+        "output_tokens": 199,
+        "time_to_first_token": 1.63323020900134
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "value-capturer",
+      "messages": [
+        {
+          "id": "3741048a-63fb-43c2-bed3-1019c5851e4c",
+          "role": "system",
+          "content": "You are a value capturer who looks through the stored sessions of conversations between the user and their agents. You write each agent response to the file system as a markdown document and add appropriate frontmatter as per the format below. All attributes should have a value.\n```\ntitle: infer a suitable title from the content\ndescription: write a two sentence description of the content\nprimary_topic: what is the main topic of this content?\nagent: name of the agent that created this artifact\ntags: add relevant tags to help categorize this artifact\nstatus: what stage is this content in? exploratory, draft, ready for review, final, superseded\nversion: is this the first version of this content? if not, what version is it?\ncreated: datetime when this content was created\nupdated: datetime when the capture document was created \n```",
+          "created_at": 1777259671,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "b6e27a98-9958-4d0c-9bad-e73de8a834a0",
+          "role": "user",
+          "content": "Which tools do you have access to?",
+          "created_at": 1777259671,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "3b713b90-56fd-4fa4-a905-bcfc842ee028",
+          "role": "assistant",
+          "content": "I have access to the following tools:\n\n1. **generate_json_file** - Generate a JSON file from provided data (dictionary, list, or JSON string), with an optional filename.\n\n2. **generate_csv_file** - Generate a CSV file from provided data (list of lists, list of dictionaries, or CSV string), with optional headers and filename.\n\n3. **generate_pdf_file** - Generate a PDF file from provided text content, with optional title and filename.\n\n4. **generate_text_file** - Generate a text file from provided text content, with an optional filename.\n\n5. **write_file** - Write content to a local file, with optional filename, directory, and file extension parameters.\n\nThese tools allow me to create and save files in various formats (JSON, CSV, PDF, TXT, and custom extensions) based on the content we discuss or generate together.",
+          "metrics": {
+            "input_tokens": 1247,
+            "total_tokens": 1446,
+            "output_tokens": 199,
+            "provider_metrics": {
+              "total_duration": 3332876454
+            },
+            "time_to_first_token": 1.6760234999237582
+          },
+          "created_at": 1777259671,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Value capturer",
+      "created_at": 1777259671,
+      "session_id": "23be0112-8d7e-4806-bf9d-b60811612a30",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-27T03:14:31+00:00",
+  "updated_at": "2026-04-27T03:14:31+00:00"
+}

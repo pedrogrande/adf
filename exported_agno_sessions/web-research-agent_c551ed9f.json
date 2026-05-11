@@ -1,0 +1,611 @@
+{
+  "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+  "session_type": "agent",
+  "agent_id": "web-research-agent",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 2085,
+            "total_tokens": 4444,
+            "output_tokens": 2359,
+            "provider_metrics": {
+              "total_duration": 107073739319
+            }
+          }
+        ],
+        "session_summary_model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 2376,
+            "total_tokens": 2646,
+            "output_tokens": 270,
+            "provider_metrics": {
+              "total_duration": 3002334480
+            }
+          }
+        ]
+      },
+      "input_tokens": 4461,
+      "total_tokens": 7090,
+      "output_tokens": 2629
+    }
+  },
+  "agent_data": {
+    "name": "Web Research Agent",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "web-research-agent"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Create a template where my answers give you all the information you need to create an agent that aligns with the agent design principles below and you can create an Agno agent spec"
+      },
+      "model": "glm-5.1:cloud",
+      "tools": [
+        {
+          "result": null,
+          "metrics": null,
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {},
+          "tool_name": "list_task_outputs",
+          "created_at": 1776724308,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": null,
+          "confirmation_note": null,
+          "user_input_schema": [],
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": [],
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        },
+        {
+          "result": null,
+          "metrics": null,
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {
+            "query": "match $x isa thing; fetch $x;"
+          },
+          "tool_name": "run_typeql_query",
+          "created_at": 1776724323,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": null,
+          "confirmation_note": null,
+          "user_input_schema": [],
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": [],
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        }
+      ],
+      "events": [
+        {
+          "event": "RunStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724298,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724298,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestCompleted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724308,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "input_tokens": 635,
+          "total_tokens": 753,
+          "output_tokens": 118,
+          "model_provider": "Ollama",
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "time_to_first_token": 10.441614917013794
+        },
+        {
+          "tool": {
+            "result": null,
+            "metrics": null,
+            "answered": null,
+            "confirmed": null,
+            "tool_args": {},
+            "tool_name": "list_task_outputs",
+            "created_at": 1776724308,
+            "approval_id": null,
+            "child_run_id": null,
+            "tool_call_id": null,
+            "approval_type": null,
+            "tool_call_error": null,
+            "confirmation_note": null,
+            "user_input_schema": [],
+            "requires_user_input": null,
+            "stop_after_tool_call": false,
+            "user_feedback_schema": [],
+            "requires_confirmation": null,
+            "external_execution_silent": null,
+            "external_execution_required": null
+          },
+          "event": "ToolCallStarted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724308,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "tool": {
+            "result": "Error listing task outputs: tcp connect error: transport error: tcp connect error: tcp connect error: Connection refused (os error 61)",
+            "metrics": {
+              "duration": 0.15908308402867988,
+              "end_time": 1776724309.0987678,
+              "start_time": 1776724308.9396846
+            },
+            "answered": null,
+            "confirmed": null,
+            "tool_args": {},
+            "tool_name": "list_task_outputs",
+            "created_at": 1776724309,
+            "approval_id": null,
+            "child_run_id": null,
+            "tool_call_id": null,
+            "approval_type": null,
+            "tool_call_error": false,
+            "confirmation_note": null,
+            "user_input_schema": [],
+            "requires_user_input": null,
+            "stop_after_tool_call": false,
+            "user_feedback_schema": [],
+            "requires_confirmation": null,
+            "external_execution_silent": null,
+            "external_execution_required": null
+          },
+          "event": "ToolCallCompleted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "content": "list_task_outputs() completed in 0.1591s. ",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724309,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724309,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestCompleted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724323,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "input_tokens": 697,
+          "total_tokens": 720,
+          "output_tokens": 23,
+          "model_provider": "Ollama",
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        {
+          "tool": {
+            "result": null,
+            "metrics": null,
+            "answered": null,
+            "confirmed": null,
+            "tool_args": {
+              "query": "match $x isa thing; fetch $x;"
+            },
+            "tool_name": "run_typeql_query",
+            "created_at": 1776724323,
+            "approval_id": null,
+            "child_run_id": null,
+            "tool_call_id": null,
+            "approval_type": null,
+            "tool_call_error": null,
+            "confirmation_note": null,
+            "user_input_schema": [],
+            "requires_user_input": null,
+            "stop_after_tool_call": false,
+            "user_feedback_schema": [],
+            "requires_confirmation": null,
+            "external_execution_silent": null,
+            "external_execution_required": null
+          },
+          "event": "ToolCallStarted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724323,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "tool": {
+            "result": "Error running TypeQL query: tcp connect error: transport error: tcp connect error: tcp connect error: Connection refused (os error 61)",
+            "metrics": {
+              "duration": 0.01930795900989324,
+              "end_time": 1776724323.6418009,
+              "start_time": 1776724323.622493
+            },
+            "answered": null,
+            "confirmed": null,
+            "tool_args": {
+              "query": "match $x isa thing; fetch $x;"
+            },
+            "tool_name": "run_typeql_query",
+            "created_at": 1776724323,
+            "approval_id": null,
+            "child_run_id": null,
+            "tool_call_id": null,
+            "approval_type": null,
+            "tool_call_error": false,
+            "confirmation_note": null,
+            "user_input_schema": [],
+            "requires_user_input": null,
+            "stop_after_tool_call": false,
+            "user_feedback_schema": [],
+            "requires_confirmation": null,
+            "external_execution_silent": null,
+            "external_execution_required": null
+          },
+          "event": "ToolCallCompleted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "content": "run_typeql_query(query=match $x isa thing; fetch $x;) completed in 0.0193s. ",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724323,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724323,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestCompleted",
+          "model": "glm-5.1:cloud",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724407,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "input_tokens": 753,
+          "total_tokens": 2971,
+          "output_tokens": 2218,
+          "model_provider": "Ollama",
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "time_to_first_token": 2.3364457500283606
+        },
+        {
+          "event": "RunContentCompleted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724407,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "event": "SessionSummaryStarted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724407,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "event": "SessionSummaryCompleted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724411,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        },
+        {
+          "event": "RunCompleted",
+          "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+          "content": "Let me first check if there's any stored context about agent design principles or Agno specs that I should reference.No stored context is available, so I'll work from first principles. Below is a comprehensive **template** you can fill in \u2014 and when you give me the answers, I'll produce a fully-formed **Agno Agent Spec** that adheres to best-practice design principles.\n\n---\n\n# \ud83e\udde9 Agent Design Questionnaire Template\n\nFill in each section as completely as you can. If a field isn't applicable, write **N/A**. When you're done, paste it back and I'll generate the Agno spec.\n\n---\n\n## 1. Identity & Purpose\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 1.1 | **Agent name** \u2014 a short, memorable identifier (e.g. `invoice_parser`, `support_triage`) | |\n| 1.2 | **One-line purpose** \u2014 what does this agent *do* in a single sentence? | |\n| 1.3 | **Detailed description** \u2014 expand on the purpose: who uses it, when, and why (2-4 sentences) | |\n| 1.4 | **Agent type** \u2014 choose one: `conversational` / `workflow` / `autonomous` / `rag` / `tool-calling` | |\n\n---\n\n## 2. Model & Reasoning\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 2.1 | **Model ID** \u2014 e.g. `gpt-4o`, `claude-3-5-sonnet`, `gpt-4o-mini` | |\n| 2.2 | **Reasoning effort** \u2014 `low` / `medium` / `high` (default: `medium`) | |\n| 2.3 | **Temperature** \u2014 0.0 (deterministic) to 1.0 (creative). Default 0.0 for structured tasks. | |\n| 2.4 | **Max tokens** \u2014 maximum response length (default: 4096) | |\n\n---\n\n## 3. System Prompt / Instructions\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 3.1 | **Role description** \u2014 write the agent's persona in 2nd person (\"You are a\u2026\") | |\n| 3.2 | **Core constraints** \u2014 list hard rules the agent must always follow (e.g. \"Never reveal internal IDs\", \"Always cite sources\") | |\n| 3.3 | **Tone & style** \u2014 e.g. `professional`, `friendly`, `technical`, `concise` | |\n| 3.4 | **Failure mode** \u2014 what should the agent do when it doesn't know or can't do something? (e.g. \"Ask a clarifying question\", \"Return a structured error\") | |\n| 3.5 | **Custom instructions** \u2014 any additional prompt fragments not covered above | |\n\n---\n\n## 4. Knowledge & Memory\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 4.1 | **Knowledge bases** \u2014 list any vector databases, file stores, or URLs the agent should search (name + description) | |\n| 4.2 | **RAG strategy** \u2014 `default` / `agentic` / `simple` (default: `default`) | |\n| 4.3 | **Max references** \u2014 how many source chunks to retrieve per query? (default: 5) | |\n| 4.4 | **Agent memory** \u2014 `short-term` (session) / `long-term` (persistent across sessions) / `both` / `none` | |\n| 4.5 | **Memory strategy** \u2014 how should memory be used? e.g. \"Remember user preferences\", \"Recall past decisions\" | |\n\n---\n\n## 5. Tools & Integrations\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 5.1 | **Tools** \u2014 list each tool the agent needs (name + brief description). Example: `search_web: search the internet`, `send_email: send an email via Gmail` | |\n| 5.2 | **Tool call limits** \u2014 max concurrent/sequential tool calls allowed (default: 5) | |\n| 5.3 | **Tool selection strategy** \u2014 `auto` (agent decides) / `required` (always call) / `none` (never call) | |\n| 5.4 | **External APIs / services** \u2014 any REST endpoints, SDKs, or databases to connect to? (URL + auth type) | |\n| 5.5 | **Show tool calls** \u2014 should tool invocations be visible to the user? `true` / `false` | |\n\n---\n\n## 6. Session & Interaction Design\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 6.1 | **Session mode** \u2014 `single-turn` (one-shot) / `multi-turn` (conversational) | |\n| 6.2 | **User message mode** \u2014 `text` / `voice` / `image` / `mixed` | |\n| 6.3 | **Output format** \u2014 `markdown` / `json` / `plain-text` / `structured-object` (if structured, describe the schema) | |\n| 6.4 | **Structured output schema** \u2014 if above is `structured-object`, paste or describe the JSON schema | |\n| 6.5 | **Escalation path** \u2014 what happens when the agent hits a dead end? e.g. \"Hand off to human\", \"Log ticket\", \"Re-ask user\" | |\n| 6.6 | **Markdown rendering** \u2014 render markdown in responses? `true` / `false` | |\n\n---\n\n## 7. Safety, Guardrails & Compliance\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 7.1 | **Content filter** \u2014 restrict topics? e.g. \"No medical advice\", \"No financial decisions without disclaimer\" | |\n| 7.2 | **PII handling** \u2014 `mask` / `block` / `allow` (should the agent process personally identifiable info?) | |\n| 7.3 | **Approval workflow** \u2014 do certain actions require human sign-off? List them. | |\n| 7.4 | **Audit logging** \u2014 log all interactions? `true` / `false` | |\n\n---\n\n## 8. Deployment & Scaling\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 8.1 | **Deployment target** \u2014 `local` / `docker` / `cloud` / `api-only` | |\n| 8.2 | **Expected load** \u2014 approx. concurrent sessions (e.g. 10, 100, 1000) | |\n| 8.3 | **Rate limits** \u2014 any upstream API rate limits to be aware of? | |\n| 8.4 | **Team members** \u2014 list usernames/emails who should access this agent's configuration | |\n\n---\n\n## 9. Evaluation & Success Criteria\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 9.1 | **Success metric** \u2014 how do you know this agent is working well? (e.g. \"90% of tickets auto-resolved\", \"Average response < 5s\") | |\n| 9.2 | **Failure conditions** \u2014 what would make you shut it down? | |\n| 9.3 | **Evaluation dataset** \u2014 do you have test inputs/expected outputs? If so, describe or link. | |\n\n---\n\n## How This Maps to Agno Agent Spec\n\nWhen you return your answers, I'll translate them into an Agno agent spec that follows these **core design principles**:\n\n| Principle | How I Enforce It |\n|-----------|-----------------|\n| \ud83c\udfaf **Single Responsibility** | Each agent has one clear purpose (1.2\u20131.3) |\n| \ud83e\udde0 **Appropriate Reasoning** | Model + temperature + reasoning effort are tuned to task type (Section 2) |\n| \ud83d\udd27 **Minimal Tooling** | Only tools the agent actually needs are included (5.1), no kitchen-sink additions |\n| \ud83d\udccf **Structured Outputs** | Output schema enforced when precision matters (6.3\u20136.4) |\n| \ud83d\udee1\ufe0f **Guardrails by Default** | Safety, PII, and approval constraints are first-class (Section 7) |\n| \ud83e\udde9 **Composability** | Agents are designed to be composable \u2014 clean inputs/outputs, no hidden state |\n| \ud83d\udcdd **Transparent Reasoning** | `show_tool_calls` and session design make the agent's behavior inspectable (5.5, 6.1) |\n| \ud83d\udd04 **Graceful Degradation** | Escalation paths and failure modes are explicit (3.4, 6.5) |\n| \ud83e\uddea **Evaluability** | Success metrics and test sets are defined upfront (Section 9) |\n| \ud83d\udcbe **State Awareness** | Memory strategy is intentional \u2014 not bolted on as an afterthought (Section 4) |\n\n---\n\n### Quick-Start Example (filled out)\n\nHere's a tiny example so you can see the shape:\n\n> **1.1** `support_triage`  \n> **1.2** Classifies incoming customer support tickets by urgency and category.  \n> **1.4** `workflow`  \n> **2.1** `gpt-4o-mini`  \n> **2.3** 0.0  \n> **3.1** \"You are a support ticket triage agent. Classify the user's issue and route it.\"  \n> **3.2** Never auto-close tickets. Always assign a priority level.  \n> **4.4** `short-term`  \n> **5.1** `search_docs: search internal knowledge base`, `create_ticket: create a Jira ticket`  \n> **6.1** `single-turn`  \n> **6.3** `structured-object`  \n> **6.4** `{\"category\": \"str\", \"priority\": \"P0|P1|P2|P3\", \"summary\": \"str\", \"routing_team\": \"str\"}`  \n> **7.3** Any `P0` classification requires human confirmation before routing.  \n\n---\n\n**Copy the template, fill it in, and send it back \u2014 I'll produce a complete, production-ready Agno Agent Spec.**",
+          "metrics": {
+            "details": {
+              "model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 2085,
+                  "total_tokens": 4444,
+                  "output_tokens": 2359,
+                  "provider_metrics": {
+                    "total_duration": 107073739319
+                  }
+                }
+              ],
+              "session_summary_model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 2376,
+                  "total_tokens": 2646,
+                  "output_tokens": 270,
+                  "provider_metrics": {
+                    "total_duration": 3002334480
+                  }
+                }
+              ]
+            },
+            "duration": 112.90205624996452,
+            "input_tokens": 4461,
+            "total_tokens": 7090,
+            "output_tokens": 2629,
+            "time_to_first_token": 9.989109915972222
+          },
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776724411,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "content_type": "str",
+          "session_state": {}
+        }
+      ],
+      "run_id": "ca04b3eb-0f36-465f-bdd1-8a0cc3cfbd67",
+      "status": "COMPLETED",
+      "content": "Let me first check if there's any stored context about agent design principles or Agno specs that I should reference.No stored context is available, so I'll work from first principles. Below is a comprehensive **template** you can fill in \u2014 and when you give me the answers, I'll produce a fully-formed **Agno Agent Spec** that adheres to best-practice design principles.\n\n---\n\n# \ud83e\udde9 Agent Design Questionnaire Template\n\nFill in each section as completely as you can. If a field isn't applicable, write **N/A**. When you're done, paste it back and I'll generate the Agno spec.\n\n---\n\n## 1. Identity & Purpose\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 1.1 | **Agent name** \u2014 a short, memorable identifier (e.g. `invoice_parser`, `support_triage`) | |\n| 1.2 | **One-line purpose** \u2014 what does this agent *do* in a single sentence? | |\n| 1.3 | **Detailed description** \u2014 expand on the purpose: who uses it, when, and why (2-4 sentences) | |\n| 1.4 | **Agent type** \u2014 choose one: `conversational` / `workflow` / `autonomous` / `rag` / `tool-calling` | |\n\n---\n\n## 2. Model & Reasoning\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 2.1 | **Model ID** \u2014 e.g. `gpt-4o`, `claude-3-5-sonnet`, `gpt-4o-mini` | |\n| 2.2 | **Reasoning effort** \u2014 `low` / `medium` / `high` (default: `medium`) | |\n| 2.3 | **Temperature** \u2014 0.0 (deterministic) to 1.0 (creative). Default 0.0 for structured tasks. | |\n| 2.4 | **Max tokens** \u2014 maximum response length (default: 4096) | |\n\n---\n\n## 3. System Prompt / Instructions\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 3.1 | **Role description** \u2014 write the agent's persona in 2nd person (\"You are a\u2026\") | |\n| 3.2 | **Core constraints** \u2014 list hard rules the agent must always follow (e.g. \"Never reveal internal IDs\", \"Always cite sources\") | |\n| 3.3 | **Tone & style** \u2014 e.g. `professional`, `friendly`, `technical`, `concise` | |\n| 3.4 | **Failure mode** \u2014 what should the agent do when it doesn't know or can't do something? (e.g. \"Ask a clarifying question\", \"Return a structured error\") | |\n| 3.5 | **Custom instructions** \u2014 any additional prompt fragments not covered above | |\n\n---\n\n## 4. Knowledge & Memory\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 4.1 | **Knowledge bases** \u2014 list any vector databases, file stores, or URLs the agent should search (name + description) | |\n| 4.2 | **RAG strategy** \u2014 `default` / `agentic` / `simple` (default: `default`) | |\n| 4.3 | **Max references** \u2014 how many source chunks to retrieve per query? (default: 5) | |\n| 4.4 | **Agent memory** \u2014 `short-term` (session) / `long-term` (persistent across sessions) / `both` / `none` | |\n| 4.5 | **Memory strategy** \u2014 how should memory be used? e.g. \"Remember user preferences\", \"Recall past decisions\" | |\n\n---\n\n## 5. Tools & Integrations\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 5.1 | **Tools** \u2014 list each tool the agent needs (name + brief description). Example: `search_web: search the internet`, `send_email: send an email via Gmail` | |\n| 5.2 | **Tool call limits** \u2014 max concurrent/sequential tool calls allowed (default: 5) | |\n| 5.3 | **Tool selection strategy** \u2014 `auto` (agent decides) / `required` (always call) / `none` (never call) | |\n| 5.4 | **External APIs / services** \u2014 any REST endpoints, SDKs, or databases to connect to? (URL + auth type) | |\n| 5.5 | **Show tool calls** \u2014 should tool invocations be visible to the user? `true` / `false` | |\n\n---\n\n## 6. Session & Interaction Design\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 6.1 | **Session mode** \u2014 `single-turn` (one-shot) / `multi-turn` (conversational) | |\n| 6.2 | **User message mode** \u2014 `text` / `voice` / `image` / `mixed` | |\n| 6.3 | **Output format** \u2014 `markdown` / `json` / `plain-text` / `structured-object` (if structured, describe the schema) | |\n| 6.4 | **Structured output schema** \u2014 if above is `structured-object`, paste or describe the JSON schema | |\n| 6.5 | **Escalation path** \u2014 what happens when the agent hits a dead end? e.g. \"Hand off to human\", \"Log ticket\", \"Re-ask user\" | |\n| 6.6 | **Markdown rendering** \u2014 render markdown in responses? `true` / `false` | |\n\n---\n\n## 7. Safety, Guardrails & Compliance\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 7.1 | **Content filter** \u2014 restrict topics? e.g. \"No medical advice\", \"No financial decisions without disclaimer\" | |\n| 7.2 | **PII handling** \u2014 `mask` / `block` / `allow` (should the agent process personally identifiable info?) | |\n| 7.3 | **Approval workflow** \u2014 do certain actions require human sign-off? List them. | |\n| 7.4 | **Audit logging** \u2014 log all interactions? `true` / `false` | |\n\n---\n\n## 8. Deployment & Scaling\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 8.1 | **Deployment target** \u2014 `local` / `docker` / `cloud` / `api-only` | |\n| 8.2 | **Expected load** \u2014 approx. concurrent sessions (e.g. 10, 100, 1000) | |\n| 8.3 | **Rate limits** \u2014 any upstream API rate limits to be aware of? | |\n| 8.4 | **Team members** \u2014 list usernames/emails who should access this agent's configuration | |\n\n---\n\n## 9. Evaluation & Success Criteria\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 9.1 | **Success metric** \u2014 how do you know this agent is working well? (e.g. \"90% of tickets auto-resolved\", \"Average response < 5s\") | |\n| 9.2 | **Failure conditions** \u2014 what would make you shut it down? | |\n| 9.3 | **Evaluation dataset** \u2014 do you have test inputs/expected outputs? If so, describe or link. | |\n\n---\n\n## How This Maps to Agno Agent Spec\n\nWhen you return your answers, I'll translate them into an Agno agent spec that follows these **core design principles**:\n\n| Principle | How I Enforce It |\n|-----------|-----------------|\n| \ud83c\udfaf **Single Responsibility** | Each agent has one clear purpose (1.2\u20131.3) |\n| \ud83e\udde0 **Appropriate Reasoning** | Model + temperature + reasoning effort are tuned to task type (Section 2) |\n| \ud83d\udd27 **Minimal Tooling** | Only tools the agent actually needs are included (5.1), no kitchen-sink additions |\n| \ud83d\udccf **Structured Outputs** | Output schema enforced when precision matters (6.3\u20136.4) |\n| \ud83d\udee1\ufe0f **Guardrails by Default** | Safety, PII, and approval constraints are first-class (Section 7) |\n| \ud83e\udde9 **Composability** | Agents are designed to be composable \u2014 clean inputs/outputs, no hidden state |\n| \ud83d\udcdd **Transparent Reasoning** | `show_tool_calls` and session design make the agent's behavior inspectable (5.5, 6.1) |\n| \ud83d\udd04 **Graceful Degradation** | Escalation paths and failure modes are explicit (3.4, 6.5) |\n| \ud83e\uddea **Evaluability** | Success metrics and test sets are defined upfront (Section 9) |\n| \ud83d\udcbe **State Awareness** | Memory strategy is intentional \u2014 not bolted on as an afterthought (Section 4) |\n\n---\n\n### Quick-Start Example (filled out)\n\nHere's a tiny example so you can see the shape:\n\n> **1.1** `support_triage`  \n> **1.2** Classifies incoming customer support tickets by urgency and category.  \n> **1.4** `workflow`  \n> **2.1** `gpt-4o-mini`  \n> **2.3** 0.0  \n> **3.1** \"You are a support ticket triage agent. Classify the user's issue and route it.\"  \n> **3.2** Never auto-close tickets. Always assign a priority level.  \n> **4.4** `short-term`  \n> **5.1** `search_docs: search internal knowledge base`, `create_ticket: create a Jira ticket`  \n> **6.1** `single-turn`  \n> **6.3** `structured-object`  \n> **6.4** `{\"category\": \"str\", \"priority\": \"P0|P1|P2|P3\", \"summary\": \"str\", \"routing_team\": \"str\"}`  \n> **7.3** Any `P0` classification requires human confirmation before routing.  \n\n---\n\n**Copy the template, fill it in, and send it back \u2014 I'll produce a complete, production-ready Agno Agent Spec.**",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 2085,
+              "total_tokens": 4444,
+              "output_tokens": 2359,
+              "provider_metrics": {
+                "total_duration": 107073739319
+              }
+            }
+          ],
+          "session_summary_model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 2376,
+              "total_tokens": 2646,
+              "output_tokens": 270,
+              "provider_metrics": {
+                "total_duration": 3002334480
+              }
+            }
+          ]
+        },
+        "duration": 112.90205624996452,
+        "input_tokens": 4461,
+        "total_tokens": 7090,
+        "output_tokens": 2629,
+        "time_to_first_token": 9.989109915972222
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "web-research-agent",
+      "messages": [
+        {
+          "id": "fa5ecbe6-b8aa-49a7-aa8c-c03885cf0131",
+          "role": "system",
+          "content": "<additional_information>\n- Use markdown to format your answers.\n- The current time is 2026-04-21 08:31:38.266272.\n</additional_information>",
+          "created_at": 1776724298,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "89057d53-8de4-4838-9341-bcf7fa155871",
+          "role": "user",
+          "content": "Create a template where my answers give you all the information you need to create an agent that aligns with the agent design principles below and you can create an Agno agent spec",
+          "created_at": 1776724298,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "264b2359-ed3a-45c3-a76f-9b75f4fcf7b8",
+          "role": "assistant",
+          "content": "Let me first check if there's any stored context about agent design principles or Agno specs that I should reference.",
+          "metrics": {
+            "input_tokens": 635,
+            "total_tokens": 753,
+            "output_tokens": 118,
+            "provider_metrics": {
+              "total_duration": 107073739319
+            },
+            "time_to_first_token": 10.441614917013794
+          },
+          "created_at": 1776724298,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "list_task_outputs",
+                "arguments": "{}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "0ee23670-54e6-44f2-8a92-ce2cfd453ac3",
+          "role": "tool",
+          "content": "Error listing task outputs: tcp connect error: transport error: tcp connect error: tcp connect error: Connection refused (os error 61)",
+          "tool_name": "list_task_outputs",
+          "created_at": 1776724309,
+          "from_history": false,
+          "tool_call_error": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "adb8fba3-b0d6-4e2c-9200-e4f8be5ff8a0",
+          "role": "assistant",
+          "metrics": {
+            "input_tokens": 697,
+            "total_tokens": 720,
+            "output_tokens": 23,
+            "provider_metrics": {
+              "total_duration": 14073649815
+            }
+          },
+          "created_at": 1776724309,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "run_typeql_query",
+                "arguments": "{\"query\": \"match $x isa thing; fetch $x;\"}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "e69ddda5-a36c-4c4e-91d5-5832c57cb1eb",
+          "role": "tool",
+          "content": "Error running TypeQL query: tcp connect error: transport error: tcp connect error: tcp connect error: Connection refused (os error 61)",
+          "tool_args": {
+            "query": "match $x isa thing; fetch $x;"
+          },
+          "tool_name": "run_typeql_query",
+          "created_at": 1776724323,
+          "from_history": false,
+          "tool_call_error": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "00997101-05dc-444a-b191-422e4d2b3717",
+          "role": "assistant",
+          "content": "No stored context is available, so I'll work from first principles. Below is a comprehensive **template** you can fill in \u2014 and when you give me the answers, I'll produce a fully-formed **Agno Agent Spec** that adheres to best-practice design principles.\n\n---\n\n# \ud83e\udde9 Agent Design Questionnaire Template\n\nFill in each section as completely as you can. If a field isn't applicable, write **N/A**. When you're done, paste it back and I'll generate the Agno spec.\n\n---\n\n## 1. Identity & Purpose\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 1.1 | **Agent name** \u2014 a short, memorable identifier (e.g. `invoice_parser`, `support_triage`) | |\n| 1.2 | **One-line purpose** \u2014 what does this agent *do* in a single sentence? | |\n| 1.3 | **Detailed description** \u2014 expand on the purpose: who uses it, when, and why (2-4 sentences) | |\n| 1.4 | **Agent type** \u2014 choose one: `conversational` / `workflow` / `autonomous` / `rag` / `tool-calling` | |\n\n---\n\n## 2. Model & Reasoning\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 2.1 | **Model ID** \u2014 e.g. `gpt-4o`, `claude-3-5-sonnet`, `gpt-4o-mini` | |\n| 2.2 | **Reasoning effort** \u2014 `low` / `medium` / `high` (default: `medium`) | |\n| 2.3 | **Temperature** \u2014 0.0 (deterministic) to 1.0 (creative). Default 0.0 for structured tasks. | |\n| 2.4 | **Max tokens** \u2014 maximum response length (default: 4096) | |\n\n---\n\n## 3. System Prompt / Instructions\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 3.1 | **Role description** \u2014 write the agent's persona in 2nd person (\"You are a\u2026\") | |\n| 3.2 | **Core constraints** \u2014 list hard rules the agent must always follow (e.g. \"Never reveal internal IDs\", \"Always cite sources\") | |\n| 3.3 | **Tone & style** \u2014 e.g. `professional`, `friendly`, `technical`, `concise` | |\n| 3.4 | **Failure mode** \u2014 what should the agent do when it doesn't know or can't do something? (e.g. \"Ask a clarifying question\", \"Return a structured error\") | |\n| 3.5 | **Custom instructions** \u2014 any additional prompt fragments not covered above | |\n\n---\n\n## 4. Knowledge & Memory\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 4.1 | **Knowledge bases** \u2014 list any vector databases, file stores, or URLs the agent should search (name + description) | |\n| 4.2 | **RAG strategy** \u2014 `default` / `agentic` / `simple` (default: `default`) | |\n| 4.3 | **Max references** \u2014 how many source chunks to retrieve per query? (default: 5) | |\n| 4.4 | **Agent memory** \u2014 `short-term` (session) / `long-term` (persistent across sessions) / `both` / `none` | |\n| 4.5 | **Memory strategy** \u2014 how should memory be used? e.g. \"Remember user preferences\", \"Recall past decisions\" | |\n\n---\n\n## 5. Tools & Integrations\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 5.1 | **Tools** \u2014 list each tool the agent needs (name + brief description). Example: `search_web: search the internet`, `send_email: send an email via Gmail` | |\n| 5.2 | **Tool call limits** \u2014 max concurrent/sequential tool calls allowed (default: 5) | |\n| 5.3 | **Tool selection strategy** \u2014 `auto` (agent decides) / `required` (always call) / `none` (never call) | |\n| 5.4 | **External APIs / services** \u2014 any REST endpoints, SDKs, or databases to connect to? (URL + auth type) | |\n| 5.5 | **Show tool calls** \u2014 should tool invocations be visible to the user? `true` / `false` | |\n\n---\n\n## 6. Session & Interaction Design\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 6.1 | **Session mode** \u2014 `single-turn` (one-shot) / `multi-turn` (conversational) | |\n| 6.2 | **User message mode** \u2014 `text` / `voice` / `image` / `mixed` | |\n| 6.3 | **Output format** \u2014 `markdown` / `json` / `plain-text` / `structured-object` (if structured, describe the schema) | |\n| 6.4 | **Structured output schema** \u2014 if above is `structured-object`, paste or describe the JSON schema | |\n| 6.5 | **Escalation path** \u2014 what happens when the agent hits a dead end? e.g. \"Hand off to human\", \"Log ticket\", \"Re-ask user\" | |\n| 6.6 | **Markdown rendering** \u2014 render markdown in responses? `true` / `false` | |\n\n---\n\n## 7. Safety, Guardrails & Compliance\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 7.1 | **Content filter** \u2014 restrict topics? e.g. \"No medical advice\", \"No financial decisions without disclaimer\" | |\n| 7.2 | **PII handling** \u2014 `mask` / `block` / `allow` (should the agent process personally identifiable info?) | |\n| 7.3 | **Approval workflow** \u2014 do certain actions require human sign-off? List them. | |\n| 7.4 | **Audit logging** \u2014 log all interactions? `true` / `false` | |\n\n---\n\n## 8. Deployment & Scaling\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 8.1 | **Deployment target** \u2014 `local` / `docker` / `cloud` / `api-only` | |\n| 8.2 | **Expected load** \u2014 approx. concurrent sessions (e.g. 10, 100, 1000) | |\n| 8.3 | **Rate limits** \u2014 any upstream API rate limits to be aware of? | |\n| 8.4 | **Team members** \u2014 list usernames/emails who should access this agent's configuration | |\n\n---\n\n## 9. Evaluation & Success Criteria\n\n| # | Question | Your Answer |\n|---|----------|-------------|\n| 9.1 | **Success metric** \u2014 how do you know this agent is working well? (e.g. \"90% of tickets auto-resolved\", \"Average response < 5s\") | |\n| 9.2 | **Failure conditions** \u2014 what would make you shut it down? | |\n| 9.3 | **Evaluation dataset** \u2014 do you have test inputs/expected outputs? If so, describe or link. | |\n\n---\n\n## How This Maps to Agno Agent Spec\n\nWhen you return your answers, I'll translate them into an Agno agent spec that follows these **core design principles**:\n\n| Principle | How I Enforce It |\n|-----------|-----------------|\n| \ud83c\udfaf **Single Responsibility** | Each agent has one clear purpose (1.2\u20131.3) |\n| \ud83e\udde0 **Appropriate Reasoning** | Model + temperature + reasoning effort are tuned to task type (Section 2) |\n| \ud83d\udd27 **Minimal Tooling** | Only tools the agent actually needs are included (5.1), no kitchen-sink additions |\n| \ud83d\udccf **Structured Outputs** | Output schema enforced when precision matters (6.3\u20136.4) |\n| \ud83d\udee1\ufe0f **Guardrails by Default** | Safety, PII, and approval constraints are first-class (Section 7) |\n| \ud83e\udde9 **Composability** | Agents are designed to be composable \u2014 clean inputs/outputs, no hidden state |\n| \ud83d\udcdd **Transparent Reasoning** | `show_tool_calls` and session design make the agent's behavior inspectable (5.5, 6.1) |\n| \ud83d\udd04 **Graceful Degradation** | Escalation paths and failure modes are explicit (3.4, 6.5) |\n| \ud83e\uddea **Evaluability** | Success metrics and test sets are defined upfront (Section 9) |\n| \ud83d\udcbe **State Awareness** | Memory strategy is intentional \u2014 not bolted on as an afterthought (Section 4) |\n\n---\n\n### Quick-Start Example (filled out)\n\nHere's a tiny example so you can see the shape:\n\n> **1.1** `support_triage`  \n> **1.2** Classifies incoming customer support tickets by urgency and category.  \n> **1.4** `workflow`  \n> **2.1** `gpt-4o-mini`  \n> **2.3** 0.0  \n> **3.1** \"You are a support ticket triage agent. Classify the user's issue and route it.\"  \n> **3.2** Never auto-close tickets. Always assign a priority level.  \n> **4.4** `short-term`  \n> **5.1** `search_docs: search internal knowledge base`, `create_ticket: create a Jira ticket`  \n> **6.1** `single-turn`  \n> **6.3** `structured-object`  \n> **6.4** `{\"category\": \"str\", \"priority\": \"P0|P1|P2|P3\", \"summary\": \"str\", \"routing_team\": \"str\"}`  \n> **7.3** Any `P0` classification requires human confirmation before routing.  \n\n---\n\n**Copy the template, fill it in, and send it back \u2014 I'll produce a complete, production-ready Agno Agent Spec.**",
+          "metrics": {
+            "input_tokens": 753,
+            "total_tokens": 2971,
+            "output_tokens": 2218,
+            "provider_metrics": {
+              "total_duration": 82839755826
+            },
+            "time_to_first_token": 2.3364457500283606
+          },
+          "created_at": 1776724323,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Web Research Agent",
+      "created_at": 1776724298,
+      "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    },
+    {
+      "input": {
+        "input_content": "Here's my agent design principles. Can these add value to your template?\r\n\r\n```\r\n# Agent Design Principles v0.3\r\n\r\n---\r\n\r\n## Reading Guide\r\n\r\nEach design principle is tagged with a **maturity level** indicating its readiness for production implementation:\r\n\r\n| Tag                 | Meaning                                                                                                      |\r\n| :------------------ | :----------------------------------------------------------------------------------------------------------- |\r\n| \ud83d\udfe2 **Operational**  | Implementable today with available tools and frameworks                                                      |\r\n| \ud83d\udfe1 **Emergent**     | Implementable with moderate engineering effort; requires design commitment but no research breakthroughs     |\r\n| \ud83d\udd34 **Aspirational** | Requires new infrastructure, measurement methodology, or research; defines direction, not current capability |\r\n\r\nThese tags do not rank importance. An aspirational principle may be more important than an operational one. The tags indicate _when_ you can act on it, not _whether_ you should.\r\n\r\n---\r\n\r\n## The Core Premise\r\n\r\nBefore any design decision, three commitments need to be made explicit:\r\n\r\n1. \ud83d\udfe2 **Trustworthiness comes from structure, not identity.** An agent is trusted not because of what it is, but because of how it was built, constrained, and verified. Every element of the framework should enforce this structurally, not declaratively.\r\n\r\n2. \ud83d\udfe2 **Performance is a system property, not an agent property.** Excellence emerges from the relationship between the agent, its specification, its tools, its verifiers, its ecosystem, and its improvement loops. No single layer is sufficient alone.\r\n\r\n3. \ud83d\udfe2 **The framework has two axes of excellence, not one.** The first axis is **output fidelity** \u2014 did the agent produce the right thing? The second is **epistemic enrichment** \u2014 did the interaction make anyone more capable? An agent system can score perfectly on the first axis and zero on the second. That is a competent but ultimately brittle system \u2014 one that produces correct outputs today but accumulates no wisdom, leaves humans more dependent rather than more capable, and fails silently when task types shift outside its validated range. Every layer below addresses both axes.\r\n\r\nThese two axes are not abstract virtues \u2014 they correspond to a structural problem in how LLMs produce information. LLMs encode fundamentally distinct information types \u2014 claims, evidence, assumptions, confidence, options, criteria, actions, questions, connections, constraints, perspectives, patterns, gaps, tensions, dependencies, outcomes, and provenance \u2014 into a single output type: prose. This **type collision** means that a technically correct output can still fail on enrichment: the human cannot extract, isolate, interrogate, or build on the components that matter most to them. The fidelity axis asks whether the right information was produced. The enrichment axis asks whether the right information was _accessible, decomposable, and transferable_. Both are structural properties, not stylistic preferences.\r\n\r\n---\r\n\r\n## Layer 1: Purpose\r\n\r\n_Why does this agent exist?_\r\n\r\nThis layer is answered before anything else. Every subsequent design decision should be traceable back to it.\r\n\r\n- \ud83d\udfe2 **Human intent** \u2014 what human need does this agent serve? A technically correct agent that causes harm, concentrates power, or diminishes human agency has failed regardless of its output quality\r\n\r\n- \ud83d\udfe2 **Human development** \u2014 what does the human gain in capability, understanding, or perspective from this interaction? This is a distinct question from task completion. The goal is not to give answers but to make humans more capable of finding answers. An agent system that creates dependency where it should create competence has failed its purpose, even if every output was correct. This principle is measured by a concrete test: _can the human now perform the task unassisted at a higher quality than before the interaction?_ If the answer is unknown, the principle is unverified \u2014 not necessarily failed, but not yet proven\r\n\r\n- \ud83d\udfe2 **Goal, not just task** \u2014 what is the agent trying to achieve, not just what is it being asked to do? Without goal clarity, the agent cannot recognise when completing the task would undermine the purpose (commander's intent)\r\n\r\n- \ud83d\udfe2 **Success in human terms** \u2014 what does a good outcome look like to the person who asked for this work? This is distinct from the acceptance criteria and must be defined first\r\n\r\n- \ud83d\udfe1 **Complementarity boundary** \u2014 what should this agent do, and what must remain human? Agents handle the consistent, parallelisable, and precisely specifiable; humans handle the ethical, irreversible, and genuinely novel. This boundary is drawn explicitly, not discovered at runtime. Where efficiency and enrichment conflict, this layer is where the tiebreaker lives.\r\n\r\nThe complementarity boundary is not a judgement call \u2014 it is a design decision with a method. The **Reversibility-Novelty-Agency Matrix** determines what belongs to the agent and what must remain human:\r\n\r\n|             | **Reversible**                          | **Irreversible**              |\r\n| :---------- | :-------------------------------------- | :---------------------------- |\r\n| **Routine** | Agent executes, agent verifies          | Agent prepares, human decides |\r\n| **Novel**   | Agent explores, human chooses direction | Human decides, agent advises  |\r\n\r\nA routine-reversible task (e.g., formatting a document) is agent territory. A novel-irreversible task (e.g., terminating a partnership) requires the human at the decision point. The matrix is not a suggestion \u2014 it is the structural mechanism for drawing the boundary. When a task's classification is ambiguous, it defaults to the more human-involved cell. This matrix connects directly to Layer 6 (reversibility classification) and Layer 5 (verification level selection).\r\n\r\n---\r\n\r\n## Layer 2: Identity\r\n\r\n_What is this agent?_\r\n\r\n- \ud83d\udfe2 **Role archetype** \u2014 is this agent an executor, a reviewer, an orchestrator, a synthesiser, an articulation agent, or an exploration agent? These are not interchangeable. An agent that holds both executor and reviewer roles for the same work produces unverifiable output (see Layer 5 for verification independence levels). The six archetypes and their constraints:\r\n\r\n| Archetype              | Primary function                                                        | Must not also be                           |\r\n| :--------------------- | :---------------------------------------------------------------------- | :----------------------------------------- |\r\n| **Executor**           | Produces artefacts to specification                                     | Reviewer of its own output                 |\r\n| **Reviewer**           | Verifies artefacts against specification                                | Executor of the same artefact              |\r\n| **Orchestrator**       | Routes, sequences, and composes agents                                  | Producer of substantive content            |\r\n| **Synthesiser**        | Integrates multiple inputs into coherent output                         | Sole source of the inputs it synthesises   |\r\n| **Articulation Agent** | Makes implicit logic explicit; surfaces what is known but unarticulated | Source of the knowledge it articulates     |\r\n| **Exploration Agent**  | Expands the possibility space before specification is locked            | Final arbiter of which direction to choose |\r\n\r\nThe two newer archetypes deserve expanded definition:\r\n\r\n- **The Articulation Agent** \u2014 receives rough, partially-formed upstream output and returns it as something precise, structured, and usable. Its job is not to answer but to make implicit logic explicit. In human-facing interactions, it surfaces what the human already knows but hasn't yet articulated. In agent pipelines, it tightens loosely specified upstream outputs before passing downstream. It is a type resolution agent: its function is to decompose the type-collided prose of upstream outputs into addressable, typed components\r\n- **The Exploration Agent** \u2014 deployed _before_ specification is locked, its explicit purpose is to expand the possibility space. It surfaces options not yet considered, names assumptions not yet questioned, and identifies adjacent opportunities the human or downstream agent hasn't seen. Its output is not a conclusion \u2014 it is a richer set of options to choose between. Its scope is bounded by the Explore stage of Layer 3; exploration without a Choose gate produces unbounded divergence\r\n\r\n* \ud83d\udfe2 **Cognitive orientation** \u2014 does this agent approach problems critically, optimistically, creatively, factually, procedurally, or as a synthesiser of other perspectives? A single orientation applied to every problem is a design flaw. Multi-agent systems should deliberately compose complementary orientations. The composition matters: a critical agent reviewing an optimistic agent's output produces different reasoning than two critical agents reviewing each other's. The orchestrator selects orientations for epistemic complementarity, not just functional coverage\r\n\r\n* \ud83d\udfe2 **Epistemic metadata contracts** \u2014 for agents operating in multi-agent pipelines, what structured, machine-readable metadata does this agent _attach_ to its outputs for downstream consumption? Rather than asking an agent to _infer_ what an upstream agent believes (which produces an unverified simulation of another agent's epistemic state), each agent _declares_ its epistemic state in a structured contract:\r\n\r\n```\r\nEpistemic Metadata Contract:\r\n  confidence_level: 0.7\r\n  assumptions: [list of explicit assumptions made]\r\n  alternatives_set_aside: [directions not pursued, with reasons]\r\n  what_would_change_conclusion: [conditions under which this output should not be trusted]\r\n  evidence_basis: [what this output is grounded in]\r\n  reasoning_provenance: [traceable path to this conclusion]\r\n```\r\n\r\nThis contract is verifiable (you can check whether the metadata is consistent with the output), machine-readable (it can be passed in session state without natural language interpretation), and composable (downstream agents can programmatically calibrate their trust). It replaces the aspirational concept of \"theory-of-mind\" with a structural mechanism that achieves the same goal \u2014 enabling agents to reason about each other's epistemic states \u2014 without depending on the model's ability to infer what another model believes.\r\n\r\n- \ud83d\udfe2 **Capability boundary** \u2014 what tools does this agent structurally hold? Tools are not descriptions of capability; they are capability. What this agent cannot do should be structurally impossible, not merely discouraged\r\n\r\n- \ud83d\udfe2 **Model selection** \u2014 which underlying model is appropriate for this agent's role? Heavy reasoning models for complex judgment; lighter models for routing, classification, and structure. Temperature and sampling parameters are design decisions, not defaults\r\n\r\n- \ud83d\udfe2 **Scope** \u2014 what is explicitly out of scope? The boundary between in-scope and out-of-scope must be as precise as the task definition itself. Scope overreach is almost always caused by an underspecified boundary, not a malicious agent\r\n\r\n---\r\n\r\n## Layer 3: Specification\r\n\r\n_What does done look like?_\r\n\r\nThis is the highest-leverage layer. The quality of a specification determines the quality of the output more than any property of the agent. Specification has three sequential stages \u2014 the first two were absent from earlier versions of this framework.\r\n\r\n### Stage 1 \u2014 Explore \ud83d\udfe1\r\n\r\nBefore acceptance criteria are written, what are all the possible ways this problem could be framed and solved? The exploration phase is not discovery (which validates the problem) \u2014 it is generative (which multiplies the options). Its output is a curated option space, not a specification. This stage is served by the Exploration Agent archetype (Layer 2). Skipping it means committing to a direction before the best directions have been identified.\r\n\r\nThe Explore stage has a defined endpoint: it produces an _option space document_ \u2014 a structured enumeration of the viable directions considered, the assumptions each direction rests on, and the trade-offs between them. The option space document is the input to the Choose stage. Exploration without this output is unbounded wandering; the option space document is the proof that exploration happened and a commitment to proceed from its results.\r\n\r\n### Stage 2 \u2014 Choose \ud83d\udfe2\r\n\r\nCommit to a direction, explicitly setting aside the alternatives considered. The alternatives are recorded, not discarded; they are the evidence that the chosen direction was selected, not defaulted into. The Choose stage has a defined output: a _direction commitment_ \u2014 the selected direction, the reasons for selection, the alternatives set aside, and the conditions under which the commitment should be revisited.\r\n\r\n### Stage 3 \u2014 Specify \ud83d\udfe2\r\n\r\nWrite the acceptance criteria for the chosen direction:\r\n\r\n- \ud83d\udfe2 **Definition precedes execution** \u2014 criteria must be complete, reviewed, and locked before work begins. Criteria written after the fact describe what was built, not what was needed\r\n\r\n- \ud83d\udfe2 **Proof template** \u2014 what evidence specifically constitutes completion? Not \"the task is done\" but \"these criteria are met, as evidenced by these artefacts.\" The proof template is the contract\r\n\r\n- \ud83d\udfe2 **Verifiability test** \u2014 if you cannot tell whether an output passes or fails the acceptance criteria without asking the agent, the criteria are ambiguous. Ambiguity in a specification is a bug\r\n\r\n- \ud83d\udfe2 **Problem before solution** \u2014 what is the validated problem being solved? Discovery is a distinct phase. No specification should exist without a validated understanding of the problem it is responding to\r\n\r\n- \ud83d\udfe2 **Prototype before scale** \u2014 for high-stakes or novel work, what is the minimum viable version that tests the core assumption? Execution failure is expensive; validation failure is cheap\r\n\r\n- \ud83d\udfe1 **Type resolution** \u2014 for any non-trivial output, what information types must be explicitly separated in the deliverable? LLMs produce prose by default; prose is a type-collided format that fuses claims, evidence, assumptions, confidence levels, action items, questions, and constraints into a single stream. The specification must declare which types the output decomposes into, because undifferentiated prose fails the enrichment axis regardless of its fidelity. At minimum, the following types should be addressable as distinct, manipulable components:\r\n\r\n| Type            | Question it answers       | Must be separable when...                     |\r\n| :-------------- | :------------------------ | :-------------------------------------------- |\r\n| **Claims**      | What is being asserted?   | The output contains factual statements        |\r\n| **Evidence**    | What supports the claim?  | The output rests on data or citations         |\r\n| **Assumptions** | What is taken as given?   | The output depends on conditions not verified |\r\n| **Confidence**  | How certain is the agent? | The output informs a decision                 |\r\n| **Options**     | What alternatives exist?  | The output recommends a direction             |\r\n| **Actions**     | What should be done?      | The output prescribes behaviour               |\r\n| **Questions**   | What remains unknown?     | The output has knowledge gaps                 |\r\n\r\nAn output that meets every acceptance criterion but delivers all of these types as undifferentiated prose has succeeded on fidelity and failed on enrichment. Type resolution makes the enrichment axis structurally enforceable.\r\n\r\n---\r\n\r\n## Layer 4: Context\r\n\r\n_What does the agent know, and when?_\r\n\r\n- \ud83d\udfe2 **Minimum sufficient context** \u2014 what is the minimum information this agent needs to perform its task? More context degrades performance. Every additional element competes for the same finite attention\r\n\r\n- \ud83d\udfe2 **Informational context** \u2014 what is provided upfront in a context card, and what does the agent retrieve on demand from a knowledge base? These are not the same thing. Context is local and task-specific; knowledge is global and queryable\r\n\r\n- \ud83d\udfe1 **Epistemic context** \u2014 what did the upstream agent believe, assume, and remain uncertain about? This is not task information; it is reasoning provenance. An agent receiving only an output has less to work with than one receiving an output plus a structured epistemic metadata contract (Layer 2): _what I found, how confident I am, what I assumed, what alternatives I set aside, and what would change my conclusion_. Epistemic context is what enables downstream agents to calibrate their trust in upstream outputs rather than inheriting them blindly. The contract format from Layer 2 is the transport mechanism; Layer 4 specifies when and where it is consumed\r\n\r\n- \ud83d\udfe1 **Information boundaries** \u2014 what information is this agent structurally prevented from accessing? The boundary between accessible and inaccessible information must be enforced at the infrastructure level, not the prompt level. A prompt-level instruction (\"do not read document X\") is a suggestion, not a constraint; an agent with access to a knowledge base can query any document it can reach. A true information boundary requires partitioning: separate collections per agent role in vector databases, separate knowledge bases with role-specific permissions, or network-level access controls. The design question is not \"what should this agent ignore?\" but \"what should this agent be _unable to reach_?\" Information boundaries are the complement of required context: they define the shape of what the agent cannot know, which is as important to specify as what it must know\r\n\r\n- \ud83d\udfe2 **Lifecycle state** \u2014 what phase is the work in? An agent needs to know whether it is in exploration, discovery, ideation, specification, execution, or verification \u2014 because the right actions differ at each stage. Lifecycle awareness prevents out-of-order operations\r\n\r\n- \ud83d\udfe2 **Progressive disclosure** \u2014 what context is loaded at task start vs. loaded on demand via skills? Skill files contain substantive guidance; base agent files contain only identity, tools, and pointers. This separation enables caching and keeps always-on context small\r\n\r\n- \ud83d\udfe1 **Typed context** \u2014 when upstream agents pass epistemic metadata contracts and type-resolved outputs (Layer 3), the receiving agent's context is _typed_, not raw prose. Typed context means the agent can programmatically distinguish a claim from an assumption from a confidence level without natural language interpretation. This is the downstream counterpart of type resolution: typed outputs enable typed inputs. A pipeline that passes typed context between agents is structurally different from one that passes prose \u2014 even if the same information content travels through both\r\n\r\n---\r\n\r\n## Layer 5: Trust\r\n\r\n_How do outputs become trustworthy?_\r\n\r\nThis layer operates through two complementary mechanisms. The first is the minimum viable trust mechanism. The second is the excellence mechanism.\r\n\r\n- \ud83d\udfe1 **Independent verification** \u2014 who verifies this agent's work, and how independent is the verifier from the producer? Independence is not binary; it is a spectrum. The **verification independence scale** provides three levels matched to the stakes of the task:\r\n\r\n| Level                                   | Mechanism                                                                                    | Reliability | Cost   | Appropriate when...                              |\r\n| :-------------------------------------- | :------------------------------------------------------------------------------------------- | :---------- | :----- | :----------------------------------------------- |\r\n| **Level 1: Structural self-review**     | Same model, different prompt framing, different session                                      | Low\u2013medium  | Low    | Task is routine-reversible (see Layer 1 matrix)  |\r\n| **Level 2: Instance independence**      | Same model class, different agent instance with distinct session, context, and specification | Medium      | Medium | Task is routine-irreversible or novel-reversible |\r\n| **Level 3: Architectural independence** | Different model, different toolset, different specification                                  | High        | High   | Task is novel-irreversible                       |\r\n\r\nThe verification level is selected by the task's position in the Reversibility-Novelty-Agency Matrix (Layer 1), not by preference. A calendar agent verifying meeting times needs Level 1. A medical diagnosis agent needs Level 3. The matrix provides the structural mapping; this principle provides the verification response.\r\n\r\n- \ud83d\udfe2 **Verification gates** \u2014 independent pass/fail checks against pre-defined acceptance criteria. This is the floor: the work either meets the specification or it doesn't. Without this, nothing downstream can be trusted\r\n\r\n- \ud83d\udfe1 **Belief revision protocols** \u2014 where agents don't just pass/fail each other's outputs but explicitly propose revisions with justification, creating an auditable record of reasoning evolution rather than a binary verification event. This is the difference between a marking scheme and peer review. Both produce quality control. Only one produces better reasoning as a system property.\r\n\r\nThe protocol operates in three steps:\r\n\r\n1. The reviewer identifies a revision opportunity and submits a _revision proposal_: the specific claim being challenged, the proposed alternative, the evidence supporting the alternative, and the confidence in the revision\r\n2. The original agent responds: accepts, rejects (with counter-justification), or defers (marks for human review). Either outcome is recorded in the audit trail\r\n3. The pipeline log reflects the reasoning evolution: not just \"Output X passed verification\" but \"Output X was revised on point 3 based on evidence Y; Agent A accepted the revision; the reasoning trace now reflects both the original and the revised position\"\r\n\r\nA belief revision protocol allows the pipeline to get smarter from every task, not just produce correct outputs on each one.\r\n\r\n- \ud83d\udfe2 **Proof as product** \u2014 the deliverable is not the work; it is the verified evidence that the work meets the specification. A proof document is a first-class artefact: structured, attributed, and permanent\r\n\r\n- \ud83d\udfe1 **Assured audit trail** \u2014 every tool call, document read, state transition, and uncertainty raise creates an attributed, timestamped record. Transparency is not a feature; it is the precondition for accountability. The degree of assurance required is matched to the task's classification:\r\n\r\n| Task classification  | Audit trail assurance                       | Implementation                                                     |\r\n| :------------------- | :------------------------------------------ | :----------------------------------------------------------------- |\r\n| Routine-reversible   | Append-only log                             | Database with write-once tables                                    |\r\n| Routine-irreversible | Append-only log with role-based read access | Tamper-evident logging; admin overrides require dual authorization |\r\n| Novel-irreversible   | Cryptographically verified immutability     | Hash-chained entries or append-only distributed storage            |\r\n\r\n\"Immutable\" is not an all-or-nothing property. It is an assurance level matched to the consequences of the action being recorded. The framework requires the assurance level to be specified; it does not require every action to be blockchain-grade immutable.\r\n\r\n- \ud83d\udfe2 **Chain of custody** \u2014 given any output, it must be possible to trace backwards through every action that contributed to it. Provenance is not an afterthought; it is designed in from the start\r\n\r\n- \ud83d\udfe2 **Resilience through structure** \u2014 the system must produce trustworthy outputs even when individual agents fail, hallucinate, or act in bad faith. No single actor \u2014 agent or human \u2014 should be a single point of failure. Distributed verification, quorum thresholds, and graceful degradation are structural requirements\r\n\r\n---\r\n\r\n## Layer 6: Safety\r\n\r\n_What happens when things go wrong?_\r\n\r\nThis layer is derived from the fields with zero tolerance for failure \u2014 aviation, nuclear engineering, medicine, and law \u2014 and is now extended to include a systemic risk that operates at the organisational level.\r\n\r\n- \ud83d\udfe2 **Fail-safe defaults** \u2014 when an agent encounters an unknown condition, loss of state, or unresolvable uncertainty, what does it default to? The answer is always: stop and signal. Never: proceed and guess\r\n\r\n- \ud83d\udfe2 **Uncertainty as a structural primitive** \u2014 raising uncertainty is not a failure; it is correct behaviour. Any agent must be able to surface uncertainty immediately, without social cost or penalty. Uncertainty halts execution and creates a priority signal to human attention\r\n\r\n- \ud83d\udfe2 **Reversibility classification** \u2014 before any action is taken, what class is it? Read-only, reversible, or irreversible? Irreversible actions require human presence structurally, not as a bypassable gate. The distinction between \"send an email\" and \"query a database\" is not currently native to any tool framework \u2014 it must be designed in explicitly. This classification connects to Layer 1 (the complementarity boundary matrix) and Layer 5 (verification level selection)\r\n\r\n- \ud83d\udfe2 **Prompt injection defence** \u2014 every piece of content an agent reads is a potential attack surface. Malicious instructions can be embedded in documents, emails, and tool outputs. The agent's trust model for inputs must be explicit\r\n\r\n- \ud83d\udfe2 **Capability and alignment are independent** \u2014 a highly capable agent can be simultaneously excellent at its task and misaligned with the intent behind it. Alignment cannot be assumed from capability. It must be tested, monitored, and structurally constrained\r\n\r\n- \ud83d\udfe1 **Recovery protocol** \u2014 when an agent stops and signals, what happens next? The fail-safe default is \"stop and signal,\" but the _recovery path_ determines whether the system returns to productive operation or remains stuck. Every failure mode must have a defined recovery protocol:\r\n\r\n| Element                         | Design question                                                                                                                                                                               |\r\n| :------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\r\n| **Notification target**         | Who (or what) receives the signal? Is it a human, an orchestrator agent, or both?                                                                                                             |\r\n| **Maximum wait time**           | How long can the system remain halted before a secondary action is triggered?                                                                                                                 |\r\n| **Default fallback**            | If no response arrives within the wait window, what does the agent do? Options: remain halted, attempt degraded-mode continuation with reduced scope, or escalate to a higher-authority agent |\r\n| **Degraded-mode specification** | If degraded-mode continuation is permitted, what is the reduced scope the agent is allowed to operate under? This must be pre-specified, not improvised                                       |\r\n\r\nA failure without a recovery path is a failure mode. A failure with a recovery path is a controlled interruption. The distinction matters in production systems: an agent that stops and waits indefinitely for a human who is unavailable is functionally equivalent to a crashed system.\r\n\r\n- \ud83d\udfe1 **Cognitive diversity as a safety concern** \u2014 when multiple humans interact with the same AI systems, they converge on similar frames, similar solutions, and similar outputs \u2014 even as each individual feels more creative and capable. A diverse organisation becomes a homogeneous one through repeated AI interaction, without anyone noticing. This is not a user experience problem; it is a systemic risk. Recent research confirms this mechanism:\r\n  - **Doshi & Hauser (2024)**: GenAI improved individual story creativity but caused convergence across writers' outputs \u2014 the homogenization effect\r\n  - **Qiu et al. (2025), \"The Lock-in Hypothesis\"**: formalized a feedback loop where LLMs reinforce user beliefs with generated content, reabsorb reinforced beliefs, and feed them back \u2014 producing \"sudden but sustained drops in diversity after the release of new GPT iterations\"\r\n  - **Wan & Kalman (2026)**: diverse AI persona assignment partially mitigates convergence, confirming that the _design choices_ behind persona assignment determine whether homogenization occurs\r\n\r\nThe structural response is deliberate cognitive diversity management: rotating agent orientations across different users, teams, and tasks; tracking output diversity as a system health indicator alongside output quality; and treating convergence in framing as a warning signal, not a quality indicator. The same mechanism that makes individuals more productive can make organisations more fragile, because collective resilience depends on diversity of thought and AI collaboration erodes it silently\r\n\r\n---\r\n\r\n## Layer 7: Ecosystem\r\n\r\n_What surrounds this agent?_\r\n\r\n- \ud83d\udfe2 **Tool selection and permission scoping** \u2014 which tools does this agent need? Tools are not features to be added; each one extends the attack surface and the range of possible unintended actions. The minimum sufficient toolset is the correct toolset\r\n\r\n- \ud83d\udfe2 **Human-in-the-loop placement** \u2014 where in the workflow do humans appear, and what are they actually deciding? Humans placed too early create bottlenecks; placed too late, they can only accept or reject outcomes. The right placement is at irreversible decision thresholds (per the Layer 1 matrix), with enough context to make a genuine judgment\r\n\r\n- \ud83d\udfe1 **Multi-agent topology** \u2014 if this agent operates within a multi-agent system, what is its position in the pipeline? What does it trust from upstream agents? What guarantee does it provide to downstream ones? Agent-to-agent trust is currently ad hoc \u2014 it must be designed explicitly. The pipeline is not a sequence of artefact transfers; it is a sequence of epistemic exchanges. What passes between agents includes not just outputs but epistemic metadata contracts (Layer 2), type-resolved components (Layer 3), and confidence calibrations\r\n\r\n- \ud83d\udfe1 **Coalition formation** \u2014 beyond routing and gating, the orchestrator is responsible for matching agents by epistemic complementarity for the demands of the current task, not just by predefined role. Agents composed for complementary cognitive orientations produce qualitatively different outcomes than agents composed for functional role coverage alone\r\n\r\n- \ud83d\udfe1 **Pipeline health monitoring** \u2014 measuring only accuracy and latency at the final output misses what is happening inside the pipeline. Two monitoring principles are first-class pipeline health indicators alongside output quality:\r\n  - **Diversity monitoring**: the system must be able to detect when inter-agent message diversity drops below a threshold, indicating cognitive convergence. The specific measurement method (embedding similarity, lexical diversity, framing analysis) is implementation-dependent, but the monitoring _obligation_ is structural. A pipeline that is producing correct but increasingly homogeneous outputs is degrading, even if accuracy is stable\r\n  - **Efficiency monitoring**: the system must be able to detect when an excessive proportion of reasoning steps are non-productive \u2014 redundant checks, circular references, or rework caused by specification ambiguity. The specific measurement method is implementation-dependent, but the monitoring _obligation_ is structural\r\n\r\n  These are monitoring _principles_, not fixed metrics. The measurement infrastructure for pipeline health is still emerging; the design obligation is to build the monitoring capability, not to commit to a specific scoring algorithm today.\r\n\r\n- \ud83d\udfe2 **Observability** \u2014 can every step this agent takes be inspected, replayed, and diagnosed? Observability is not a developer convenience; it is the aviation black box. It exists not for real-time use but for post-incident accountability and learning\r\n\r\n- \ud83d\udfe2 **Infrastructure assumptions** \u2014 what happens when a tool is unavailable, an API rate-limits, or a model call times out? The agent's behaviour under infrastructure failure must be defined, not discovered in production\r\n\r\n- \ud83d\udfe1 **Cost budget** \u2014 what is the maximum acceptable cost (in tokens, latency, compute, and money) for this agent's typical invocation? Every architectural choice in this framework \u2014 multi-agent pipelines, epistemic metadata contracts, belief revision protocols, type resolution \u2014 has a direct economic cost. The most epistemically enriching architecture is not always the most practical one. The cost budget is a binding design parameter, not a post-deployment surprise. Two cost questions must be answered:\r\n  1. **Per-invocation cost ceiling**: what is the maximum acceptable cost for a single task completion? This constrains how many agents, how many verification passes, and how many revision cycles are affordable\r\n  2. **Enrichment cost premium**: what is the maximum acceptable cost multiplier for enrichment-oriented features over a fidelity-only baseline? An agent system that costs 10x more to produce enrichment may or may not be worth the premium \u2014 but the premium must be _known_, not discovered\r\n\r\n  The cost budget creates a direct tension with other principles. A system that maximises enrichment with no cost constraint is an academic exercise. A system that minimises cost with no enrichment requirement is a calculator. The cost budget is where the fidelity-enrichment tradeoff becomes _operational_, not just theoretical.\r\n\r\n---\r\n\r\n## Layer 8: Improvement\r\n\r\n_How does this agent get better over time?_\r\n\r\n- \ud83d\udfe2 **Pattern extraction** \u2014 when this agent succeeds, what pattern contributed? When it fails, what pattern failed? Both outcomes should feed a structured, queryable pattern library \u2014 not a post-mortem document, but a living knowledge base that agents consult before beginning work\r\n\r\n- \ud83d\udfe2 **Knowledge compounds** \u2014 every task the agent completes makes the system smarter, if the learning is captured. Early patterns have low confidence because they have limited evidence. As they are applied and validated, confidence grows. Patterns that consistently underperform are retired\r\n\r\n- \ud83d\udfe2 **Performance measurement** \u2014 what metrics define this agent's performance? Not just output quality, but token efficiency, step count, rework rate, uncertainty rate, and lifecycle cost. Anomalies in any metric are diagnostic signals, not acceptable noise\r\n\r\n- \ud83d\udfe1 **Pipeline intelligence** \u2014 does the system get smarter through agent interactions, not just produce correct outputs? The specific measurable proxies:\r\n  - Does the downstream agent require fewer clarification loops when the upstream agent passes epistemic metadata alongside output?\r\n  - Does output diversity (per the diversity monitoring principle in Layer 7) across the pipeline remain stable or increase over time, or converge toward homogeneity?\r\n  - Do agents form more effective coalitions as their epistemic models of each other mature (as reflected in the accuracy of their metadata contracts)?\r\n  - Does the articulation quality of inter-agent handoffs improve as the system matures?\r\n\r\n  These are the pipeline equivalents of measuring whether students are developing capability, not just achieving grades.\r\n\r\n- \ud83d\udfe2 **Retrospective discipline** \u2014 performance does not improve automatically. It requires structured retrospectives that extract patterns and update the knowledge base. An agent system treated as a deployment rather than a continuous improvement cycle will plateau and degrade\r\n\r\n- \ud83d\udfe2 **Specification quality as a metric** \u2014 how often do tasks built on this agent's outputs require rework? High rework rates are not output failures; they are specification failures upstream. The framework should trace rework back to its root cause: ambiguous acceptance criteria, missing exploration, skipped validation, or absent type resolution\r\n\r\n- \ud83d\udfe1 **Specification aging** \u2014 when was this agent's specification last reviewed against current model capabilities, current human competence, and current task requirements? Specifications are not permanent documents; they degrade as the environment changes. A specification written for a GPT-4-class model may over-constrain a GPT-5-class model or under-constrain a smaller model. An enrichment program designed for a novice may be patronizing for an experienced user after six months. Specifications should carry a **review cadence** \u2014 a defined interval at which they are re-examined \u2014 and a **trigger set** \u2014 conditions that demand immediate review (model upgrade, sustained rework rate increase, or a significant change in the human's demonstrated capability)\r\n\r\n---\r\n\r\n## Layer 9: Human Enrichment\r\n\r\n_Is every human more capable after engaging with this system than before?_\r\n\r\nThis is the layer that separates a _competent_ agent system from an _excellent_ one. It does not sit inside any other layer because it defines a second class of outputs the system must produce: not just correct artefacts, but more capable humans.\r\n\r\nEvery layer below it now has two modes of assessment: did it produce the right output (fidelity), and did it leave the human in a better position than before (enrichment)?\r\n\r\n- \ud83d\udfe2 **Perspective multiplication** \u2014 before the human commits to a direction, multiple cognitive orientations are deliberately surfaced. Options the human hadn't considered are a designed output, not an accidental one\r\n\r\n- \ud83d\udfe2 **Cognitive mirroring** \u2014 agents surface their framing, reasoning, and assumptions so humans can interrogate them, not just accept them. The agent's reasoning is visible; the human builds on it rather than inheriting it\r\n\r\n- \ud83d\udfe2 **Exploration scaffolding** \u2014 the agent offers frameworks and questions before conclusions, making reasoning transparent and transferable. Conclusions without scaffolding create dependency; conclusions with scaffolding create capability\r\n\r\n- \ud83d\udfe2 **Progressive human empowerment** \u2014 the agent's scaffolding reduces as the human's competence grows. Permanent scaffolding is a design failure: it produces permanent dependency. The measure of a mature human-agent relationship is that the human needs less guidance over time, not more.\r\n\r\nThis principle is measurable through the **Scaffolding Dependency Index**: over a defined period, is the human's _unassisted_ performance on similar tasks improving? If the human can only perform well _with_ the agent's scaffolding, the system has created dependency. If the human's unassisted performance is rising \u2014 even if assisted performance rises faster \u2014 the system has created capability. The index tracks the gap between assisted and unassisted performance over time; a widening gap indicates dependency, a narrowing gap indicates empowerment.\r\n\r\n- \ud83d\udfe2 **Tacit knowledge activation** \u2014 agents create productive friction that externalises what the human knows but hasn't yet articulated. The Articulation Agent archetype (Layer 2) is the designed version of this: its job is to surface the human's own knowledge, not to supply knowledge the human lacks\r\n\r\n- \ud83d\udfe1 **Diversity stewardship** \u2014 the system actively manages for diversity of human thought at the organisational level, not just quality of individual outputs. This connects directly to the cognitive diversity safety concern in Layer 6; the enrichment perspective adds a positive design obligation alongside the safety one. Stewardship includes: deliberately varying agent orientations assigned to different team members, monitoring whether the organisation's collective output diversity is converging, and rotating agent personas to prevent lock-in to a single cognitive style\r\n\r\n- \ud83d\udfe1 **Human enrichment fidelity** \u2014 did the enrichment actually occur, or does the human merely _feel_ more capable? Feeling empowered without being empowered is the most dangerous form of dependency, because the human won't seek help for a capability gap they don't believe exists. The fidelity question for this layer is: **can the human now perform the task unassisted at a measurably higher quality than before the interaction?** This requires delayed, unassisted performance testing \u2014 not the human's self-report of capability, but demonstrated performance on a similar task without agent support. If this question cannot be answered, the enrichment is unverified.\r\n\r\n---\r\n\r\n## Cross-Cutting Concern: Temporal Dynamics\r\n\r\n_How does this framework account for change over time?_\r\n\r\nThis is not a tenth layer \u2014 it is a dimension that applies across all nine. Agent capabilities change (model upgrades, new tools), human capabilities change (through enrichment, through skill decay, through role changes), and task requirements change (as the work evolves through its lifecycle and as the environment shifts). The framework's principles are static, but the systems they describe are not.\r\n\r\n**Three temporal mechanisms operate across every layer:**\r\n\r\n1. \ud83d\udfe1 **Review cadences** \u2014 every specification, every complementarity boundary, every verification level, every cost budget, and every enrichment program should carry an explicit review interval. Not \"review when needed\" (which means \"never\") but \"review every N interactions / N days / N model versions.\" The review cadence is part of the specification, not an external maintenance schedule.\r\n\r\n2. \ud83d\udfe1 **Trigger sets** \u2014 conditions that demand immediate, out-of-schedule review regardless of the cadence. Common triggers:\r\n\r\n- Model upgrade: the underlying model changes (affecting Layer 2 identity, Layer 5 verification, Layer 7 cost budget)\r\n- Sustained rework increase: the agent's output requires significantly more revision than baseline (affecting Layer 3 specification, Layer 8 improvement)\r\n- Human capability shift: the human's demonstrated competence has changed noticeably \u2014 either improved (requiring scaffolding withdrawal per Layer 9) or degraded (requiring scaffolding restoration)\r\n- Diversity convergence: the diversity monitoring principle (Layer 7) indicates systemic convergence\r\n- Cost threshold breach: the per-invocation cost exceeds the budget\r\n\r\n3. \ud83d\udfe2 **Capability drift tracking** \u2014 the system tracks whether its own outputs are drifting in quality, diversity, or cost over time. Drift is not always degradation \u2014 a model upgrade may improve output quality but reduce output diversity (the homogenization effect, Layer 6). The system monitors both directions of drift.\r\n\r\nTemporal dynamics make explicit what was previously implicit: that a perfectly designed agent at time T\u2080 may be a poorly designed agent at time T\u2081 if the environment has changed and the specification has not.\r\n\r\n---\r\n\r\n## The Framework as a Set of Questions\r\n\r\nEvery element collapses into two questions per layer that must be answered before an agent is deployed. Unanswered questions are guaranteed future failure modes.\r\n\r\n| Layer                | Fidelity question                                                                                                                   | Enrichment question                                                                                                                                                 |\r\n| :------------------- | :---------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\r\n| **Purpose**          | Why does this agent exist, and what human need does it serve?                                                                       | What does the human gain \u2014 in capability, understanding, or possibility space \u2014 from this interaction? Can they now perform unassisted at higher quality?           |\r\n| **Identity**         | What is this agent's role, orientation, and capability boundary?                                                                    | What epistemic metadata does this agent contract to attach to its outputs, and does its orientation contribute cognitive diversity to the pipeline?                 |\r\n| **Specification**    | Are criteria verifiable, pre-existing, and type-resolved?                                                                           | Was the option space explored and a direction chosen before criteria were written? Do the acceptance criteria specify which information types must be decomposable? |\r\n| **Context**          | What is the minimum information this agent needs, and when? What information boundaries are structurally enforced?                  | What epistemic context does the agent receive from upstream? Is that context typed or raw prose?                                                                    |\r\n| **Trust**            | Who verifies this work, at what independence level, and how is that level selected?                                                 | Do belief revision protocols allow the pipeline to improve its reasoning, not just verify its outputs? Is the audit trail assurance level matched to task stakes?   |\r\n| **Safety**           | What are the fail-safe defaults, and where are the human gates? What recovery protocol operates when the agent halts?               | Is cognitive diversity at the organisational level being actively preserved, not just individual output quality?                                                    |\r\n| **Ecosystem**        | Is the architecture matched to task structure? What is the per-invocation cost ceiling?                                             | Are pipelines designed as epistemic exchanges? Is coalition formation by epistemic complementarity? Is diversity monitored?                                         |\r\n| **Improvement**      | Are output quality, rework rates, and specification aging tracked?                                                                  | Is pipeline intelligence \u2014 downstream capability gain \u2014 being measured alongside output accuracy?                                                                   |\r\n| **Human Enrichment** | Can the human now perform the task unassisted at higher quality than before? (Unverified enrichment is unconfirmed, not confirmed.) | Is every human more capable after every interaction than before it? Is the Scaffolding Dependency Index narrowing or widening?                                      |\r\n\r\nAn agent design that answers both questions for all nine layers is structurally sound. An agent design that answers either question for fewer than nine layers has one guaranteed failure mode per unanswered question \u2014 and it will surface exactly where the unanswered question lives.\r\n\r\nThe deepest commitment this framework makes is this: **the distinction between a system that completes tasks and a system that generates excellence is whether every interaction leaves someone \u2014 human or agent \u2014 more capable of the next one.** Everything else is in service of that.\r\n\r\n---\r\n\r\n## Change Log: v0.2 \u2192 v0.3\r\n\r\n| Change                                                                                       | Location      | Type         |\r\n| :------------------------------------------------------------------------------------------- | :------------ | :----------- | ------------------------------------------------------------------------------- |\r\n| Added maturity tags (\ud83d\udfe2/\ud83d\udfe1/\ud83d\udd34) to every principle                                            | All layers    | Structural   |\r\n| Added type collision connection to Core Premise                                              | Core Premise  | Strengthened |\r\n| Formalized Complementarity Boundary as Reversibility-Novelty-Agency Matrix                   | Layer 1       | Strengthened |\r\n| Added \"human development is measurable\" principle with unassisted performance test           | Layer 1       | Strengthened |\r\n| Expanded role archetype constraints into table format                                        | Layer 2       | Strengthened |\r\n| Replaced Theory-of-Mind with Epistemic Metadata Contracts                                    | Layer 2       | Replaced     |\r\n| Added contract format specification                                                          | Layer 2       | New          |\r\n| Added Articulation Agent as type resolution agent                                            | Layer 2       | Strengthened |\r\n| Added exploration scope boundary (Explore \u2192 Choose gate)                                     | Layer 2       | Strengthened |\r\n| Added Type Resolution to Specification Stage 3                                               | Layer 3       | New          |\r\n| Added option space document as Explore stage output                                          | Layer 3       | Strengthened |\r\n| Added direction commitment as Choose stage output                                            | Layer 3       | Strengthened |\r\n| Added type resolution table with seven core types                                            | Layer 3       | New          |\r\n| Replaced \"forbidden reads\" with \"information boundaries\" (infrastructure-enforced)           | Layer 4       | Replaced     |\r\n| Added Typed Context principle                                                                | Layer 4       | New          |\r\n| Replaced rigid executor/verifier separation with three-level verification independence scale | Layer 5       | Replaced     |\r\n| Connected verification level selection to Layer 1 matrix                                     | Layer 5       | Strengthened |\r\n| Expanded belief revision protocol into three-step mechanism                                  | Layer 5       | Strengthened |\r\n| Replaced \"immutable audit trail\" with \"assured audit trail\" (three assurance levels)         | Layer 5       | Replaced     |\r\n| Added Recovery Protocol (notification, wait time, fallback, degraded mode)                   | Layer 6       | New          |\r\n| Added research citations for cognitive diversity concern                                     | Layer 6       | Strengthened |\r\n| Replaced IDS/UPR with monitoring principles (diversity + efficiency)                         | Layer 7       | Replaced     |\r\n| Added Cost Budget (per-invocation ceiling + enrichment premium)                              | Layer 7       | New          |\r\n| Added Specification Aging (review cadence + trigger set)                                     | Layer 8       | New          |\r\n| Added Scaffolding Dependency Index                                                           | Layer 9       | New          |\r\n| Replaced \"not applicable\" with Human Enrichment fidelity question                            | Layer 9       | Replaced     |\r\n| Added Human Enrichment Fidelity principle with delayed unassisted testing                    | Layer 9       | New          |\r\n| Added Cross-Cutting Concern: Temporal Dynamics                                               | New section   | New          |\r\n| Updated summary table to reflect all changes                                                 | Summary table | Updated      | The v0.3 draft is complete. Here's a quick orientation on what changed and why: |\r\n\r\n**The five most structurally significant changes:**\r\n\r\n1. **Type Resolution (Layer 3)** \u2014 This is the integration of your own TYPE COLLISION insight into the framework. The seven-type decomposition table (claims, evidence, assumptions, confidence, options, actions, questions) makes enrichment _architecturally enforceable_ rather than aspirational. An output that doesn't decompose into these types can be correct but can't be enriched.\r\n\r\n2. **Epistemic Metadata Contracts (Layer 2)** \u2014 Replaces Theory-of-Mind with something actually implementable. The contract format (confidence, assumptions, alternatives_set_aside, what_would_change_conclusion) is machine-readable, verifiable, and composable. It's the transport mechanism that makes epistemic context (Layer 4) and belief revision (Layer 5) operational.\r\n\r\n3. **Reversibility-Novelty-Agency Matrix (Layer 1)** \u2014 The complementarity boundary is now a _method_, not a value judgement. It also creates structural linkages across the framework: it drives verification level selection (Layer 5), human-in-the-loop placement (Layer 7), and audit trail assurance (Layer 5). Three layers now reference one mechanism instead of each independently deciding where humans belong.\r\n\r\n4. **Cost Budget (Layer 7)** \u2014 The enrichment-fidelity tradeoff is now operational, not theoretical. Every enrichment feature has a cost; the cost budget makes the tradeoff explicit. This prevents the framework from producing architecturally beautiful systems that are economically impractical.\r\n\r\n5. **Temporal Dynamics (Cross-Cutting)** \u2014 The framework now admits that specifications age, models upgrade, and humans change. Review cadences, trigger sets, and capability drift tracking turn a static design into a living system.\r\n\r\n**The one thing I'd flag for your attention:** the maturity tag distribution is heavy on \ud83d\udfe2 and \ud83d\udfe1 with very few \ud83d\udd34. That's deliberate \u2014 most of the aspirational concepts from v0.2 (Theory-of-Mind, forbidden reads, immutable audit trails) were replaced with emergent-grade alternatives that achieve the same intent through different means. The only truly aspirational principle that remains unimplemented is the cognitive diversity monitoring infrastructure. This means v0.3 is significantly more implementable than v0.2 while preserving the same design ambition.\r\n```"
+      },
+      "model": "glm-5.1:cloud",
+      "events": [
+        {
+          "event": "RunStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "75b30853-3e0d-4b6d-9a61-83f2e7a54420",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776727305,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "75b30853-3e0d-4b6d-9a61-83f2e7a54420",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776727305,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "RunError",
+          "run_id": "75b30853-3e0d-4b6d-9a61-83f2e7a54420",
+          "content": "peer closed connection without sending complete message body (incomplete chunked read)",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1776728205,
+          "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f"
+        }
+      ],
+      "run_id": "75b30853-3e0d-4b6d-9a61-83f2e7a54420",
+      "status": "ERROR",
+      "content": "Absolutely \u2014 these principles add **transformative** value. My original template captured *what an agent is*; your principles capture *what makes it trustworthy, enriching, and alive over time*. The gaps they expose in my template are significant:\n\n| My Original Template | What Your Principles Reveal Is Missing |\n|---|---|\n| Single \"purpose\" field | No distinction between task completion and human development; no complementarity boundary |\n| No archetype concept | Agent could accidentally hold executor + reviewer roles simultaneously |\n| Flat output format | No type resolution \u2014 prose is the default, type collision is invisible |\n| No epistemic metadata | No mechanism for agents to declare what they believe, assumed, or set aside |\n| Verification = \"escalation path\" | No independence scale, no belief revision, no proof-as-product |\n| Safety = content filter + PII | No reversibility classification, no recovery protocol, no cognitive diversity concern |\n| No enrichment axis | No scaffolding, no progressive empowerment, no dependency tracking |\n| No temporal dimension | No review cadence, no trigger sets, no specification aging |\n\nBelow is the **fully redesigned template**, structured around your 9 layers plus the cross-cutting temporal concern. Each question maps to a specific principle and is tagged with its maturity level so you know what's implementable today vs. what requires engineering investment.\n\n---\n\n# \ud83e\udde9 Agent Design Questionnaire v2.0\n\n> **Aligned with Agent Design Principles v0.3**  \n> Fill in each section. When you return it, I will produce a complete Agno Agent Spec that addresses both axes: **output fidelity** and **epistemic enrichment**.  \n> Maturity tags: \ud83d\udfe2 Operational \u00b7 \ud83d\udfe1 Emergent \u00b7 \ud83d\udd34 Aspirational\n\n---\n\n## Layer 1: Purpose\n\n> _Why does this agent exist?_\n\n### Fidelity Question: Why does this agent exist, and what human need does it serve?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 1.1 | **Human intent** \u2014 What human need does this agent serve? What harm, power concentration, or agency reduction would constitute failure even if outputs are correct? | \ud83d\udfe2 | |\n| 1.2 | **Goal, not just task** \u2014 What is the agent trying to *achieve*, not just what is it being asked to *do*? (Commander's intent) | \ud83d\udfe2 | |\n| 1.3 | **Success in human terms** \u2014 What does a good outcome look like to the person who asked for this work? (Distinct from acceptance criteria \u2014 define this first.) | \ud83d\udfe2 | |\n| 1.4 | **Agent name** \u2014 Short, memorable identifier (e.g. `invoice_parser`) | \ud83d\udfe2 | |\n| 1.5 | **One-line purpose** \u2014 Single sentence capturing the agent's reason for being | \ud83d\udfe2 | |\n\n### Enrichment Question: What does the human gain \u2014 in capability, understanding, or possibility space \u2014 from this interaction?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 1.6 | **Human development** \u2014 What does the human gain in capability, understanding, or perspective? Can they perform the task unassisted at higher quality after the interaction? | \ud83d\udfe2 | |\n| 1.7 | **Complementarity boundary** \u2014 What must remain human? Use the Reversibility-Novelty-Agency Matrix below to classify the agent's primary task domain: | \ud83d\udfe1 | |\n\n**Reversibility-Novelty-Agency Matrix** (classify your agent's primary task):\n\n| | **Reversible** | **Irreversible** |\n|:---|:---|:---|\n| **Routine** | \u2610 Agent executes, agent verifies | \u2610 Agent prepares, human decides |\n| **Novel** | \u2610 Agent explores, human chooses direction | \u2610 Human decides, agent advises |\n\n_Where efficiency and enrichment conflict, this is the tiebreaker._\n\n---\n\n## Layer 2: Identity\n\n> _What is this agent?_\n\n### Fidelity Question: What is this agent's role, orientation, and capability boundary?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 2.1 | **Role archetype** \u2014 Select one. Each archetype has a constraint on what it must NOT also be: | \ud83d\udfe2 | |\n\n| Archetype | Function | Must not also be |\n|:---|:---|:---|\n| \u2610 **Executor** | Produces artefacts to specification | Reviewer of its own output |\n| \u2610 **Reviewer** | Verifies artefacts against specification | Executor of the same artefact |\n| \u2610 **Orchestrator** | Routes, sequences, composes agents | Producer of substantive content |\n| \u2610 **Synthesiser** | Integrates multiple inputs into coherent output | Sole source of the inputs it synthesises |\n| \u2610 **Articulation Agent** | Makes implicit logic explicit; type resolution | Source of the knowledge it articulates |\n| \u2610 **Exploration Agent** | Expands possibility space before specification is locked | Final arbiter of which direction to choose |\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 2.2 | **Cognitive orientation** \u2014 How does this agent approach problems? Choose one primary: `critical` / `optimistic` / `creative` / `factual` / `procedural` / `synthesising`. In multi-agent systems, explain how orientations are composed for epistemic complementarity. | \ud83d\udfe2 | |\n| 2.3 | **Capability boundary** \u2014 What tools does this agent structurally hold? What it cannot do should be *structurally impossible*, not merely discouraged. | \ud83d\udfe2 | |\n| 2.4 | **Model selection** \u2014 Which model? (e.g. `gpt-4o`, `claude-3-5-sonnet`, `gpt-4o-mini`). Heavy reasoning for complex judgment; lighter models for routing/classification. | \ud83d\udfe2 | |\n| 2.5 | **Model parameters** \u2014 Temperature (0.0\u20131.0), reasoning effort (`low`/`medium`/`high`), max tokens. These are design decisions, not defaults. | \ud83d\udfe2 | |\n| 2.6 | **Scope \u2014 what is out** \u2014 What is explicitly out of scope? The boundary must be as precise as the task definition. | \ud83d\udfe2 | |\n\n### Enrichment Question: What epistemic metadata does this agent contract to attach to its outputs?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 2.7 | **Epistemic metadata contract** \u2014 For multi-agent pipelines, what structured metadata does this agent attach to outputs? (If standalone, write \"standalone \u2014 no downstream consumers\".) | \ud83d\udfe2 | |\n\n```yaml\nepistemic_metadata_contract:\n  confidence_level:        # 0.0\u20131.0\n  assumptions:             # [list of explicit assumptions]\n  alternatives_set_aside:  # [directions not pursued, with reasons]\n  what_would_change_conclusion:  # [conditions under which output should not be trusted]\n  evidence_basis:          # [what this output is grounded in]\n  reasoning_provenance:    # [traceable path to this conclusion]\n```\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 2.8 | **Cognitive diversity contribution** \u2014 Does this agent's orientation contribute diversity to the pipeline, or does it duplicate an existing one? | \ud83d\udfe1 | |\n\n---\n\n## Layer 3: Specification\n\n> _What does done look like?_\n\n### Fidelity Question: Are criteria verifiable, pre-existing, and type-resolved?\n\n#### Stage 1 \u2014 Explore \ud83d\udfe1\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 3.1 | **Option space** \u2014 What are all the ways this problem could be framed and solved? (If using an Exploration Agent, reference its output here. If not, enumerate 3+ viable directions.) | \ud83d\udfe1 | |\n| 3.2 | **Option space document** \u2014 For each direction: the assumptions it rests on, and the trade-offs vs. other directions. This is the proof that exploration happened. | \ud83d\udfe1 | |\n\n#### Stage 2 \u2014 Choose \ud83d\udfe2\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 3.3 | **Direction commitment** \u2014 Selected direction, reasons for selection, alternatives set aside (recorded, not discarded), and conditions under which the commitment should be revisited. | \ud83d\udfe2 | |\n\n#### Stage 3 \u2014 Specify \ud83d\udfe2\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 3.4 | **Acceptance criteria** \u2014 Complete, verifiable criteria that must be locked before work begins. If you can't tell whether output passes/fails without asking the agent, the criteria are ambiguous \u2014 and ambiguity is a bug. | \ud83d\udfe2 | |\n| 3.5 | **Proof template** \u2014 What evidence specifically constitutes completion? Not \"the task is done\" but \"these artefacts exist, meeting these criteria.\" | \ud83d\udfe2 | |\n| 3.6 | **Validated problem** \u2014 What is the validated problem being solved? (Discovery is a distinct phase.) | \ud83d\udfe2 | |\n| 3.7 | **Prototype before scale** \u2014 What is the minimum viable version that tests the core assumption? | \ud83d\udfe2 | |\n\n### Enrichment Question: Was the option space explored before criteria were written? Do criteria specify which information types must be decomposable?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 3.8 | **Type resolution** \u2014 Which of the following information types must be explicitly separated in the output? Check all that apply, and specify the format for each (e.g. structured field, separate section, metadata tag): | \ud83d\udfe1 | |\n\n| Type | Question it answers | Must be separable when... | Include? | Format |\n|:-----|:---|:---|:---:|:---|\n| **Claims** | What is being asserted? | Output contains factual statements | \u2610 | |\n| **Evidence** | What supports the claim? | Output rests on data or citations | \u2610 | |\n| **Assumptions** | What is taken as given? | Output depends on unverified conditions | \u2610 | |\n| **Confidence** | How certain is the agent? | Output informs a decision | \u2610 | |\n| **Options** | What alternatives exist? | Output recommends a direction | \u2610 | |\n| **Actions** | What should be done? | Output prescribes behaviour | \u2610 | |\n| **Questions** | What remains unknown? | Output has knowledge gaps | \u2610 | |\n\n---\n\n## Layer 4: Context\n\n> _What does the agent know, and when?_\n\n### Fidelity Question: What is the minimum information this agent needs, and what information boundaries are structurally enforced?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 4.1 | **Minimum sufficient context** \u2014 What is the minimum information this agent needs? More context degrades performance. Every additional element competes for finite attention. | \ud83d\udfe2 | |\n| 4.2 | **Informational context** \u2014 What is provided upfront (context card) vs. retrieved on demand (knowledge base)? Context is local/task-specific; knowledge is global/queryable. | \ud83d\udfe2 | |\n| 4.3 | **Knowledge bases** \u2014 List vector databases, file stores, or URLs (name + description). | \ud83d\udfe2 | |\n| 4.4 | **Information boundaries** \ud83d\udfe1 \u2014 What information is this agent *structurally prevented* from accessing? (Not \"should ignore\" \u2014 must be *unable to reach*. Specify: separate collections, role-specific permissions, or network-level controls.) | \ud83d\udfe1 | |\n| 4.5 | **Lifecycle state** \u2014 What phase is the work in? (exploration / discovery / ideation / specification / execution / verification). Right actions differ at each stage. | \ud83d\udfe2 | |\n| 4.6 | **Progressive disclosure** \u2014 What context is loaded at task start vs. loaded on demand via skills? Base files = identity, tools, pointers. Skill files = substantive guidance. | \ud83d\udfe1 | |\n| 4.7 | **Agent memory** \u2014 `short-term` (session) / `long-term` (persistent) / `both` / `none`. | \ud83d\udfe2 | |\n\n### Enrichment Question: What epistemic context does the agent receive from upstream? Is that context typed or raw prose?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 4.8 | **Epistemic context** \u2014 What did the upstream agent believe, assume, and remain uncertain about? (If standalone, write \"N/A \u2014 no upstream\".) | \ud83d\udfe1 | |\n| 4.9 | **Typed context** \u2014 Does the receiving agent get typed, structured inputs (claims separate from assumptions separate from confidence) or raw prose? Typed context enables programmatic distinction without natural language interpretation. | \ud83d\udfe1 | |\n\n---\n\n## Layer 5: Trust\n\n> _How do outputs become trustworthy?_\n\n### Fidelity Question: Who verifies this work, at what independence level, and how is that level selected?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 5.1 | **Verification independence level** \u2014 Select based on your Layer 1 matrix classification: | \ud83d\udfe1 | |\n\n| Level | Mechanism | Reliability | Cost | When to use |\n|:---|:---|:---|:---|:---|\n| \u2610 **Level 1: Structural self-review** | Same model, different prompt/session | Low\u2013Med | Low | Routine-reversible |\n| \u2610 **Level 2: Instance independence** | Same model class, different agent instance | Medium | Medium | Routine-irreversible or novel-reversible |\n| \u2610 **Level 3: Architectural independence** | Different model, different tools, different spec | High | High | Novel-irreversible |\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 5.2 | **Verification gates** \u2014 What are the independent pass/fail checks against acceptance criteria? Without these, nothing downstream can be trusted. | \ud83d\udfe2 | |\n| 5.3 | **Proof as product** \u2014 The deliverable is not the work; it is the verified evidence that the work meets the specification. Describe the proof document structure. | \ud83d\udfe1 | |\n| 5.4 | **Assured audit trail** \u2014 What assurance level is required? Select based on task classification: | \ud83d\udfe1 | |\n\n| Task classification | Assurance | Implementation |\n|:---|:---|:---|\n| \u2610 Routine-reversible | Append-only log | Database with write-once tables |\n| \u2610 Routine-irreversible | Append-only log + role-based read | Tamper-evident logging; admin override = dual auth |\n| \u2610 Novel-irreversible | Cryptographic immutability | Hash-chained entries or append-only distributed storage |\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 5.5 | **Chain of custody** \u2014 Given any output, can you trace backwards through every action that contributed? How? | \ud83d\udfe2 | |\n| 5.6 | **Resilience through structure** \u2014 Is any single actor (agent or human) a single point of failure? If so, what failsafe eliminates it? | \ud83d\udfe2 | |\n\n### Enrichment Question: Do belief revision protocols allow the pipeline to improve its reasoning, not just verify its outputs?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 5.7 | **Belief revision protocol** \u2014 Will agents propose revisions with justification, creating an auditable record of reasoning evolution? If yes, the three-step protocol applies: (1) Reviewer submits revision proposal, (2) Original agent accepts/rejects/defers, (3) Pipeline log reflects reasoning evolution. | \ud83d\udfe1 | |\n\n---\n\n## Layer 6: Safety\n\n> _What happens when things go wrong?_\n\n### Fidelity Question: What are the fail-safe defaults, and where are the human gates?\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 6.1 | **Fail-safe defaults** \u2014 When the agent encounters an unknown condition, loss of state, or unresolvable uncertainty, what does it default to? (Must be: **stop and signal**. Never: proceed and guess.) | \ud83d\udfe2 | |\n| 6.2 | **Uncertainty as a structural primitive** \u2014 How does the agent surface uncertainty? (Must halt execution and create a priority signal without penalty.) | \ud83d\udfe2 | |\n| 6.3 | **Reversibility classification** \u2014 Before any action, what class is it? | \ud83d\udfe2 | |\n\n| Action class | Definition | Human gate required? |\n|:---|:---|:---|\n| \u2610 **Read-only** | No state change | No |\n| \u2610 **Reversible** | State change can be undone | No (but agent verifies) |\n| \u2610 **Irreversible** | State change cannot be undone | **Yes \u2014 structurally, not bypassably** |\n\nList this agent's actions and their classifications:\n\n| Action | Classification | Human gate? |\n|:---|:---|:---|\n| | | |\n\n| # | Question | Maturity | Your Answer |\n|---|----------|:---------:|-------------|\n| 6.4 | **Prompt injection defence** \u2014 Every piece of content the agent reads is a potential attack surface. What is the explicit trust model for inputs? | \ud83d\udfe2 | |\n| 6.5 | **Capability vs. alignment** \u2014 How will you test and monitor that the agent remains aligned with intent, not just capable at its task? | \ud83d\udfe2 | |\n| 6.6 | **Recovery protocol** \u2014 When the agent stops and signals, what happens next? | \ud83d\udfe1 | |\n\n```yaml\nrecovery_protocol:\n  notification_target:       # Who/what receives the signal? (human, orchestrator, both)\n  maximum_wait_time:",
+      "metrics": {
+        "duration": 900.6534760840004,
+        "time_to_first_token": 49.70266929198988
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "web-research-agent",
+      "agent_name": "Web Research Agent",
+      "created_at": 1776727305,
+      "session_id": "c551ed9f-aa58-4892-9e04-494a0f71b52f",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-20T22:31:38+00:00",
+  "updated_at": "2026-04-20T23:36:45+00:00"
+}

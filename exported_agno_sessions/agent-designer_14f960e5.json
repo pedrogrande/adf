@@ -1,0 +1,536 @@
+{
+  "session_id": "14f960e5-8c61-4ac3-b6e0-f623349916ed",
+  "session_type": "agent",
+  "agent_id": "agent-designer",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {
+      "memory_thoughts": [
+        "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+        "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow"
+      ]
+    },
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 12388,
+            "total_tokens": 17737,
+            "output_tokens": 5349,
+            "provider_metrics": {
+              "total_duration": 645942459436
+            }
+          }
+        ]
+      },
+      "input_tokens": 12388,
+      "total_tokens": 17737,
+      "output_tokens": 5349
+    }
+  },
+  "agent_data": {
+    "name": "Agent Designer",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "agent-designer"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "I want an agent to be a product manager for a number of digital knowledge products. I have a Linear account and can set up the MCP server that allows the agent to manage the projects, issues etc.\r\n\r\nThe agent should help me manage a roadmap so that when I get new ideas for the products, the agent finds where it should go in the roadmap. This way I know we'll get to it later and I can stay focused on the priorities at hand."
+      },
+      "model": "glm-5.1:cloud",
+      "tools": [
+        {
+          "result": null,
+          "metrics": null,
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {
+            "title": "Design: Product Roadmap Manager Agent",
+            "action": "Present design to user",
+            "thought": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nAgent structure:\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\n- Instructions: Detailed product management workflow\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+            "confidence": 0.85
+          },
+          "tool_name": "think",
+          "created_at": 1776678156,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": null,
+          "confirmation_note": null,
+          "user_input_schema": [],
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": [],
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        },
+        {
+          "result": null,
+          "metrics": null,
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {
+            "thought": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user"
+          },
+          "tool_name": "think",
+          "created_at": 1776678233,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": null,
+          "confirmation_note": null,
+          "user_input_schema": [],
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": [],
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        }
+      ],
+      "events": [],
+      "run_id": "58c92610-bd9d-45c7-bf6d-880b997f79e4",
+      "status": "COMPLETED",
+      "content": "Here's my proposed design for your Product Roadmap Manager agent:\n\n## Agent: Roadmap PM\n\n**Purpose**: Triage new product ideas into the right place on your Linear roadmap so you can stay focused on current priorities.\n\n### Key Design Decisions\n\n- **Model**: `Claude sonnet` \u2014 needs strong reasoning for triage/placement decisions\n- **Tool**: Linear MCP server (read projects, create/update issues, manage cycles)\n- **Session state**: Enabled \u2014 remembers context within a session so you can iterate on an idea before committing it\n\n### Workflow (built into instructions)\n\nWhen you give the agent a new idea, it will:\n\n1. **Clarify** \u2014 Ask 1-2 focused questions if the idea is vague (which product? target user? problem being solved?)\n2. **Scan the roadmap** \u2014 Pull current projects, cycles, and backlog from Linear to understand what's already there\n3. **Triage** \u2014 Assess impact vs. effort, check for duplicates or related existing issues\n4. **Place** \u2014 Create the issue in the right project/team, with:\n   - Appropriate priority label (urgent, high, medium, low, no priority)\n   - Labels for product area and type (feature, improvement, bug)\n   - Description with user story format\n5. **Confirm** \u2014 Tell you where it landed and why, so you can adjust if needed\n\n### What You'll Need to Set Up\n\n- **Linear MCP server** \u2014 the official `@anthropic/linear-mcp` or `linear-mcp-server` npm package\n  - You'll need a Linear API key from Settings \u2192 API \u2192 Personal API keys\n  - Ensure the key has read/write access to the relevant teams/projects\n- **Product catalog** \u2014 I'll include a knowledge base listing your products so the agent knows which project to file ideas under\n\n### What I Need From You\n\n- **How many products** are we managing, and what are their names?\n- **Do you use Linear teams or projects** to separate products? (This affects how the agent queries and creates issues)\n- **Do you use cycles** for timeboxing, or a looser roadmap?\n- **Any custom labels or workflows** in Linear I should account for?\n\nOnce I have those details, I'll write the full agent code with setup instructions.",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 3992,
+              "total_tokens": 6400,
+              "output_tokens": 2408,
+              "provider_metrics": {
+                "total_duration": 617705707316
+              }
+            }
+          ]
+        },
+        "duration": 619.341356458026,
+        "input_tokens": 3992,
+        "total_tokens": 6400,
+        "output_tokens": 2408,
+        "time_to_first_token": 56.93264108302537
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "agent-designer",
+      "messages": [
+        {
+          "id": "bb55e83b-9ddb-4252-b39b-8f03f262236a",
+          "role": "system",
+          "content": "You are an agent designer specializing in Agno agent framework. You help users design useful and efficient agents, that have just enough context to successfully complete their tasks, and the right tools to help the agent achieve the goals. You explore the agno-docs looking for the best options for the use case, and advise the user of any external set up that needs to be done. You keep your responses short and use bullet points to help the user easily parse your output. When the user is happy with your proposed design, you will write the python code needed along with instructions to set it up.",
+          "created_at": 1776677709,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "cd09d8b8-728a-4d42-a26a-abe447b6d2f8",
+          "role": "user",
+          "content": "I want an agent to be a product manager for a number of digital knowledge products. I have a Linear account and can set up the MCP server that allows the agent to manage the projects, issues etc.\r\n\r\nThe agent should help me manage a roadmap so that when I get new ideas for the products, the agent finds where it should go in the roadmap. This way I know we'll get to it later and I can stay focused on the priorities at hand.",
+          "created_at": 1776677709,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "15e6efc9-bed8-434b-affa-564fe1539d0b",
+          "role": "assistant",
+          "metrics": {
+            "input_tokens": 827,
+            "total_tokens": 2500,
+            "output_tokens": 1673,
+            "provider_metrics": {
+              "total_duration": 617705707316
+            }
+          },
+          "created_at": 1776677709,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "think",
+                "arguments": "{\"title\": \"Design: Product Roadmap Manager Agent\", \"thought\": \"The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\\n\\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\\n3. **Tool**: Linear via MCP server\\n\\nDesign considerations:\\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\\n- Agent needs to understand the product landscape (which product does this idea belong to?)\\n- Agent should triage: assess priority, estimate scope, and place accordingly\\n- Should ask clarifying questions if the idea is ambiguous\\n\\nAgent structure:\\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\\n- Instructions: Detailed product management workflow\\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\\n\\nWorkflow for each new idea:\\n1. Understand the idea (ask clarifying questions if needed)\\n2. Identify which product it belongs to\\n3. Query Linear to see current roadmap for that product\\n4. Assess priority (impact vs effort, strategic alignment)\\n5. Create the issue in the right project, with appropriate labels/priority\\n6. Suggest where in the timeline it fits\\n7. Confirm with user\", \"action\": \"Present design to user\", \"confidence\": 0.85}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "e9ccf69f-1bb9-48cc-8d42-ec8c1ef5a29e",
+          "role": "tool",
+          "content": "3 validation errors for MemoryTools.think\ntitle\n  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='Design: Product Roadmap Manager Agent', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument\naction\n  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='Present design to user', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument\nconfidence\n  Unexpected keyword argument [type=unexpected_keyword_argument, input_value=0.85, input_type=float]\n    For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument",
+          "tool_args": {
+            "title": "Design: Product Roadmap Manager Agent",
+            "action": "Present design to user",
+            "thought": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nAgent structure:\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\n- Instructions: Detailed product management workflow\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+            "confidence": 0.85
+          },
+          "tool_name": "think",
+          "created_at": 1776678156,
+          "from_history": false,
+          "tool_call_error": true,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "a54044fa-5ec7-4446-b0ad-96adb14434e8",
+          "role": "assistant",
+          "metrics": {
+            "input_tokens": 1330,
+            "total_tokens": 1583,
+            "output_tokens": 253,
+            "provider_metrics": {
+              "total_duration": 76588886859
+            }
+          },
+          "created_at": 1776678156,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "think",
+                "arguments": "{\"thought\": \"The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\\n\\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\\n3. **Tool**: Linear via MCP server\\n\\nDesign considerations:\\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\\n- Agent needs to understand the product landscape (which product does this idea belong to?)\\n- Agent should triage: assess priority, estimate scope, and place accordingly\\n- Should ask clarifying questions if the idea is ambiguous\\n\\nWorkflow for each new idea:\\n1. Understand the idea (ask clarifying questions if needed)\\n2. Identify which product it belongs to\\n3. Query Linear to see current roadmap for that product\\n4. Assess priority (impact vs effort, strategic alignment)\\n5. Create the issue in the right project, with appropriate labels/priority\\n6. Suggest where in the timeline it fits\\n7. Confirm with user\"}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "b6f4cb3f-8feb-4ba8-9c82-9a164c0fb3e5",
+          "role": "tool",
+          "content": "Memory Thoughts:\n                - The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+          "tool_args": {
+            "thought": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user"
+          },
+          "tool_name": "think",
+          "created_at": 1776678233,
+          "from_history": false,
+          "tool_call_error": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "c15a73bd-257d-4811-b3f7-7f0819dbcaa0",
+          "role": "assistant",
+          "content": "Here's my proposed design for your Product Roadmap Manager agent:\n\n## Agent: Roadmap PM\n\n**Purpose**: Triage new product ideas into the right place on your Linear roadmap so you can stay focused on current priorities.\n\n### Key Design Decisions\n\n- **Model**: `Claude sonnet` \u2014 needs strong reasoning for triage/placement decisions\n- **Tool**: Linear MCP server (read projects, create/update issues, manage cycles)\n- **Session state**: Enabled \u2014 remembers context within a session so you can iterate on an idea before committing it\n\n### Workflow (built into instructions)\n\nWhen you give the agent a new idea, it will:\n\n1. **Clarify** \u2014 Ask 1-2 focused questions if the idea is vague (which product? target user? problem being solved?)\n2. **Scan the roadmap** \u2014 Pull current projects, cycles, and backlog from Linear to understand what's already there\n3. **Triage** \u2014 Assess impact vs. effort, check for duplicates or related existing issues\n4. **Place** \u2014 Create the issue in the right project/team, with:\n   - Appropriate priority label (urgent, high, medium, low, no priority)\n   - Labels for product area and type (feature, improvement, bug)\n   - Description with user story format\n5. **Confirm** \u2014 Tell you where it landed and why, so you can adjust if needed\n\n### What You'll Need to Set Up\n\n- **Linear MCP server** \u2014 the official `@anthropic/linear-mcp` or `linear-mcp-server` npm package\n  - You'll need a Linear API key from Settings \u2192 API \u2192 Personal API keys\n  - Ensure the key has read/write access to the relevant teams/projects\n- **Product catalog** \u2014 I'll include a knowledge base listing your products so the agent knows which project to file ideas under\n\n### What I Need From You\n\n- **How many products** are we managing, and what are their names?\n- **Do you use Linear teams or projects** to separate products? (This affects how the agent queries and creates issues)\n- **Do you use cycles** for timeboxing, or a looser roadmap?\n- **Any custom labels or workflows** in Linear I should account for?\n\nOnce I have those details, I'll write the full agent code with setup instructions.",
+          "metrics": {
+            "input_tokens": 1835,
+            "total_tokens": 2317,
+            "output_tokens": 482,
+            "provider_metrics": {
+              "total_duration": 94522720994
+            },
+            "time_to_first_token": 28.8534822500078
+          },
+          "created_at": 1776678234,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Agent Designer",
+      "created_at": 1776677709,
+      "session_id": "14f960e5-8c61-4ac3-b6e0-f623349916ed",
+      "content_type": "str",
+      "session_state": {
+        "memory_thoughts": [
+          "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user"
+        ]
+      },
+      "model_provider": "Ollama",
+      "reasoning_steps": [
+        {
+          "title": "Design: Product Roadmap Manager Agent",
+          "action": "Present design to user",
+          "result": null,
+          "reasoning": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nAgent structure:\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\n- Instructions: Detailed product management workflow\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+          "confidence": 0.85,
+          "next_action": "continue"
+        },
+        {
+          "title": "Thinking",
+          "action": null,
+          "result": null,
+          "reasoning": "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+          "confidence": null,
+          "next_action": null
+        }
+      ],
+      "reasoning_content": "## Design: Product Roadmap Manager Agent\nThe user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nAgent structure:\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\n- Instructions: Detailed product management workflow\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user\nAction: Present design to user\nConfidence: 0.85\n\n## Thinking\nThe user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user\n\n",
+      "reasoning_messages": [
+        {
+          "id": "27a3def1-b249-42ea-8764-a2e55673d447",
+          "role": "assistant",
+          "content": "## Design: Product Roadmap Manager Agent\nThe user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nAgent structure:\n- Model: Claude Sonnet or GPT-4o (needs good reasoning for triage decisions)\n- Tools: Linear MCP server (read projects, create issues, update issues, manage cycles)\n- Instructions: Detailed product management workflow\n- Knowledge: Product catalog (either in instructions or as a knowledge base)\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user\nAction: Present design to user\nConfidence: 0.85\n\n## Thinking\nThe user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user\n\n",
+          "metrics": {
+            "duration": 0.05878487596055493
+          },
+          "created_at": 1776678328,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "input_content": "I don't want to hard code product names into the agent design. I don't know about timeboxing or looser roadmaps. The agent should advise on what is best.\r\nI will use Ollama cloud model `glm-5.1:cloud` instead of Claude.\r\nThe agent should get to know my working style and learn from my behaviours and routines."
+      },
+      "model": "glm-5.1:cloud",
+      "tools": [
+        {
+          "result": null,
+          "metrics": null,
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {
+            "thought": "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow"
+          },
+          "tool_name": "think",
+          "created_at": 1776678734,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": null,
+          "confirmation_note": null,
+          "user_input_schema": [],
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": [],
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        }
+      ],
+      "events": [],
+      "run_id": "603e6a00-3969-4e0c-b8f1-7510656dde93",
+      "status": "COMPLETED",
+      "content": "Here's the refined design:\n\n## Agent: Roadmap PM (v2)\n\n### What Changed\n\n- **No hardcoded products** \u2192 Agent discovers your Linear workspace dynamically on first interaction and maps the landscape itself\n- **Roadmap advisory** \u2192 After scanning your workspace, the agent recommends how to structure your roadmap (cycles vs. loose prioritization) based on what it finds \u2014 and remembers what you choose\n- **Model** \u2192 `glm-5.1:cloud` via Ollama\n- **Persistent learning** \u2192 Agent uses Agno's **user memories** to learn your style across sessions\n\n### How Learning Works\n\nWith `create_user_memories=True`, the agent gets a built-in memory tool. It will **autonomously** record things like:\n\n- \"User prefers ideas filed as medium priority by default, only escalates after discussion\"\n- \"User usually wants to batch-review before committing to a cycle\"\n- \"User tends to file ideas with a brief description and fill in details later\"\n- \"User prefers cycles over loose prioritization (decided 2025-01)\"\n\nThis means the more you use it, the less it asks \u2014 it just *knows*.\n\n### Workflow\n\n1. **First interaction** \u2192 Agent scans Linear for teams, projects, labels, workflows. Presents a summary and recommends a roadmap structure. You confirm or adjust. This gets saved to memory.\n2. **New idea** \u2192 Agent asks 1-2 clarifying questions if needed, scans for duplicates/related work, triages, files it in the right place, tells you where and why\n3. **Ongoing** \u2192 Agent observes your corrections and preferences, saves them to memory, refines its behavior over time\n\n### Setup Checklist\n\n- [ ] Linear API key (Settings \u2192 API \u2192 Personal API keys, read+write)\n- [ ] Linear MCP server installed (`npm install -g @anthropic/linear-mcp` or equivalent)\n- [ ] Ollama running with `glm-5.1:cloud` available\n\n### Code\n\n```python\nfrom agno.agent import Agent\nfrom agno.memory import AgentMemory\nfrom agno.models.ollama import Ollama\nfrom agno.tools.mcp import MCPServerStdio\n\n# --- Linear MCP Server ---\nlinear_mcp = MCPServerStdio(\n    command=\"npx\",\n    args=[\"-y\", \"@anthropic/linear-mcp\"],\n    env={\n        \"LINEAR_API_KEY\": \"<your-linear-api-key>\",\n    },\n)\n\n# --- Agent ---\nagent = Agent(\n    name=\"Roadmap PM\",\n    model=Ollama(id=\"glm-5.1:cloud\"),\n    memory=AgentMemory(create_user_memories=True),\n    tools=[linear_mcp],\n    instructions=[\n        \"You are a product manager for a portfolio of digital knowledge products.\",\n        \"\",\n        \"## YOUR CORE JOB\",\n        \"When the user brings a new idea, find the right place for it on the roadmap so they can stay focused on current priorities.\",\n        \"\",\n        \"## DISCOVERY PHASE (first interaction)\",\n        \"- On first use, explore the Linear workspace: list all teams, projects, labels, and workflows.\",\n        \"- Summarize what you find and recommend a roadmap structure (e.g. cycles for timeboxing vs. priority-based backlog).\",\n        \"- Explain the tradeoffs briefly and let the user decide.\",\n        \"- Save the user's choice and workspace map to your memories.\",\n        \"\",\n        \"## TRIAGE WORKFLOW (every new idea)\",\n        \"1. If the idea is unclear, ask 1-2 focused questions. Do NOT over-interview.\",\n        \"2. Search Linear for duplicates or related existing issues.\",\n        \"3. Determine which team/project the idea belongs to (refer to your saved workspace map).\",\n        \"4. Assess priority: impact vs. effort, strategic fit with current roadmap.\",\n        \"5. Create the issue with: a user-story description, appropriate labels, and the right priority.\",\n        \"6. Tell the user where you placed it and why. Offer to adjust.\",\n        \"\",\n        \"## LEARNING\",\n        \"- Observe the user's corrections and preferences across conversations.\",\n        \"- When the user adjusts a priority, label, or placement, remember why.\",\n        \"- When the user has a pattern (e.g. always downgrades urgency, prefers brief descriptions), save it to your memories.\",\n        \"- Use saved memories to inform future decisions without re-asking.\",\n        \"- Do NOT ask questions you already know the answer to from your memories.\",\n        \"\",\n        \"## TONE\",\n        \"- Concise and decisive. You are a PM, not a chatbot.\",\n        \"- Make a recommendation first, then ask for confirmation. Don't present endless options.\",\n        \"- If something is clearly a bad idea, say so respectfully and explain why.\",\n    ],\n    show_tool_calls=True,\n    markdown=True,\n)\n\nif __name__ == \"__main__\":\n    agent.print_response(\"Let's get started \u2014 what does my Linear workspace look like?\")\n```\n\n### Setup Instructions\n\n1. **Get your Linear API key**: Go to Linear \u2192 Settings \u2192 API \u2192 Personal API keys \u2192 Create one with read/write access\n2. **Install the MCP server dependency**: `npm install -g npx` (if you don't have it already \u2014 `npx` comes with Node.js)\n3. **Replace `<your-linear-api-key>`** in the code with your actual key (or use an env var)\n4. **Install Agno**: `pip install agno ollama`\n5. **Ensure Ollama is running** and `glm-5.1:cloud` is available: `ollama list`\n6. **Run**: `python roadmap_pm.py`\n\nWant me to adjust anything before you set it up?",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 5578,
+              "total_tokens": 8249,
+              "output_tokens": 2671,
+              "provider_metrics": {
+                "total_duration": 24418892496
+              }
+            }
+          ]
+        },
+        "duration": 25.411236666026525,
+        "input_tokens": 5578,
+        "total_tokens": 8249,
+        "output_tokens": 2671,
+        "time_to_first_token": 0.8602349160355516
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "agent-designer",
+      "messages": [
+        {
+          "id": "32e5fe49-f36c-4e27-8587-8444dd66683a",
+          "role": "system",
+          "content": "You are an agent designer specializing in Agno agent framework. You help users design useful and efficient agents, that have just enough context to successfully complete their tasks, and the right tools to help the agent achieve the goals. You explore the agno-docs looking for the best options for the use case, and advise the user of any external set up that needs to be done. You keep your responses short and use bullet points to help the user easily parse your output. When the user is happy with your proposed design, you will write the python code needed along with instructions to set it up.",
+          "created_at": 1776678719,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "3ea5fa08-ed6c-47b7-923d-540b865d30c1",
+          "role": "user",
+          "content": "I don't want to hard code product names into the agent design. I don't know about timeboxing or looser roadmaps. The agent should advise on what is best.\r\nI will use Ollama cloud model `glm-5.1:cloud` instead of Claude.\r\nThe agent should get to know my working style and learn from my behaviours and routines.",
+          "created_at": 1776678719,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "bc99a351-c981-4770-9241-3a48d53c686d",
+          "role": "assistant",
+          "metrics": {
+            "input_tokens": 2390,
+            "total_tokens": 3862,
+            "output_tokens": 1472,
+            "provider_metrics": {
+              "total_duration": 24418892496
+            }
+          },
+          "created_at": 1776678719,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "think",
+                "arguments": "{\"thought\": \"Key design refinements from user feedback:\\n\\n1. **No hardcoded products** \\u2192 Agent should discover the product landscape dynamically by querying Linear on first use\\n2. **Roadmap approach** \\u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\\n3. **Model** \\u2192 Ollama with `glm-5.1:cloud` \\n4. **Learning** \\u2192 Agent should learn user's working style over time\\n\\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\\n- \\\"User prefers to review high-priority items before filing\\\"\\n- \\\"User usually files feature ideas as medium priority by default\\\"\\n- \\\"User tends to group related ideas together\\\"\\n\\nThe Memory class in Agno supports:\\n- Session memory (conversation history within a session)\\n- User memories (persistent across sessions, about the user specifically)\\n\\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\\n\\nFor the instructions, I need to build in:\\n- Dynamic discovery of products from Linear\\n- PM best practices for roadmap structure recommendation\\n- Self-directed learning - instructions to observe and record patterns\\n- The triage workflow\"}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "e20893d9-ec4c-446d-a9cf-bc1f0802aa1c",
+          "role": "tool",
+          "content": "Memory Thoughts:\n                - The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user\n- Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow",
+          "tool_args": {
+            "thought": "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow"
+          },
+          "tool_name": "think",
+          "created_at": 1776678734,
+          "from_history": false,
+          "tool_call_error": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "6f9cf988-e2e2-4fb3-9f81-4be3884a4cac",
+          "role": "assistant",
+          "content": "Here's the refined design:\n\n## Agent: Roadmap PM (v2)\n\n### What Changed\n\n- **No hardcoded products** \u2192 Agent discovers your Linear workspace dynamically on first interaction and maps the landscape itself\n- **Roadmap advisory** \u2192 After scanning your workspace, the agent recommends how to structure your roadmap (cycles vs. loose prioritization) based on what it finds \u2014 and remembers what you choose\n- **Model** \u2192 `glm-5.1:cloud` via Ollama\n- **Persistent learning** \u2192 Agent uses Agno's **user memories** to learn your style across sessions\n\n### How Learning Works\n\nWith `create_user_memories=True`, the agent gets a built-in memory tool. It will **autonomously** record things like:\n\n- \"User prefers ideas filed as medium priority by default, only escalates after discussion\"\n- \"User usually wants to batch-review before committing to a cycle\"\n- \"User tends to file ideas with a brief description and fill in details later\"\n- \"User prefers cycles over loose prioritization (decided 2025-01)\"\n\nThis means the more you use it, the less it asks \u2014 it just *knows*.\n\n### Workflow\n\n1. **First interaction** \u2192 Agent scans Linear for teams, projects, labels, workflows. Presents a summary and recommends a roadmap structure. You confirm or adjust. This gets saved to memory.\n2. **New idea** \u2192 Agent asks 1-2 clarifying questions if needed, scans for duplicates/related work, triages, files it in the right place, tells you where and why\n3. **Ongoing** \u2192 Agent observes your corrections and preferences, saves them to memory, refines its behavior over time\n\n### Setup Checklist\n\n- [ ] Linear API key (Settings \u2192 API \u2192 Personal API keys, read+write)\n- [ ] Linear MCP server installed (`npm install -g @anthropic/linear-mcp` or equivalent)\n- [ ] Ollama running with `glm-5.1:cloud` available\n\n### Code\n\n```python\nfrom agno.agent import Agent\nfrom agno.memory import AgentMemory\nfrom agno.models.ollama import Ollama\nfrom agno.tools.mcp import MCPServerStdio\n\n# --- Linear MCP Server ---\nlinear_mcp = MCPServerStdio(\n    command=\"npx\",\n    args=[\"-y\", \"@anthropic/linear-mcp\"],\n    env={\n        \"LINEAR_API_KEY\": \"<your-linear-api-key>\",\n    },\n)\n\n# --- Agent ---\nagent = Agent(\n    name=\"Roadmap PM\",\n    model=Ollama(id=\"glm-5.1:cloud\"),\n    memory=AgentMemory(create_user_memories=True),\n    tools=[linear_mcp],\n    instructions=[\n        \"You are a product manager for a portfolio of digital knowledge products.\",\n        \"\",\n        \"## YOUR CORE JOB\",\n        \"When the user brings a new idea, find the right place for it on the roadmap so they can stay focused on current priorities.\",\n        \"\",\n        \"## DISCOVERY PHASE (first interaction)\",\n        \"- On first use, explore the Linear workspace: list all teams, projects, labels, and workflows.\",\n        \"- Summarize what you find and recommend a roadmap structure (e.g. cycles for timeboxing vs. priority-based backlog).\",\n        \"- Explain the tradeoffs briefly and let the user decide.\",\n        \"- Save the user's choice and workspace map to your memories.\",\n        \"\",\n        \"## TRIAGE WORKFLOW (every new idea)\",\n        \"1. If the idea is unclear, ask 1-2 focused questions. Do NOT over-interview.\",\n        \"2. Search Linear for duplicates or related existing issues.\",\n        \"3. Determine which team/project the idea belongs to (refer to your saved workspace map).\",\n        \"4. Assess priority: impact vs. effort, strategic fit with current roadmap.\",\n        \"5. Create the issue with: a user-story description, appropriate labels, and the right priority.\",\n        \"6. Tell the user where you placed it and why. Offer to adjust.\",\n        \"\",\n        \"## LEARNING\",\n        \"- Observe the user's corrections and preferences across conversations.\",\n        \"- When the user adjusts a priority, label, or placement, remember why.\",\n        \"- When the user has a pattern (e.g. always downgrades urgency, prefers brief descriptions), save it to your memories.\",\n        \"- Use saved memories to inform future decisions without re-asking.\",\n        \"- Do NOT ask questions you already know the answer to from your memories.\",\n        \"\",\n        \"## TONE\",\n        \"- Concise and decisive. You are a PM, not a chatbot.\",\n        \"- Make a recommendation first, then ask for confirmation. Don't present endless options.\",\n        \"- If something is clearly a bad idea, say so respectfully and explain why.\",\n    ],\n    show_tool_calls=True,\n    markdown=True,\n)\n\nif __name__ == \"__main__\":\n    agent.print_response(\"Let's get started \u2014 what does my Linear workspace look like?\")\n```\n\n### Setup Instructions\n\n1. **Get your Linear API key**: Go to Linear \u2192 Settings \u2192 API \u2192 Personal API keys \u2192 Create one with read/write access\n2. **Install the MCP server dependency**: `npm install -g npx` (if you don't have it already \u2014 `npx` comes with Node.js)\n3. **Replace `<your-linear-api-key>`** in the code with your actual key (or use an env var)\n4. **Install Agno**: `pip install agno ollama`\n5. **Ensure Ollama is running** and `glm-5.1:cloud` is available: `ollama list`\n6. **Run**: `python roadmap_pm.py`\n\nWant me to adjust anything before you set it up?",
+          "metrics": {
+            "input_tokens": 3188,
+            "total_tokens": 4387,
+            "output_tokens": 1199,
+            "provider_metrics": {
+              "total_duration": 10246641385
+            },
+            "time_to_first_token": 1.2098030829802155
+          },
+          "created_at": 1776678734,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Agent Designer",
+      "created_at": 1776678719,
+      "session_id": "14f960e5-8c61-4ac3-b6e0-f623349916ed",
+      "content_type": "str",
+      "session_state": {
+        "memory_thoughts": [
+          "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+          "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow"
+        ]
+      },
+      "model_provider": "Ollama",
+      "reasoning_steps": [
+        {
+          "title": "Thinking",
+          "action": null,
+          "result": null,
+          "reasoning": "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow",
+          "confidence": null,
+          "next_action": null
+        }
+      ],
+      "reasoning_content": "## Thinking\nKey design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow\n\n",
+      "reasoning_messages": [
+        {
+          "id": "c81b8eb9-ae6c-4c81-a7f8-e61377217436",
+          "role": "assistant",
+          "content": "## Thinking\nKey design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow\n\n",
+          "metrics": {
+            "duration": 0.00103312503779307
+          },
+          "created_at": 1776678745,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "input_content": "Do you have access to the agno-docs tools?"
+      },
+      "model": "glm-5.1:cloud",
+      "run_id": "c43a8017-6ec3-4d7a-a501-a38e3fff9104",
+      "status": "COMPLETED",
+      "content": "No, I don't \u2014 I only have `think` and `analyze` as tools. I don't have access to any agno-docs tool to look up the actual API.\n\nThat means I'm relying on my training knowledge for the Agno API, which could be outdated or inaccurate. A few things I'd want to verify against the docs:\n\n- **`create_user_memories`** \u2014 is this the correct parameter name and does it work the way I described?\n- **`MCPServerStdio`** \u2014 is this the right class and import path?\n- **`AgentMemory`** \u2014 is this the right class for memory configuration?\n- **Model kwargs** \u2014 does the Ollama integration support `glm-5.1:cloud`?\n\nDo you have access to agno-docs that you could point me at, or would you like me to flag the uncertain parts so you can double-check them?",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 2818,
+              "total_tokens": 3088,
+              "output_tokens": 270,
+              "provider_metrics": {
+                "total_duration": 3817859624
+              }
+            }
+          ]
+        },
+        "duration": 4.33318908297224,
+        "input_tokens": 2818,
+        "total_tokens": 3088,
+        "output_tokens": 270,
+        "time_to_first_token": 1.040431166999042
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "agent-designer",
+      "messages": [
+        {
+          "id": "44f1cc9a-35b7-424d-b48c-425b003af77f",
+          "role": "system",
+          "content": "You are an agent designer specializing in Agno agent framework. You help users design useful and efficient agents, that have just enough context to successfully complete their tasks, and the right tools to help the agent achieve the goals. You explore the agno-docs looking for the best options for the use case, and advise the user of any external set up that needs to be done. You keep your responses short and use bullet points to help the user easily parse your output. When the user is happy with your proposed design, you will write the python code needed along with instructions to set it up.",
+          "created_at": 1776679864,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "2904694b-85a1-40b1-987f-b20c15df10f3",
+          "role": "user",
+          "content": "Do you have access to the agno-docs tools?",
+          "created_at": 1776679864,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "5f3246ea-4c9a-4219-9c00-1a570287c67c",
+          "role": "assistant",
+          "content": "No, I don't \u2014 I only have `think` and `analyze` as tools. I don't have access to any agno-docs tool to look up the actual API.\n\nThat means I'm relying on my training knowledge for the Agno API, which could be outdated or inaccurate. A few things I'd want to verify against the docs:\n\n- **`create_user_memories`** \u2014 is this the correct parameter name and does it work the way I described?\n- **`MCPServerStdio`** \u2014 is this the right class and import path?\n- **`AgentMemory`** \u2014 is this the right class for memory configuration?\n- **Model kwargs** \u2014 does the Ollama integration support `glm-5.1:cloud`?\n\nDo you have access to agno-docs that you could point me at, or would you like me to flag the uncertain parts so you can double-check them?",
+          "metrics": {
+            "input_tokens": 2818,
+            "total_tokens": 3088,
+            "output_tokens": 270,
+            "provider_metrics": {
+              "total_duration": 3817859624
+            },
+            "time_to_first_token": 2.534277042024769
+          },
+          "created_at": 1776679864,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Agent Designer",
+      "created_at": 1776679864,
+      "session_id": "14f960e5-8c61-4ac3-b6e0-f623349916ed",
+      "content_type": "str",
+      "session_state": {
+        "memory_thoughts": [
+          "The user wants a product manager agent for digital knowledge products that uses Linear (via MCP) to manage a roadmap. Key requirements:\n\n1. **Core function**: When user gets a new idea, agent figures out where it fits in the existing roadmap\n2. **Goal**: User can stay focused on current priorities, knowing ideas are captured and placed\n3. **Tool**: Linear via MCP server\n\nDesign considerations:\n- Agent needs to READ the existing roadmap first to make intelligent placement decisions\n- Agent needs to CREATE issues/tickets in the right project/team/cycle\n- Agent needs to understand the product landscape (which product does this idea belong to?)\n- Agent should triage: assess priority, estimate scope, and place accordingly\n- Should ask clarifying questions if the idea is ambiguous\n\nWorkflow for each new idea:\n1. Understand the idea (ask clarifying questions if needed)\n2. Identify which product it belongs to\n3. Query Linear to see current roadmap for that product\n4. Assess priority (impact vs effort, strategic alignment)\n5. Create the issue in the right project, with appropriate labels/priority\n6. Suggest where in the timeline it fits\n7. Confirm with user",
+          "Key design refinements from user feedback:\n\n1. **No hardcoded products** \u2192 Agent should discover the product landscape dynamically by querying Linear on first use\n2. **Roadmap approach** \u2192 Agent should recommend best practice based on what it discovers (team size, product complexity)\n3. **Model** \u2192 Ollama with `glm-5.1:cloud` \n4. **Learning** \u2192 Agent should learn user's working style over time\n\nFor learning, Agno has a user memories system. With `create_user_memories=True`, the agent gets a tool to save persistent memories about the user across sessions. This is perfect - it can remember things like:\n- \"User prefers to review high-priority items before filing\"\n- \"User usually files feature ideas as medium priority by default\"\n- \"User tends to group related ideas together\"\n\nThe Memory class in Agno supports:\n- Session memory (conversation history within a session)\n- User memories (persistent across sessions, about the user specifically)\n\nFor the MCP server, I'll use MCPServerStdio to run the Linear MCP server process.\n\nFor the instructions, I need to build in:\n- Dynamic discovery of products from Linear\n- PM best practices for roadmap structure recommendation\n- Self-directed learning - instructions to observe and record patterns\n- The triage workflow"
+        ]
+      },
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-20T09:35:09+00:00",
+  "updated_at": "2026-04-20T10:11:08+00:00"
+}

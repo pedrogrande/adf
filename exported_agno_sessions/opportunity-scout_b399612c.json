@@ -1,0 +1,195 @@
+{
+  "session_id": "b399612c-3398-463f-9936-4a302a2583ff",
+  "session_type": "agent",
+  "agent_id": "opportunity_scout",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": null,
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "minimax-m2.7:cloud",
+            "provider": "Ollama",
+            "input_tokens": 2042,
+            "total_tokens": 2322,
+            "output_tokens": 280,
+            "provider_metrics": {
+              "total_duration": 26550345823
+            }
+          }
+        ]
+      },
+      "input_tokens": 2042,
+      "total_tokens": 2322,
+      "output_tokens": 280
+    }
+  },
+  "agent_data": {
+    "name": "Opportunity Scout",
+    "model": {
+      "id": "minimax-m2.7:cloud",
+      "name": "Ollama",
+      "options": {
+        "temperature": 0.3
+      },
+      "provider": "Ollama"
+    },
+    "agent_id": "opportunity_scout"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "List exactly 1 opportunity in AI governance as a JSON object with keys: title, description, signal_strength, strategic_fit_score, source_url"
+      },
+      "model": "minimax-m2.7:cloud",
+      "tools": [
+        {
+          "result": "[\n    {\n        \"url\": \"https://www.governance.ai/opportunities\",\n        \"title\": \"Open Positions | GovAI\",\n        \"text\": \"Open Positions | GovAI \\n\\nOpen Positions | GovAI\\n\\n\\nAbout\\n\\nResearch\\n\\nOpportunities\\n\\nTeam\\n\\nAnalysis\\n\\nAlumni\\n\\nUpdates\\n\\nDonate\\n\\n\\n\\nAbout\\n\\nResearch\\n\\nOpportunities\\n\\nTeam\\n\\nAnalysis\\n\\nAlumni\\n\\nUpdates\\n\\nDonate\\n\\n# Opportunities at GovAI\\nGovAI was founded to help humanity navigate the transition to a world with advanced AI. We offer a range of opportunities for people interested in using their careers to positively shape the impact of AI:\\n\u200d\\n* You can join our research team as a Research Fellow or spend a year with us as a Research Scholar.\\n* You can participate in our three-month Summer or Winter Fellowship, on the Research or Applied track, a structured program designed to help researchers and practitioners transition to working on AI governance full-time.\\n* You can join us in a range of non-research roles, if you are interested in topics including operations, events, and project management.\\nWe accept applications from anywhere in the world, so long as the applicant is interested in contributing to \"\n    },\n    {\n        \"url\": \"https://techjacksolutions.com/careers/ai-governance-careers/\",\n        \"title\": \"AI Governance Careers: 20 Roles, Salary & Path (2026)\",\n        \"author\": \"_  Tech Jacks\",\n        \"published_date\": \"2025-05-22T21:45:18.000Z\",\n        \"text\": \"\\n\\n \\n\\nAll Roles Executive & Strategic Ethics & Policy Risk & Audit Technical Specialized\\n\\n \\n\\nShowing 20 of 20 roles\\n\\n \\n\\n| Role | Salary Range | Demand | Entry-Level? | Background Fit |\\n| --- | --- | --- | --- | --- |\\n\\n \\n\\nSources: IAPP 2025\u201326 ZipRecruiter Feb 2026 Glassdoor Feb 2026\\n\\nFor interactive comparison tools, skills assessments, and detailed career guides for each role, visit the Roles & Career Paths page.\\n\\n---\\n\\n## Salary Expectations\\n\\nAI governance pays competitively, and the data tells a clear story about where the money concentrates. According to the IAPP 2025-26 Salary and Jobs Report(surveying over 1,600 professionals across 60+ countries), professionals working in both privacy and AI governance earn a median of $169,700 in total compensation. Those focused solely on AI governance earn a median of $151,800, while privacy-only professionals sit at $123,000. That $46,700 gap between privacy-only and dual-expertise roles is one of the clearest salary acceleration strategies in\"\n    },\n    {\n        \"url\": \"https://aicareers.jobs/job/policy-manager-ai-governance\",\n        \"title\": \"Policy Manager - AI Governance at Credo AI - AI Careers\",\n        \"published_date\": \"2024-08-27T00:00:00.000Z\",\n        \"text\": \"Policy Manager - AI Governance at Credo AI - AI CareersSkip to content\\nAI Careers\\n# Policy Manager &#8211; AI Governance\\nCredo AI is a venture-backed company on a mission to empower organizations to**responsibly**build, adopt, procure and use AI at scale. Credo AI has built a pioneering platform for context-driven AI governance, AI risk assessment and compliance (to regulations like the EU AI Act and standards like NIST AI RMF, ISO 42001 etc) to ensure compliant, fair, and auditable development and use of AI. Our goal is to move responsible AI development from an \u201cethical\u201d choice to an obvious one-by ensuring AI\u2019s benefits are universally accessible while addressing the full spectrum of its risks. We aim to do this both by making it easier for organizations to integrate responsible AI Governance practices into their AI development and by collaborating with regulators/policymakers to set up appropriate ecosystem incentives. Founded in 2020, Credo AI has been recognized as a one of the a\"\n    },\n    {\n        \"url\": \"https://iapp.org/resources/article/ai-governance-profession-report\",\n        \"title\": \"AI Governance Profession Report 2025 - IAPP\",\n        \"author\": \"Joe Jones\",\n        \"published_date\": \"2025-04-16T00:00:00.000Z\",\n        \"text\": \"AI Governance Profession Report 2025 | IAPP\\n\\nREPORT\\n\\nPublished16 April 2025\\n\\nView report\\n\\n---\\n\\n### Contributors:\\n\\nRichard Sentinella\\n\\nFormer AI Governance Research Fellow\\n\\nIAPP\\n\\nEvi Fuelle\\n\\nDirector, Global Policy\\n\\nCredo AI\\n\\nAshley Casovan\\n\\nManaging Director, AI Governance Center\\n\\nIAPP\\n\\nJoe Jones\\n\\nResearch and Insights Director\\n\\nIAPP\\n\\nTake a short IAPP survey, make a big impactTake part in this year\u2019s IAPP Governance Survey to share your experience and receive actionable insights you can use in your day-to-day role.\\n\\nThis year\u2019s survey looks at privacy governance, compliance strategies, AI governance and broader digital governance. It spans industries and geographies, explores technological trends and innovations, and weighs the effects of economic headwinds.\\n\\nComplete the IAPP Governance Survey\\n\\n#### AI governance is proving its value to organizations.\\n\\nThe promulgation of artificial intelligence governance legislation, regulations and standards combined with increasingly complex and \"\n    },\n    {\n        \"url\": \"https://www.hiringlab.org/2025/06/17/the-rise-of-responsible-ai-jobs/\",\n        \"title\": \"The Rise of Responsible AI Jobs - Indeed Hiring Lab\",\n        \"author\": \"Guillermo Gallacher, Yusuke Aoki\",\n        \"published_date\": \"2025-06-17T11:00:00.000Z\",\n        \"text\": \"The Rise of Responsible AI Jobs - Indeed Hiring Lab\\n\\nShare\\n\\nShare\\n\\nColleagues controlling a robotic machine\\n\\n# The Rise of Responsible AI Jobs\\n\\nMentions of Responsible AI continues to rise alongside other AI-related job postings, both in the US and globally.\\n\\nBy Guillermo Gallacher& Yusuke Aoki\\n\\nJune 17, 2025\\n\\nKey points:\\n\\n- AI regulation alone does not account for cross-country differences in the share of Responsible AI postings. Other factors, including company reputation and/or a given firm\u2019s international communication strategy, might better explain these differences.\\n- In the U.S., occupations including legal, research & development, banking & finance, and education & instruction have the highest shares of Responsible AI postings relative to AI overall. In contrast, tech occupations are generally focused on AI more broadly rather than Responsible AI in particular.\\n- Responsible AI mentions in job descriptions have risen as a share of all AI-related postings, from nearly zero in 20\"\n    }\n]",
+          "metrics": {
+            "duration": 0.9618888329714537,
+            "end_time": 1775558038.036625,
+            "start_time": 1775558037.074736
+          },
+          "answered": null,
+          "confirmed": null,
+          "tool_args": {
+            "query": "AI governance opportunities careers 2024 2025",
+            "num_results": 5
+          },
+          "tool_name": "search_exa",
+          "created_at": 1775558038,
+          "approval_id": null,
+          "child_run_id": null,
+          "tool_call_id": null,
+          "approval_type": null,
+          "tool_call_error": false,
+          "confirmation_note": null,
+          "user_input_schema": null,
+          "requires_user_input": null,
+          "stop_after_tool_call": false,
+          "user_feedback_schema": null,
+          "requires_confirmation": null,
+          "external_execution_silent": null,
+          "external_execution_required": null
+        }
+      ],
+      "run_id": "40b9576c-c8a9-4025-ab98-4da04062056b",
+      "status": "COMPLETED",
+      "content": "\n\n```json\n{\n  \"title\": \"GovAI Research Fellowship / Summer Fellowship - AI Governance\",\n  \"description\": \"Join the Governance AI (GovAI) research team to help humanity navigate the transition to a world with advanced AI. Opportunities include Research Fellow roles, one-year Research Scholar positions, and structured three-month Summer or Winter Fellowships (Research or Applied track) designed to help researchers and practitioners transition to working on AI governance full-time. Accepts applications globally.\",\n  \"signal_strength\": 85,\n  \"strategic_fit_score\": 92,\n  \"source_url\": \"https://www.governance.ai/opportunities\"\n}\n```",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "minimax-m2.7:cloud",
+              "provider": "Ollama",
+              "input_tokens": 2042,
+              "total_tokens": 2322,
+              "output_tokens": 280,
+              "provider_metrics": {
+                "total_duration": 26550345823
+              }
+            }
+          ]
+        },
+        "duration": 28.365460165950935,
+        "input_tokens": 2042,
+        "total_tokens": 2322,
+        "output_tokens": 280,
+        "time_to_first_token": 8.840776415949222
+      },
+      "agent_id": "opportunity_scout",
+      "messages": [
+        {
+          "id": "6c1d5f77-b1e6-487c-9e30-a47618fd5e54",
+          "role": "system",
+          "content": "Scans emerging trends across AI governance, EdTech, blockchain, youth empowerment, and global social movements\n<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+          "created_at": 1775558028,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "b5d982d1-8c0a-4d04-a16a-0bd22a0106e8",
+          "role": "user",
+          "content": "List exactly 1 opportunity in AI governance as a JSON object with keys: title, description, signal_strength, strategic_fit_score, source_url",
+          "created_at": 1775558028,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "1a793607-4f38-4a33-bc5d-9a15df180521",
+          "role": "assistant",
+          "content": "",
+          "metrics": {
+            "duration": 8.817676833015867,
+            "input_tokens": 77,
+            "total_tokens": 164,
+            "output_tokens": 87,
+            "provider_metrics": {
+              "total_duration": 8373165562
+            },
+            "time_to_first_token": 8.817676833015867
+          },
+          "created_at": 1775558028,
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "search_exa",
+                "arguments": "{\"num_results\": 5, \"query\": \"AI governance opportunities careers 2024 2025\"}"
+              }
+            }
+          ],
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "5459e659-1aca-4863-af5c-43453eb88e4c",
+          "role": "tool",
+          "content": "[\n    {\n        \"url\": \"https://www.governance.ai/opportunities\",\n        \"title\": \"Open Positions | GovAI\",\n        \"text\": \"Open Positions | GovAI \\n\\nOpen Positions | GovAI\\n\\n\\nAbout\\n\\nResearch\\n\\nOpportunities\\n\\nTeam\\n\\nAnalysis\\n\\nAlumni\\n\\nUpdates\\n\\nDonate\\n\\n\\n\\nAbout\\n\\nResearch\\n\\nOpportunities\\n\\nTeam\\n\\nAnalysis\\n\\nAlumni\\n\\nUpdates\\n\\nDonate\\n\\n# Opportunities at GovAI\\nGovAI was founded to help humanity navigate the transition to a world with advanced AI. We offer a range of opportunities for people interested in using their careers to positively shape the impact of AI:\\n\u200d\\n* You can join our research team as a Research Fellow or spend a year with us as a Research Scholar.\\n* You can participate in our three-month Summer or Winter Fellowship, on the Research or Applied track, a structured program designed to help researchers and practitioners transition to working on AI governance full-time.\\n* You can join us in a range of non-research roles, if you are interested in topics including operations, events, and project management.\\nWe accept applications from anywhere in the world, so long as the applicant is interested in contributing to \"\n    },\n    {\n        \"url\": \"https://techjacksolutions.com/careers/ai-governance-careers/\",\n        \"title\": \"AI Governance Careers: 20 Roles, Salary & Path (2026)\",\n        \"author\": \"_  Tech Jacks\",\n        \"published_date\": \"2025-05-22T21:45:18.000Z\",\n        \"text\": \"\\n\\n \\n\\nAll Roles Executive & Strategic Ethics & Policy Risk & Audit Technical Specialized\\n\\n \\n\\nShowing 20 of 20 roles\\n\\n \\n\\n| Role | Salary Range | Demand | Entry-Level? | Background Fit |\\n| --- | --- | --- | --- | --- |\\n\\n \\n\\nSources: IAPP 2025\u201326 ZipRecruiter Feb 2026 Glassdoor Feb 2026\\n\\nFor interactive comparison tools, skills assessments, and detailed career guides for each role, visit the Roles & Career Paths page.\\n\\n---\\n\\n## Salary Expectations\\n\\nAI governance pays competitively, and the data tells a clear story about where the money concentrates. According to the IAPP 2025-26 Salary and Jobs Report(surveying over 1,600 professionals across 60+ countries), professionals working in both privacy and AI governance earn a median of $169,700 in total compensation. Those focused solely on AI governance earn a median of $151,800, while privacy-only professionals sit at $123,000. That $46,700 gap between privacy-only and dual-expertise roles is one of the clearest salary acceleration strategies in\"\n    },\n    {\n        \"url\": \"https://aicareers.jobs/job/policy-manager-ai-governance\",\n        \"title\": \"Policy Manager - AI Governance at Credo AI - AI Careers\",\n        \"published_date\": \"2024-08-27T00:00:00.000Z\",\n        \"text\": \"Policy Manager - AI Governance at Credo AI - AI CareersSkip to content\\nAI Careers\\n# Policy Manager &#8211; AI Governance\\nCredo AI is a venture-backed company on a mission to empower organizations to**responsibly**build, adopt, procure and use AI at scale. Credo AI has built a pioneering platform for context-driven AI governance, AI risk assessment and compliance (to regulations like the EU AI Act and standards like NIST AI RMF, ISO 42001 etc) to ensure compliant, fair, and auditable development and use of AI. Our goal is to move responsible AI development from an \u201cethical\u201d choice to an obvious one-by ensuring AI\u2019s benefits are universally accessible while addressing the full spectrum of its risks. We aim to do this both by making it easier for organizations to integrate responsible AI Governance practices into their AI development and by collaborating with regulators/policymakers to set up appropriate ecosystem incentives. Founded in 2020, Credo AI has been recognized as a one of the a\"\n    },\n    {\n        \"url\": \"https://iapp.org/resources/article/ai-governance-profession-report\",\n        \"title\": \"AI Governance Profession Report 2025 - IAPP\",\n        \"author\": \"Joe Jones\",\n        \"published_date\": \"2025-04-16T00:00:00.000Z\",\n        \"text\": \"AI Governance Profession Report 2025 | IAPP\\n\\nREPORT\\n\\nPublished16 April 2025\\n\\nView report\\n\\n---\\n\\n### Contributors:\\n\\nRichard Sentinella\\n\\nFormer AI Governance Research Fellow\\n\\nIAPP\\n\\nEvi Fuelle\\n\\nDirector, Global Policy\\n\\nCredo AI\\n\\nAshley Casovan\\n\\nManaging Director, AI Governance Center\\n\\nIAPP\\n\\nJoe Jones\\n\\nResearch and Insights Director\\n\\nIAPP\\n\\nTake a short IAPP survey, make a big impactTake part in this year\u2019s IAPP Governance Survey to share your experience and receive actionable insights you can use in your day-to-day role.\\n\\nThis year\u2019s survey looks at privacy governance, compliance strategies, AI governance and broader digital governance. It spans industries and geographies, explores technological trends and innovations, and weighs the effects of economic headwinds.\\n\\nComplete the IAPP Governance Survey\\n\\n#### AI governance is proving its value to organizations.\\n\\nThe promulgation of artificial intelligence governance legislation, regulations and standards combined with increasingly complex and \"\n    },\n    {\n        \"url\": \"https://www.hiringlab.org/2025/06/17/the-rise-of-responsible-ai-jobs/\",\n        \"title\": \"The Rise of Responsible AI Jobs - Indeed Hiring Lab\",\n        \"author\": \"Guillermo Gallacher, Yusuke Aoki\",\n        \"published_date\": \"2025-06-17T11:00:00.000Z\",\n        \"text\": \"The Rise of Responsible AI Jobs - Indeed Hiring Lab\\n\\nShare\\n\\nShare\\n\\nColleagues controlling a robotic machine\\n\\n# The Rise of Responsible AI Jobs\\n\\nMentions of Responsible AI continues to rise alongside other AI-related job postings, both in the US and globally.\\n\\nBy Guillermo Gallacher& Yusuke Aoki\\n\\nJune 17, 2025\\n\\nKey points:\\n\\n- AI regulation alone does not account for cross-country differences in the share of Responsible AI postings. Other factors, including company reputation and/or a given firm\u2019s international communication strategy, might better explain these differences.\\n- In the U.S., occupations including legal, research & development, banking & finance, and education & instruction have the highest shares of Responsible AI postings relative to AI overall. In contrast, tech occupations are generally focused on AI more broadly rather than Responsible AI in particular.\\n- Responsible AI mentions in job descriptions have risen as a share of all AI-related postings, from nearly zero in 20\"\n    }\n]",
+          "tool_args": {
+            "query": "AI governance opportunities careers 2024 2025",
+            "num_results": 5
+          },
+          "tool_name": "search_exa",
+          "created_at": 1775558038,
+          "from_history": false,
+          "tool_call_error": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "002776ab-29ab-4b87-ae7a-6811a9338151",
+          "role": "assistant",
+          "content": "\n\n```json\n{\n  \"title\": \"GovAI Research Fellowship / Summer Fellowship - AI Governance\",\n  \"description\": \"Join the Governance AI (GovAI) research team to help humanity navigate the transition to a world with advanced AI. Opportunities include Research Fellow roles, one-year Research Scholar positions, and structured three-month Summer or Winter Fellowships (Research or Applied track) designed to help researchers and practitioners transition to working on AI governance full-time. Accepts applications globally.\",\n  \"signal_strength\": 85,\n  \"strategic_fit_score\": 92,\n  \"source_url\": \"https://www.governance.ai/opportunities\"\n}\n```",
+          "metrics": {
+            "duration": 18.559128166001756,
+            "input_tokens": 1965,
+            "total_tokens": 2158,
+            "output_tokens": 193,
+            "provider_metrics": {
+              "total_duration": 18177180261
+            },
+            "time_to_first_token": 18.559128166001756
+          },
+          "created_at": 1775558038,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Opportunity Scout",
+      "created_at": 1775558027,
+      "session_id": "b399612c-3398-463f-9936-4a302a2583ff",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-07T10:33:48+00:00",
+  "updated_at": "2026-04-07T10:33:48+00:00"
+}

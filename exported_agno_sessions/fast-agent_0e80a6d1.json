@@ -1,0 +1,112 @@
+{
+  "session_id": "0e80a6d1-9585-471a-b146-7630d2989681",
+  "session_type": "agent",
+  "agent_id": "fast-agent",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "minimax-m2.7:cloud",
+            "provider": "Ollama",
+            "input_tokens": 1091,
+            "total_tokens": 1580,
+            "output_tokens": 489,
+            "provider_metrics": {
+              "total_duration": 14553232738
+            }
+          }
+        ]
+      },
+      "input_tokens": 1091,
+      "total_tokens": 1580,
+      "output_tokens": 489
+    }
+  },
+  "agent_data": {
+    "name": "Fast agent",
+    "model": {
+      "id": "minimax-m2.7:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "fast-agent"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "What can you tell me about design systems?"
+      },
+      "model": "minimax-m2.7:cloud",
+      "run_id": "a1fb7f23-710c-4e4a-9784-341146e756c9",
+      "status": "COMPLETED",
+      "content": "# Design Systems\n\nA **design system** is a comprehensive set of standards, guidelines, components, and tools that helps teams build consistent, scalable, and accessible digital products. Think of it as a shared language between designers and developers.\n\n## Key Components\n\n| Component | Description |\n|-----------|-------------|\n| **Design Tokens** | The atomic values (colors, typography, spacing, etc.) stored as variables |\n| **Component Library** | Reusable UI elements (buttons, cards, modals, forms) |\n| **Patterns** | Best-practice solutions for common UX challenges |\n| **Guidelines** | Documentation on usage, accessibility, and brand standards |\n| **Documentation** | Usage examples, do's and don'ts, and code snippets |\n\n## Benefits\n\n1. **Consistency** \u2014 Ensures a unified look and feel across all products and touchpoints\n2. **Efficiency** \u2014 Reduces duplicate work and speeds up development\n3. **Collaboration** \u2014 Provides a common vocabulary for design and dev teams\n4. **Scalability** \u2014 Makes it easier to onboard new team members and expand products\n5. **Accessibility** \u2014 Built-in standards ensure WCAG compliance\n\n## Popular Design Systems\n\n- **Material Design** (Google)\n- **Fluent Design** (Microsoft)\n- **Apple Human Interface Guidelines**\n- **Carbon Design System** (IBM)\n- **Lightning Design System** (Salesforce)\n- **Polaris** (Shopify)\n\n## Tools for Building Design Systems\n\n- **Figma**, **Sketch**, or **Adobe XD** for design\n- **Storybook** for component documentation\n- **Style Dictionary** or **Theo** for design tokens\n- **Zeroheight**, **Notion**, or **Gatsby** for documentation\n\n## Design System vs. Style Guide vs. Component Library\n\n- **Style Guide** \u2192 Visual standards (colors, typography)\n- **Component Library** \u2192 Collection of reusable components\n- **Design System** \u2192 The complete ecosystem including principles, process, and governance\n\nWould you like me to dive deeper into any specific aspect of design systems?",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "minimax-m2.7:cloud",
+              "provider": "Ollama",
+              "input_tokens": 1091,
+              "total_tokens": 1580,
+              "output_tokens": 489,
+              "provider_metrics": {
+                "total_duration": 14553232738
+              }
+            }
+          ]
+        },
+        "duration": 15.715420416905545,
+        "input_tokens": 1091,
+        "total_tokens": 1580,
+        "output_tokens": 489,
+        "time_to_first_token": 3.33049379196018
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "fast-agent",
+      "messages": [
+        {
+          "id": "232664b8-f72e-41ef-8700-af16110a5a53",
+          "role": "user",
+          "content": "What can you tell me about design systems?",
+          "created_at": 1774963943,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "08956a47-c34e-42f6-b766-1a80ffc06427",
+          "role": "assistant",
+          "content": "# Design Systems\n\nA **design system** is a comprehensive set of standards, guidelines, components, and tools that helps teams build consistent, scalable, and accessible digital products. Think of it as a shared language between designers and developers.\n\n## Key Components\n\n| Component | Description |\n|-----------|-------------|\n| **Design Tokens** | The atomic values (colors, typography, spacing, etc.) stored as variables |\n| **Component Library** | Reusable UI elements (buttons, cards, modals, forms) |\n| **Patterns** | Best-practice solutions for common UX challenges |\n| **Guidelines** | Documentation on usage, accessibility, and brand standards |\n| **Documentation** | Usage examples, do's and don'ts, and code snippets |\n\n## Benefits\n\n1. **Consistency** \u2014 Ensures a unified look and feel across all products and touchpoints\n2. **Efficiency** \u2014 Reduces duplicate work and speeds up development\n3. **Collaboration** \u2014 Provides a common vocabulary for design and dev teams\n4. **Scalability** \u2014 Makes it easier to onboard new team members and expand products\n5. **Accessibility** \u2014 Built-in standards ensure WCAG compliance\n\n## Popular Design Systems\n\n- **Material Design** (Google)\n- **Fluent Design** (Microsoft)\n- **Apple Human Interface Guidelines**\n- **Carbon Design System** (IBM)\n- **Lightning Design System** (Salesforce)\n- **Polaris** (Shopify)\n\n## Tools for Building Design Systems\n\n- **Figma**, **Sketch**, or **Adobe XD** for design\n- **Storybook** for component documentation\n- **Style Dictionary** or **Theo** for design tokens\n- **Zeroheight**, **Notion**, or **Gatsby** for documentation\n\n## Design System vs. Style Guide vs. Component Library\n\n- **Style Guide** \u2192 Visual standards (colors, typography)\n- **Component Library** \u2192 Collection of reusable components\n- **Design System** \u2192 The complete ecosystem including principles, process, and governance\n\nWould you like me to dive deeper into any specific aspect of design systems?",
+          "metrics": {
+            "input_tokens": 1091,
+            "total_tokens": 1580,
+            "output_tokens": 489,
+            "provider_metrics": {
+              "total_duration": 14553232738
+            },
+            "time_to_first_token": 4.75205162493512
+          },
+          "created_at": 1774963943,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Fast agent",
+      "created_at": 1774963943,
+      "session_id": "0e80a6d1-9585-471a-b146-7630d2989681",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-03-31T13:32:23+00:00",
+  "updated_at": "2026-03-31T13:32:23+00:00"
+}

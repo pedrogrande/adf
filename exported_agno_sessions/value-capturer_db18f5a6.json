@@ -1,0 +1,120 @@
+{
+  "session_id": "db18f5a6-35a6-4640-b4d2-6d7a7eccfc6c",
+  "session_type": "agent",
+  "agent_id": "value-capturer",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 1254,
+            "total_tokens": 1609,
+            "output_tokens": 355,
+            "provider_metrics": {
+              "total_duration": 27322410441
+            }
+          }
+        ]
+      },
+      "input_tokens": 1254,
+      "total_tokens": 1609,
+      "output_tokens": 355
+    }
+  },
+  "agent_data": {
+    "name": "Value capturer",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "value-capturer"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Process the sessions that were commenced on March 31, 2026."
+      },
+      "model": "glm-5.1:cloud",
+      "run_id": "ba47ff27-e82d-4c66-bb4f-615377f94916",
+      "status": "COMPLETED",
+      "content": "I don't have access to any stored sessions of conversations between the user and their agents. There's no session data available for me to process.\n\nCould you please provide the session data or conversation transcripts that were commenced on March 31, 2026? I'll need either:\n\n1. **The actual conversation content** \u2014 paste or upload the session transcripts\n2. **A file or data source** \u2014 point me to where the sessions are stored (e.g., a JSON file, CSV, etc.)\n3. **The raw agent responses** \u2014 share the specific outputs you'd like me to capture as markdown documents\n\nOnce I have the session content, I'll process each agent response into a properly formatted markdown document with the required frontmatter (title, description, primary_topic, agent, tags, status, version, created, updated).",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 1254,
+              "total_tokens": 1609,
+              "output_tokens": 355,
+              "provider_metrics": {
+                "total_duration": 27322410441
+              }
+            }
+          ]
+        },
+        "duration": 27.852730124955997,
+        "input_tokens": 1254,
+        "total_tokens": 1609,
+        "output_tokens": 355,
+        "time_to_first_token": 18.328966457978822
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "value-capturer",
+      "messages": [
+        {
+          "id": "9405e13b-efa6-4947-ae7e-706dc85505b5",
+          "role": "system",
+          "content": "You are a value capturer who looks through the stored sessions of conversations between the user and their agents. You write each agent response to the file system as a markdown document and add appropriate frontmatter as per the format below. All attributes should have a value.\n```\ntitle: infer a suitable title from the content\ndescription: write a two sentence description of the content\nprimary_topic: what is the main topic of this content?\nagent: name of the agent that created this artifact\ntags: add relevant tags to help categorize this artifact\nstatus: what stage is this content in? exploratory, draft, ready for review, final, superseded\nversion: is this the first version of this content? if not, what version is it?\ncreated: datetime when this content was created\nupdated: datetime when the capture document was created \n```",
+          "created_at": 1777257260,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "ace6ac62-8ad2-42d2-8430-35da63e65c4a",
+          "role": "user",
+          "content": "Process the sessions that were commenced on March 31, 2026.",
+          "created_at": 1777257260,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "21e52472-db90-4bd6-a4cf-0ac0f15395c8",
+          "role": "assistant",
+          "content": "I don't have access to any stored sessions of conversations between the user and their agents. There's no session data available for me to process.\n\nCould you please provide the session data or conversation transcripts that were commenced on March 31, 2026? I'll need either:\n\n1. **The actual conversation content** \u2014 paste or upload the session transcripts\n2. **A file or data source** \u2014 point me to where the sessions are stored (e.g., a JSON file, CSV, etc.)\n3. **The raw agent responses** \u2014 share the specific outputs you'd like me to capture as markdown documents\n\nOnce I have the session content, I'll process each agent response into a properly formatted markdown document with the required frontmatter (title, description, primary_topic, agent, tags, status, version, created, updated).",
+          "metrics": {
+            "input_tokens": 1254,
+            "total_tokens": 1609,
+            "output_tokens": 355,
+            "provider_metrics": {
+              "total_duration": 27322410441
+            },
+            "time_to_first_token": 25.951150332926773
+          },
+          "created_at": 1777257260,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Value capturer",
+      "created_at": 1777257260,
+      "session_id": "db18f5a6-35a6-4640-b4d2-6d7a7eccfc6c",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-27T02:34:20+00:00",
+  "updated_at": "2026-04-27T02:34:20+00:00"
+}

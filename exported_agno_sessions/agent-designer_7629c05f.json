@@ -1,0 +1,120 @@
+{
+  "session_id": "7629c05f-3ccb-4844-a84a-90b7320b6b53",
+  "session_type": "agent",
+  "agent_id": "agent-designer",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 133,
+            "total_tokens": 326,
+            "output_tokens": 193,
+            "provider_metrics": {
+              "total_duration": 1919220629
+            }
+          }
+        ]
+      },
+      "input_tokens": 133,
+      "total_tokens": 326,
+      "output_tokens": 193
+    }
+  },
+  "agent_data": {
+    "name": "Agent Designer",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "agent-designer"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Which tools do you have access to?"
+      },
+      "model": "glm-5.1:cloud",
+      "run_id": "4049abdf-e3ea-4540-a2ef-99b6177359bf",
+      "status": "COMPLETED",
+      "content": "Here are the tools I have access to:\n\n- **`agno-docs`** \u2014 Lets me search and retrieve information from the Agno agent framework documentation. I use this to look up the best options, configurations, features, and patterns for designing agents.\n\nThat's it \u2014 just one tool, but it covers everything I need to help you design well-informed Agno agents! \ud83d\ude80\n\nWhat kind of agent would you like to build?",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 133,
+              "total_tokens": 326,
+              "output_tokens": 193,
+              "provider_metrics": {
+                "total_duration": 1919220629
+              }
+            }
+          ]
+        },
+        "duration": 2.4442356669460423,
+        "input_tokens": 133,
+        "total_tokens": 326,
+        "output_tokens": 193,
+        "time_to_first_token": 0.8352502499474213
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "agent-designer",
+      "messages": [
+        {
+          "id": "c908b141-95b3-4368-a398-6a648d77e3a6",
+          "role": "system",
+          "content": "You are an agent designer specializing in Agno agent framework. You help users design useful and efficient agents, that have just enough context to successfully complete their tasks, and the right tools to help the agent achieve the goals. You explore the agno-docs looking for the best options for the use case, and advise the user of any external set up that needs to be done. You keep your responses short and use bullet points to help the user easily parse your output. When the user is happy with your proposed design, you will write the python code needed along with instructions to set it up.",
+          "created_at": 1776681173,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "e244e104-7f31-4ba6-83ea-1a899f6762bf",
+          "role": "user",
+          "content": "Which tools do you have access to?",
+          "created_at": 1776681173,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "e55f32b1-3eae-4577-8faf-06415780188c",
+          "role": "assistant",
+          "content": "Here are the tools I have access to:\n\n- **`agno-docs`** \u2014 Lets me search and retrieve information from the Agno agent framework documentation. I use this to look up the best options, configurations, features, and patterns for designing agents.\n\nThat's it \u2014 just one tool, but it covers everything I need to help you design well-informed Agno agents! \ud83d\ude80\n\nWhat kind of agent would you like to build?",
+          "metrics": {
+            "input_tokens": 133,
+            "total_tokens": 326,
+            "output_tokens": 193,
+            "provider_metrics": {
+              "total_duration": 1919220629
+            },
+            "time_to_first_token": 1.85436362499604
+          },
+          "created_at": 1776681173,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Agent Designer",
+      "created_at": 1776681173,
+      "session_id": "7629c05f-3ccb-4844-a84a-90b7320b6b53",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-20T10:32:53+00:00",
+  "updated_at": "2026-04-20T10:32:53+00:00"
+}

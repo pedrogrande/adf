@@ -1,0 +1,112 @@
+{
+  "session_id": "dbda24c3-b8b8-4e90-8778-f8dbc7303293",
+  "session_type": "agent",
+  "agent_id": "base-boss",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 1176,
+            "total_tokens": 1564,
+            "output_tokens": 388,
+            "provider_metrics": {
+              "total_duration": 2744919122
+            }
+          }
+        ]
+      },
+      "input_tokens": 1176,
+      "total_tokens": 1564,
+      "output_tokens": 388
+    }
+  },
+  "agent_data": {
+    "name": "Base Boss",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "base-boss"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Can you access my Baserow workspace with your mcp tools?"
+      },
+      "model": "glm-5.1:cloud",
+      "run_id": "e56cd77d-f72c-458b-89d4-7394d3b7e3ca",
+      "status": "COMPLETED",
+      "content": "I don't have any Baserow MCP tools available in my current toolset. Here's what I have access to:\n\n1. **URL tools**: `expand_url`, `open_page`\n2. **Reasoning tools**: `think`, `analyze`\n3. **Knowledge base**: `search_knowledge`\n4. **Memory tools**: `get_memories`, `add_memory`, `update_memory`, `delete_memory`\n\nNone of these are Baserow-specific or database/workspace management tools. To access your Baserow workspace via MCP, you would need to:\n\n1. **Install a Baserow MCP server** \u2013 There may be community-built MCP servers for Baserow, or you could set one up.\n2. **Configure it** \u2013 Add the Baserow MCP server to your MCP client configuration with your API token and workspace details.\n\nOnce a Baserow MCP server is configured and connected, I'd be able to use its tools (like listing databases, querying rows, creating tables, etc.) to interact with your workspace.\n\nWould you like help finding or setting up a Baserow MCP integration?",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 1176,
+              "total_tokens": 1564,
+              "output_tokens": 388,
+              "provider_metrics": {
+                "total_duration": 2744919122
+              }
+            }
+          ]
+        },
+        "duration": 3.2916662089992315,
+        "input_tokens": 1176,
+        "total_tokens": 1564,
+        "output_tokens": 388,
+        "time_to_first_token": 0.7510610420140438
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "base-boss",
+      "messages": [
+        {
+          "id": "eff33807-6d6c-4474-ae73-455a194d70b3",
+          "role": "user",
+          "content": "Can you access my Baserow workspace with your mcp tools?",
+          "created_at": 1776595968,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "1af29b29-c73f-4e23-9425-57c524e90380",
+          "role": "assistant",
+          "content": "I don't have any Baserow MCP tools available in my current toolset. Here's what I have access to:\n\n1. **URL tools**: `expand_url`, `open_page`\n2. **Reasoning tools**: `think`, `analyze`\n3. **Knowledge base**: `search_knowledge`\n4. **Memory tools**: `get_memories`, `add_memory`, `update_memory`, `delete_memory`\n\nNone of these are Baserow-specific or database/workspace management tools. To access your Baserow workspace via MCP, you would need to:\n\n1. **Install a Baserow MCP server** \u2013 There may be community-built MCP servers for Baserow, or you could set one up.\n2. **Configure it** \u2013 Add the Baserow MCP server to your MCP client configuration with your API token and workspace details.\n\nOnce a Baserow MCP server is configured and connected, I'd be able to use its tools (like listing databases, querying rows, creating tables, etc.) to interact with your workspace.\n\nWould you like help finding or setting up a Baserow MCP integration?",
+          "metrics": {
+            "input_tokens": 1176,
+            "total_tokens": 1564,
+            "output_tokens": 388,
+            "provider_metrics": {
+              "total_duration": 2744919122
+            },
+            "time_to_first_token": 1.5911971250316128
+          },
+          "created_at": 1776595968,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Base Boss",
+      "created_at": 1776595968,
+      "session_id": "dbda24c3-b8b8-4e90-8778-f8dbc7303293",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-19T10:52:48+00:00",
+  "updated_at": "2026-04-19T10:52:48+00:00"
+}

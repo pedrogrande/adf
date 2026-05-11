@@ -1,0 +1,1806 @@
+{
+  "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+  "session_type": "workflow",
+  "agent_id": null,
+  "team_id": null,
+  "workflow_id": "librarian-ingestion-pipeline",
+  "user_id": null,
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {}
+  },
+  "agent_data": null,
+  "team_data": null,
+  "workflow_data": {
+    "name": "Librarian Ingestion Pipeline",
+    "steps": [
+      {
+        "name": "parse_path",
+        "type": "Step",
+        "description": null
+      },
+      {
+        "name": "parse_frontmatter",
+        "type": "Step",
+        "description": null
+      },
+      {
+        "name": "classify",
+        "type": "Step",
+        "description": null
+      },
+      {
+        "name": "extract_metadata",
+        "type": "Step",
+        "description": null
+      },
+      {
+        "name": "index",
+        "type": "Step",
+        "description": null
+      },
+      {
+        "name": "register",
+        "type": "Step",
+        "description": null
+      }
+    ],
+    "workflow_id": "librarian-ingestion-pipeline"
+  },
+  "metadata": {},
+  "runs": [
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md"
+      },
+      "events": [],
+      "run_id": "ff358927-8980-4f11-94ac-62c5faabac4f",
+      "status": "COMPLETED",
+      "content": {
+        "tags": [
+          "person_brief",
+          "biography",
+          "vision",
+          "mission",
+          "values",
+          "strengths",
+          "CliftonStrengths",
+          "social_innovation",
+          "education",
+          "entrepreneur",
+          "Future's Edge",
+          "agent_reference",
+          "Pete Argent"
+        ],
+        "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+        "model": null,
+        "title": "Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas",
+        "author": "user",
+        "is_pdf": false,
+        "run_id": null,
+        "agent_id": null,
+        "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+        "source_url": null,
+        "author_type": "ai_assisted",
+        "is_external": false,
+        "content_type": "reference_doc",
+        "retrieval_date": "2026-01-27",
+        "vector_indexed": true,
+        "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+        "ingestion_notes": "",
+        "lifecycle_state": "active",
+        "epistemic_status": "draft",
+        "freshness_policy": "review_after_1_year",
+        "discovery_context": "Created as ai_assisted work-product during agent session; primary user reference document for Pete Argent",
+        "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+        "frontmatter_present": true,
+        "ai_involvement_level": 3,
+        "frontmatter_fields_inferred": [
+          "epistemic_status"
+        ]
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 29.41673095797887
+      },
+      "created_at": 1775627725,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "is_external": false,
+            "author_type_hint": "ai_collaborated",
+            "default_epistemic_status": "draft"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "title": "Agent brief on Pete Argent (primary user)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "author_type": "ai_assisted",
+            "is_external": false,
+            "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+            "epistemic_status": "draft",
+            "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+            "frontmatter_present": true,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": true,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "person_brief",
+              "biography",
+              "vision",
+              "mission",
+              "values",
+              "strengths",
+              "CliftonStrengths",
+              "social_innovation",
+              "education",
+              "entrepreneur",
+              "Future's Edge",
+              "agent_reference",
+              "Pete Argent"
+            ],
+            "title": "Agent brief on Pete Argent (primary user)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "author_type": "ai_assisted",
+            "is_external": false,
+            "content_type": "reference_doc",
+            "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+            "lifecycle_state": "active",
+            "epistemic_status": "draft",
+            "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+            "frontmatter_present": true,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": true,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "person_brief",
+              "biography",
+              "vision",
+              "mission",
+              "values",
+              "strengths",
+              "CliftonStrengths",
+              "social_innovation",
+              "education",
+              "entrepreneur",
+              "Future's Edge",
+              "agent_reference",
+              "Pete Argent"
+            ],
+            "model": null,
+            "title": "Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "source_url": null,
+            "author_type": "ai_assisted",
+            "is_external": false,
+            "content_type": "reference_doc",
+            "retrieval_date": "2026-01-27",
+            "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "draft",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "Created as ai_assisted work-product during agent session; primary user reference document for Pete Argent",
+            "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+            "frontmatter_present": true,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": true,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "person_brief",
+              "biography",
+              "vision",
+              "mission",
+              "values",
+              "strengths",
+              "CliftonStrengths",
+              "social_innovation",
+              "education",
+              "entrepreneur",
+              "Future's Edge",
+              "agent_reference",
+              "Pete Argent"
+            ],
+            "model": null,
+            "title": "Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "source_url": null,
+            "author_type": "ai_assisted",
+            "is_external": false,
+            "content_type": "reference_doc",
+            "retrieval_date": "2026-01-27",
+            "vector_indexed": true,
+            "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "draft",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "Created as ai_assisted work-product during agent session; primary user reference document for Pete Argent",
+            "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+            "frontmatter_present": true,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": true,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "person_brief",
+              "biography",
+              "vision",
+              "mission",
+              "values",
+              "strengths",
+              "CliftonStrengths",
+              "social_innovation",
+              "education",
+              "entrepreneur",
+              "Future's Edge",
+              "agent_reference",
+              "Pete Argent"
+            ],
+            "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+            "model": null,
+            "title": "Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/pete_argent_agent_brief_v2.md",
+            "source_url": null,
+            "author_type": "ai_assisted",
+            "is_external": false,
+            "content_type": "reference_doc",
+            "retrieval_date": "2026-01-27",
+            "vector_indexed": true,
+            "content_preview": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, ed",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "draft",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "Created as ai_assisted work-product during agent session; primary user reference document for Pete Argent",
+            "remaining_content": "# Pete Argent \u2014 agent brief: vision, mission, values, strengths & growth areas\n\n**Prepared for:** Agent / collaborator reference  \n**Subject:** Pete Argent  \n**Date:** April 2026  \n**Sources:** CliftonStrengths 34 (Gallup, 2018) \u00b7 Strengths Profile Expert Report (2024) \u00b7 Future's Edge Manifesto \u00b7 Peter Argent CV (December 2024)\n\n---\n\n## Who Pete is\n\nPete Argent is a Melbourne-based social innovator, educator, and entrepreneur with over 20 years of experience at the intersection of technology, education, and human-centred design. He has built and led coding schools, delivered digital skills training in collaboration with the United Nations (ITU) across India, Sri Lanka, Bangladesh, Iran, and the Philippines, lectured in blockchain economics and entrepreneurship at RMIT University, and founded multiple education ventures. His career reflects a consistent throughline: using technology as a vehicle for human empowerment, particularly for young people in underserved communities.\n\nPete is the founder of **Future's Edge** \u2014 a global, youth-led movement designed to equip young people with Web3 digital skills, decentralised governance knowledge, and the tools to create real-world impact through technology.\n\n---\n\n## Vision\n\nPete's vision is bold and long-horizon: a **post-scarcity global economy** where every person \u2014 regardless of geography or background \u2014 has access to the knowledge, skills, and opportunities needed to live a meaningful, productive, and prosperous life.\n\nMore specifically, he envisions:\n\n- A **global network of motivated young people** collaborating across borders to build technology solutions to the problems in their communities\n- A world where **Web3 digital skills** \u2014 computer science fundamentals, design thinking, blockchain economics, AI, ethical governance, and circular economy design \u2014 are taught to school-age children as standard\n- **DAOs (Decentralised Autonomous Organisations)** as a dominant model for how humans coordinate production, reducing co",
+            "frontmatter_present": true,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md"
+      },
+      "events": [],
+      "run_id": "a3bd71b4-e96c-473c-aa15-50ca3ab89518",
+      "status": "COMPLETED",
+      "content": {
+        "tags": [
+          "thought_experiment",
+          "agentic_systems",
+          "speculative_design",
+          "design_fiction",
+          "future_scenarios",
+          "hypothetical",
+          "work_in_progress",
+          "incomplete"
+        ],
+        "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+        "model": null,
+        "title": "Thought experiment for agentic systems design",
+        "author": "user",
+        "is_pdf": false,
+        "run_id": null,
+        "agent_id": null,
+        "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+        "source_url": null,
+        "author_type": "ai_collaborated",
+        "is_external": false,
+        "content_type": "ideas_log",
+        "retrieval_date": "2025-01-27",
+        "vector_indexed": true,
+        "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+        "ingestion_notes": "",
+        "lifecycle_state": "draft",
+        "epistemic_status": "exploratory",
+        "freshness_policy": "review_after_1_year",
+        "discovery_context": "work-product",
+        "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+        "frontmatter_present": false,
+        "ai_involvement_level": 3,
+        "frontmatter_fields_inferred": [
+          "author_type",
+          "epistemic_status"
+        ]
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 37.695271708013024
+      },
+      "created_at": 1775627756,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "is_external": false,
+            "author_type_hint": "ai_collaborated",
+            "default_epistemic_status": "exploratory"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+            "epistemic_status": "exploratory",
+            "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": true,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "thought_experiment",
+              "agentic_systems",
+              "speculative_design",
+              "design_fiction",
+              "future_scenarios",
+              "hypothetical",
+              "work_in_progress",
+              "incomplete"
+            ],
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_type": "ideas_log",
+            "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+            "lifecycle_state": "draft",
+            "epistemic_status": "exploratory",
+            "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+            "frontmatter_present": false,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": true,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "thought_experiment",
+              "agentic_systems",
+              "speculative_design",
+              "design_fiction",
+              "future_scenarios",
+              "hypothetical",
+              "work_in_progress",
+              "incomplete"
+            ],
+            "model": null,
+            "title": "Thought experiment for agentic systems design",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "source_url": null,
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_type": "ideas_log",
+            "retrieval_date": "2025-01-27",
+            "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+            "ingestion_notes": "",
+            "lifecycle_state": "draft",
+            "epistemic_status": "exploratory",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "work-product",
+            "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+            "frontmatter_present": false,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": true,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "thought_experiment",
+              "agentic_systems",
+              "speculative_design",
+              "design_fiction",
+              "future_scenarios",
+              "hypothetical",
+              "work_in_progress",
+              "incomplete"
+            ],
+            "model": null,
+            "title": "Thought experiment for agentic systems design",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "source_url": null,
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_type": "ideas_log",
+            "retrieval_date": "2025-01-27",
+            "vector_indexed": true,
+            "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+            "ingestion_notes": "",
+            "lifecycle_state": "draft",
+            "epistemic_status": "exploratory",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "work-product",
+            "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+            "frontmatter_present": false,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": true,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "thought_experiment",
+              "agentic_systems",
+              "speculative_design",
+              "design_fiction",
+              "future_scenarios",
+              "hypothetical",
+              "work_in_progress",
+              "incomplete"
+            ],
+            "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+            "model": null,
+            "title": "Thought experiment for agentic systems design",
+            "author": "user",
+            "is_pdf": false,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/work-product/exploratory/AgenticSystemDesign-design-thinking.md",
+            "source_url": null,
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_type": "ideas_log",
+            "retrieval_date": "2025-01-27",
+            "vector_indexed": true,
+            "content_preview": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by ",
+            "ingestion_notes": "",
+            "lifecycle_state": "draft",
+            "epistemic_status": "exploratory",
+            "freshness_policy": "review_after_1_year",
+            "discovery_context": "work-product",
+            "remaining_content": "# Thought experiment for agentic systems design\n\nThe year is 2032 and agentic organisations are commonplace. The unified framework described in the files here has been the popular method of designing and implementing agentic systems.\n\nWe look at 3 organisations which were launched 3 to 4 years earlier (~2028), and from the very beginning were designed to operate as agentic systems using the unified framework.\nThe first organisation is an agent design agency based in Sri Lanka and was started by 3 recent university graduates who were friends from different courses. They provide expertise in agentic system design for organisations around the world.\nThe second is a social enterprise focused on senior citizen education. Their platform is designed specifically for older people and uses agents to provide personalized learning experiences.\nThe third organisation is a supply chain organisation that started as a 'farm to table' operation using blockchain to bring more trust and lower costs. It has enabled a new ways of households and restaurants ordering and receiving foods and other grocery items so cheaply, it put the large supermarket chains out of business.\n\nWrite 200 words for each organisation, explaining how their agentic systems operate to deliver their products and services successfully. How have their agentic systems helped the people in the organisations? What other positive impacts have been witnessed?\n\nNow I have a deep understanding of the HUMAN Framework's 26 principles across its five clusters. Let me craft the three narratives.\n\n***\n\n## Org 1: Nexus Design Co. \u2014 Colombo, Sri Lanka\n\nThree graduates \u2014 one from computer science, one from philosophy, and one from industrial design \u2014 founded Nexus Design Co. in 2028 with a deliberately lean team of humans augmented by a sophisticated agent ecosystem built on the very framework they sell.[^1_1]\n\nTheir intake process begins with an **Exploration Agent** that interrogates each new client's problem before any solutio",
+            "frontmatter_present": false,
+            "ai_involvement_level": 3,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md"
+      },
+      "events": [],
+      "run_id": "95975814-1407-4227-b548-615a1cdb5db0",
+      "status": "COMPLETED",
+      "content": {
+        "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 0.0009629579726606607
+      },
+      "created_at": 1775627795,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md",
+            "is_external": true,
+            "author_type_hint": "external",
+            "default_epistemic_status": "exploratory"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": false,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": false,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": false,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": false,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md"
+      },
+      "events": [],
+      "run_id": "884f61b9-06e0-4da0-ad02-b33a374d63f3",
+      "status": "COMPLETED",
+      "content": {
+        "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 0.0006433330127038062
+      },
+      "created_at": 1775627796,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md",
+            "is_external": true,
+            "author_type_hint": "external",
+            "default_epistemic_status": "exploratory"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": false,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": false,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": false,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": false,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Failed to read file: [Errno 2] No such file or directory: '/Users/peteargent/knowledge/external/exploratory/AgenticSystemDesign-design-thinking.md'"
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf"
+      },
+      "events": [],
+      "run_id": "9d7b217d-9a45-4e57-b52d-2c61e021a677",
+      "status": "COMPLETED",
+      "content": {
+        "tags": [
+          "pdf",
+          "external",
+          "binary_content",
+          "chromium_generated",
+          "compressed_stream"
+        ],
+        "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+        "model": null,
+        "title": "Untitled PDF Document",
+        "author": null,
+        "is_pdf": true,
+        "run_id": null,
+        "agent_id": null,
+        "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+        "source_url": "unknown",
+        "author_type": "external",
+        "is_external": true,
+        "content_type": "external_article",
+        "retrieval_date": "2025-01-27",
+        "vector_indexed": true,
+        "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+        "ingestion_notes": "",
+        "lifecycle_state": "active",
+        "epistemic_status": "reference",
+        "freshness_policy": "review_after_90_days",
+        "discovery_context": null,
+        "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+        "frontmatter_present": false,
+        "ai_involvement_level": null,
+        "frontmatter_fields_inferred": [
+          "author_type",
+          "epistemic_status"
+        ]
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 31.777800084033515
+      },
+      "created_at": 1775627797,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "is_external": true,
+            "author_type_hint": "external",
+            "default_epistemic_status": "reference"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "author_type": "external",
+            "is_external": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "epistemic_status": "reference",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": true,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "chromium_generated",
+              "compressed_stream"
+            ],
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": true,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "chromium_generated",
+              "compressed_stream"
+            ],
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": null,
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2025-01-27",
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_90_days",
+            "discovery_context": null,
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": true,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "chromium_generated",
+              "compressed_stream"
+            ],
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": null,
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2025-01-27",
+            "vector_indexed": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_90_days",
+            "discovery_context": null,
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": true,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "chromium_generated",
+              "compressed_stream"
+            ],
+            "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": null,
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2025-01-27",
+            "vector_indexed": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_90_days",
+            "discovery_context": null,
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf"
+      },
+      "events": [],
+      "run_id": "576edd4f-cfc5-4f4e-84f0-ef38ad678a7c",
+      "status": "COMPLETED",
+      "content": {
+        "tags": [
+          "pdf",
+          "external",
+          "binary_content",
+          "compressed_stream",
+          "browser_generated"
+        ],
+        "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+        "model": null,
+        "title": "Untitled PDF Document",
+        "author": "unknown",
+        "is_pdf": true,
+        "run_id": null,
+        "agent_id": null,
+        "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+        "source_url": "unknown",
+        "author_type": "external",
+        "is_external": true,
+        "content_type": "external_article",
+        "retrieval_date": "2026-04-04",
+        "vector_indexed": true,
+        "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+        "ingestion_notes": "",
+        "lifecycle_state": "active",
+        "epistemic_status": "reference",
+        "freshness_policy": "review_after_30_days",
+        "discovery_context": "PDF file obtained via external document collection",
+        "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+        "frontmatter_present": false,
+        "ai_involvement_level": null,
+        "frontmatter_fields_inferred": [
+          "author_type",
+          "epistemic_status"
+        ]
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 49.57237983302912
+      },
+      "created_at": 1775627830,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "is_external": true,
+            "author_type_hint": "external",
+            "default_epistemic_status": "reference"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "author_type": "external",
+            "is_external": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "epistemic_status": "reference",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": true,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "compressed_stream",
+              "browser_generated"
+            ],
+            "is_pdf": true,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": true,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "compressed_stream",
+              "browser_generated"
+            ],
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": "unknown",
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2026-04-04",
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_30_days",
+            "discovery_context": "PDF file obtained via external document collection",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": true,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "compressed_stream",
+              "browser_generated"
+            ],
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": "unknown",
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2026-04-04",
+            "vector_indexed": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_30_days",
+            "discovery_context": "PDF file obtained via external document collection",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": true,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "tags": [
+              "pdf",
+              "external",
+              "binary_content",
+              "compressed_stream",
+              "browser_generated"
+            ],
+            "error": "Registration failed: the query has 30 placeholders but 29 parameters were passed",
+            "model": null,
+            "title": "Untitled PDF Document",
+            "author": "unknown",
+            "is_pdf": true,
+            "run_id": null,
+            "agent_id": null,
+            "file_path": "/Users/peteargent/knowledge/external/reference/ADHD at Work  Research Foundation for Neurodivergent UI Design Principles.pdf",
+            "source_url": "unknown",
+            "author_type": "external",
+            "is_external": true,
+            "content_type": "external_article",
+            "retrieval_date": "2026-04-04",
+            "vector_indexed": true,
+            "content_preview": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_",
+            "ingestion_notes": "",
+            "lifecycle_state": "active",
+            "epistemic_status": "reference",
+            "freshness_policy": "review_after_30_days",
+            "discovery_context": "PDF file obtained via external document collection",
+            "remaining_content": "%PDF-1.4\n%\ufffd\ufffd\ufffd\ufffd\n1 0 obj\n<</Creator (Chromium)\n/Producer (Skia/PDF m127)\n/CreationDate (D:20260404233157+00'00')\n/ModDate (D:20260404233157+00'00')>>\nendobj\n3 0 obj\n<</ca 1\n/BM /Normal>>\nendobj\n11 0 obj\n<</Filter /FlateDecode\n/Length 4594>> stream\nx\ufffd\ufffd]]\ufffd$\ufffd}\ufffd_Q\u03c1\ufffdJU\ufffd\ufffd\ufffdeavv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd'16`\ufffd\ufffdC\ufffd\ufffd\uaa92t\ufffd\ufffdS}k\ufffdc\ufffda\ufffd\ufffd{U\ufffd\ufffdG\ufffd{u\ufffd\ufffd\ufffd\ufffdOe*S\ufffd\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd~=\ufffd\ufffdU\ufffd?ucL\ufffdg\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffd~=4\ufffd\ufffd\ufffd9\ufffd\ufffd\u02ff]\ufffd\ufffd\ufffd\ufffd`\ufffd\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd>\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03df~|\ufffd\u02f7\ufffdT_\ufffd|\ufffd\ufffd|\ufffd\ufffd\ufffdV\ufffd\ufffd\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u028eM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\u007f\ufffdc\u05de\ufffd\ufffdU\ufffdz\ufffdG\ufffd\ufffd\ufffdR\ufffd\u028a\ufffd\ufffd\\\u0707\ufffd\ufffd\u05fa\ufffd1\u01ba\ufffd\ufffdx\ufffd\ufffd\ufffdMX\ufffd\ufffd\\<\ufffd\u0157\ufffd?\ufffd\ufffd\ufffds\ufffdW\ufffdf\ufffd\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffd?\ufffd&\ufffdy\ufffd_\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u04c8,\ufffd\t\ufffd\ufffd\u06a03\ufffd\ufffd(u\ufffd\ufffd\ufffdf\ufffd6\ufffd\ufffd:\ufffd~q#\ufffd\ufffd\u026c'}.^\ufffd\ufffd\ufffd\ufffd\ufffdb%\u02c0\ufffd\ufffdn\ufffd\ufffd\ufffd\ufffdA\ufffd\u0365\ufffduX\ufffd,\ufffd\ufffdo\ufffd\ufffd\\Vk\ufffd\ufffdufN\ufffd9\ufffd\ufffdJ\ufffd\rO\u0633\ufffd\ufffdw\ufffd_C-w}\ufffd1,\ufffd?\ufffd\ufffd\ufffd\u07d0>\ufffdyj\ufffdJk\ufffdA\ufffd\ufffd\ufffd\ufffd+\ufffdu\ufffd\ufffd`\ufffd\ufffd\ufffdh\u9005\ufffd\ufffdu\u02cbx\ufffdz\ufffd\ufffd\u0086\ufffd=F\ufffd\ufffd\\\ufffdqzW\ufffdU\ufffd\ufffd\ufffdy\ufffd\ufffdW\ufffd\ufffd\ufffdK\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\r\ufffd\ufffdR\ufffd3\ufffdn\ufffdhX\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdxV\ufffd\ufffdk\ufffd\ufffd*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd[l \u0527\ufffd\ufffd\ufffdO\u04f9hC\ufffd\ufffd\u0202\ufffd\ufffd\ufffd\ufffd[K\ufffd\ufffd+\ufffd\ufffd|\ufffd\ufffd\ufffd\u02b5C.\ufffd4\ufffd\u0636\ufffd\"\t?\ufffd\ufffd\ufffdR\ufffd\ufffdoUB\ufffdZ\r\ufffd\ufffdV\u00ea\ufffd\ufffd\ufffdm`yq\u7de4l\ufffd\u0456\ufffd\ufffd\ufffd\ufffd[\ufffdhD:\ufffd\ufffd\ufffdm;o\ufffd,\ufffd\ufffdFD\ufffd\ufffd2):\ufffd\ufffd\u07a3v\ufffd0gTIC\ufffdh\ufffd8\ufffdy8%Ek\r\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd#\ufffd8y\ufffd\ufffd\ufffd\ufffd\ufffd;h*\ufffd9\ufffd\tj\ufffd<(\ufffdk\ufffdo\ufffd\ufffd6'2\ufffd\ufffdNXXR\ufffd\n\ufffd\ufffd\ufffd\ufffd\r]?c\ufffdP\ufffd\ufffdB\ufffd\ufffd@\ufffd\ufffd~\ufffdJxeU\ufffd\ufffdV\ufffd\ufffd4\ufffdY*\ufffd\ufffd\ufffd\ufffd>\ufffd\ufffdz\ufffd\ufffdflxS\ufffd*\ufffd\ufffd\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd1/\ufffdF\ufffd\r\ufffd%y\ufffd6\n\ufffd\ufffdj`\ufffd\ufffd\ufffd\ufffd_n\t\ufffd\ufffdAVL\ufffd\ufffd \u0421)[y4T\ufffdM\ufffd\ufffd$m\ufffdiB6\ufffd\ufffd\ufffd\ufffdrf\ufffd\ufffd\u01e1\ufffd4\ufffd Sd\ufffd\ufffd\ufffdI\ufffd)\ufffd\ufffd\ufffd6\ufffdf\ufffdnL6\ufffd\ufffd\ufffdb\ufffdk,R\ufffd\ufffd\ufffd\u05e8n\ufffd\ufffd'\u0464\ufffd\ufffd\ufffd\ufffdP\ufffdg\u05f3P\ufffd\ufffd \ufffdH\ufffd_8Y_FH\u0447(\ufffd\ufc45\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffde\ufffd\n\ufffdX5\ufffd!w\ufffd\ufffd):7pq\ufffd:\ufffdi\u04a6.K-\"XL\ufffd\ufffdH07\ufffd\ufffdN\ufffd\ufffdv>8\ufffdZd\ufffd\ufffd\ufffd!\ufffd#\ufffd\ufffd\ufffd=g\u01d0Ywr\ufffd\ufffdVy\ufffdT\ufffdDq9\ufffd)\ufffd\ufffd9\ufffd\n\ufffdM\ufffd9(\ufffdOv\ufffdc\ufffd\ufffd\ufffd\ufffdv@\ufffd\ufffd\ufffd` B\ufffd!T7E\ufffd \u0132\ufffd\ufffdG\ufffd1H\ufffd\ufffd }\ufffd\ufffd;<t\ufffd\ufffdE<\ufffd\u0702*\ufffd\ufffd*`\ufffd\"\ufffdJ]\ufffd\ufffd \ufffd:\ufffd\ufffdt\ufffd\ufffd\ufffdy\ufffdJ\ufffd\ufffd(\ufffd!\u0613\ufffdS\n\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`Y7w\ufffdG\ufffd\ufffd\ufffdj\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\ufffd!]&n\ufffd\ufffd-\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd|3z\ufffd\ufffd\ufffdR\ufffd\ufffdU<\ufffd\ufffd\ufffd\ufffd\ufffd;P\ufffd0(\ufffd\r$\ufffddAd\ufffd-\ufffd\ufffd\ufffd\u07fd4\tJ\u0125\ufffd\ufffd8\ufffd\ufffd\ufffd\ufffd\u0482$<\ufffd\ufffd#9\ufffd\ufffd\ufffd\ufffdH\ufffd[\ufffd\ufffd\ufffdcJ?\ufffdIyBd\ufffd\ufffdG^\ufffdj%\ufffd*1\ufffd\ufffd\ufffd\ufffd>\ufffd\tGzY\ufffd`\ufffdG\ufffdv>\ufffd4cwf((\ufffd\ufffd\ufffd1\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdI\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\"$\ufffd'\ufffd\ufffd8\ufffd\ufffd4\ufffdw\ufffd\u40b8h\ufffd\ufffd@+@Z\ufffdIR\ufffdU\ufffd0\ufffd\ufffdP\ufffd\ufffd\ufffd\ufffd\ufffdbD\ufffd\ufffd/\ufffd\ufffd T\ufffdI@\ufffd0\ufffd\u0678\ufffd\ufffdN\ufffd=\ufffd\ufffd\u9016\ufffd\ufffd-\"\ufffd\ufffd\ufffd\ufffdUD3\u0686\ufffdh\ufffd\ufffd\u280a\ufffdd\ufffd\ufffdd\ufffd\u015d\ufffdOrj\ufffd,\ufffdL\rc\ufffd\ufffd@\ufffd:J*\"G\ufffd\ufffd\ufffda\ufffd\ufffdwO\t\u024e\ufffd\ufffd4\ufffd4\ufffd&Y\ufffd\ufffd\ufffde$\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd96\ufffd0\ufffd\ufffdg \ufffdB \u0475\ufffd\u047a\ufffdv3\ufffdpfm\ufffdfOJ;\ufffd\ufffd\ufffd*N|v\ufffd\ufffdu\ufffd\ufffd8\u007f\ufffd5\ufffd\ufffd\u05a9\ufffd\ufffd\u054fix\u053b-L\ufffd\ufffd\ufffd@\ufffd \ufffd\ufffd\ufffd\ufffd%\ufffdz+\ufffd\ufffd\ufffd\u0150q\u00d4R\ufffd4\n\ufffd\ufffd$enTn\ufffd\ufffd\ufffd,\ufffdH\u00b5nk\\`.\ufffd\ufffd\ufffdw\ufffdsL^\ufffdA\u0754\ufffdB\ufffd#Sp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\n,N\u0305s\ufffd)yHPq0\ufffd!d7\ufffd\noF\ufffdn@U7\ufffd\ufffdW\ufffdR\ufffd+\ufffd\ufffd\ufffd*\ufffd\ufffdh\u04d96\ufffd\ufffd\ufffd\ufffdd\ufffd\ufffd\ufffd\ufffd\u0521r\ufffd\r\ufffdk\ufffd7\ufffd9\ufffd\ufffd\ufffd\ufffdS\ufffd<\ufffdu\ufffd<dTl'\ufffd|Y\ufffd9\ufffd\ufffdp6\ufffd&}\ufffd?\ufffdD\ufffd\ufffdMj\ufffd\ufffd\ufffd\ufffdh~UwU$\ufffd\ufffd\ufffd5\ufffdt$p \ufffd\nwA\ufffdD\ufffd\ufffd3bK8\ufffd\ufffd[.D\ufffd`\ufffd8\ufffd\ufffdr\ufffdW\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffd\t\ufffd\ufffdN\ufffd\ufffd\u068b8\ufffd_S",
+            "frontmatter_present": false,
+            "ai_involvement_level": null,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    },
+    {
+      "audio": [],
+      "files": [],
+      "input": {
+        "file_path": "/Users/peteargent/knowledge/work-product/test.md"
+      },
+      "images": [],
+      "run_id": "00bdef8d-f020-44aa-badf-f742b1361867",
+      "status": "COMPLETED",
+      "videos": [],
+      "content": {
+        "error": "Classification failed: Expecting value: line 1 column 1 (char 0)",
+        "is_pdf": false,
+        "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+        "author_type": "ai_collaborated",
+        "is_external": false,
+        "content_preview": "",
+        "epistemic_status": "draft",
+        "remaining_content": "",
+        "frontmatter_present": false,
+        "frontmatter_fields_inferred": [
+          "author_type",
+          "epistemic_status"
+        ]
+      },
+      "metrics": {
+        "steps": {},
+        "duration": 26.122813208959997
+      },
+      "created_at": 1775627881,
+      "session_id": "3e1a0635-7247-46d8-b8e8-3b3f7dbfda4a",
+      "workflow_id": "librarian-ingestion-pipeline",
+      "content_type": "str",
+      "step_results": [
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "is_external": false,
+            "author_type_hint": "ai_collaborated",
+            "default_epistemic_status": "draft"
+          },
+          "metrics": null,
+          "step_id": "cc1949d8-e3df-46f3-b469-b5fc8efe0c94",
+          "success": true,
+          "step_name": "parse_path",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_path",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "",
+            "epistemic_status": "draft",
+            "remaining_content": "",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "23f4775e-e58b-4882-970b-489ed0c056f9",
+          "success": true,
+          "step_name": "parse_frontmatter",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "parse_frontmatter",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Classification failed: Expecting value: line 1 column 1 (char 0)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "",
+            "epistemic_status": "draft",
+            "remaining_content": "",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "1e5d8099-182d-4a90-a126-16b8cc6b07e7",
+          "success": false,
+          "step_name": "classify",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "classify_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Classification failed: Expecting value: line 1 column 1 (char 0)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "",
+            "epistemic_status": "draft",
+            "remaining_content": "",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "aeeb0a7d-9623-40f2-a193-771d885b235f",
+          "success": false,
+          "step_name": "extract_metadata",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "extract_metadata",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Classification failed: Expecting value: line 1 column 1 (char 0)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "",
+            "epistemic_status": "draft",
+            "remaining_content": "",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "e37a42dd-f1cc-491d-a701-101279e5359b",
+          "success": false,
+          "step_name": "index",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "index_document",
+          "executor_type": "function"
+        },
+        {
+          "stop": false,
+          "audio": null,
+          "error": null,
+          "files": null,
+          "images": null,
+          "videos": null,
+          "content": {
+            "error": "Classification failed: Expecting value: line 1 column 1 (char 0)",
+            "is_pdf": false,
+            "file_path": "/Users/peteargent/knowledge/work-product/test.md",
+            "author_type": "ai_collaborated",
+            "is_external": false,
+            "content_preview": "",
+            "epistemic_status": "draft",
+            "remaining_content": "",
+            "frontmatter_present": false,
+            "frontmatter_fields_inferred": [
+              "author_type",
+              "epistemic_status"
+            ]
+          },
+          "metrics": null,
+          "step_id": "b0b91d85-96c5-4b12-b327-2868c1394793",
+          "success": false,
+          "step_name": "register",
+          "step_type": "Step",
+          "step_run_id": null,
+          "executor_name": "register_document",
+          "executor_type": "function"
+        }
+      ],
+      "workflow_name": "Librarian Ingestion Pipeline"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-08T05:55:25+00:00",
+  "updated_at": "2026-04-08T05:58:27+00:00"
+}

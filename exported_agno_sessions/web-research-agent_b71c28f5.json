@@ -1,0 +1,251 @@
+{
+  "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+  "session_type": "agent",
+  "agent_id": "web-research-agent",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 608,
+            "total_tokens": 890,
+            "output_tokens": 282,
+            "provider_metrics": {
+              "total_duration": 8809597458
+            }
+          }
+        ],
+        "session_summary_model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 358,
+            "total_tokens": 805,
+            "output_tokens": 447,
+            "provider_metrics": {
+              "total_duration": 11375725606
+            }
+          }
+        ]
+      },
+      "input_tokens": 966,
+      "total_tokens": 1695,
+      "output_tokens": 729
+    }
+  },
+  "agent_data": {
+    "name": "Web Research Agent",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "web-research-agent"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Which tools do you have access to?"
+      },
+      "model": "glm-5.1:cloud",
+      "events": [
+        {
+          "event": "RunStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108118,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108118,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestCompleted",
+          "model": "glm-5.1:cloud",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108127,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+          "input_tokens": 608,
+          "total_tokens": 890,
+          "output_tokens": 282,
+          "model_provider": "Ollama",
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "time_to_first_token": 1.8861431250115857
+        },
+        {
+          "event": "RunContentCompleted",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108127,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644"
+        },
+        {
+          "event": "SessionSummaryStarted",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108127,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644"
+        },
+        {
+          "event": "SessionSummaryCompleted",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108139,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644"
+        },
+        {
+          "event": "RunCompleted",
+          "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+          "content": "Here are the tools I have access to:\n\n1. **get_top_hackernews_stories** \u2014 Fetches the top stories from Hacker News. You can specify how many stories to return (defaults to 10).\n\n2. **get_user_details** \u2014 Retrieves details about a Hacker News user by their username.\n\n3. **store_task_output** \u2014 Stores the output of a completed task in TypeDB for later retrieval. Requires a task name (a short, unique identifier) and the full text output/result to persist.\n\n4. **fetch_task_output** \u2014 Retrieves a previously stored task output from TypeDB by its task name.\n\n5. **list_task_outputs** \u2014 Lists all task names that have stored outputs in TypeDB.\n\n6. **run_typeql_query** \u2014 Runs a read-only (match/fetch) TypeQL query directly against TypeDB. This is for advanced retrieval beyond stored task outputs. It cannot be used for write queries (use `store_task_output` for writes).\n\n---\n\nIn summary, I can:\n- **Browse Hacker News** (top stories & user details)\n- **Store & retrieve task outputs** in TypeDB\n- **Run TypeQL queries** for advanced data retrieval from TypeDB\n\nLet me know how I can help!",
+          "metrics": {
+            "details": {
+              "model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 608,
+                  "total_tokens": 890,
+                  "output_tokens": 282,
+                  "provider_metrics": {
+                    "total_duration": 8809597458
+                  }
+                }
+              ],
+              "session_summary_model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 358,
+                  "total_tokens": 805,
+                  "output_tokens": 447,
+                  "provider_metrics": {
+                    "total_duration": 11375725606
+                  }
+                }
+              ]
+            },
+            "duration": 21.20553529204335,
+            "input_tokens": 966,
+            "total_tokens": 1695,
+            "output_tokens": 729,
+            "time_to_first_token": 1.5129045830108225
+          },
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108139,
+          "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+          "content_type": "str",
+          "session_state": {}
+        }
+      ],
+      "run_id": "880d1301-4108-4f4e-8f86-bd3723422e40",
+      "status": "COMPLETED",
+      "content": "Here are the tools I have access to:\n\n1. **get_top_hackernews_stories** \u2014 Fetches the top stories from Hacker News. You can specify how many stories to return (defaults to 10).\n\n2. **get_user_details** \u2014 Retrieves details about a Hacker News user by their username.\n\n3. **store_task_output** \u2014 Stores the output of a completed task in TypeDB for later retrieval. Requires a task name (a short, unique identifier) and the full text output/result to persist.\n\n4. **fetch_task_output** \u2014 Retrieves a previously stored task output from TypeDB by its task name.\n\n5. **list_task_outputs** \u2014 Lists all task names that have stored outputs in TypeDB.\n\n6. **run_typeql_query** \u2014 Runs a read-only (match/fetch) TypeQL query directly against TypeDB. This is for advanced retrieval beyond stored task outputs. It cannot be used for write queries (use `store_task_output` for writes).\n\n---\n\nIn summary, I can:\n- **Browse Hacker News** (top stories & user details)\n- **Store & retrieve task outputs** in TypeDB\n- **Run TypeQL queries** for advanced data retrieval from TypeDB\n\nLet me know how I can help!",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 608,
+              "total_tokens": 890,
+              "output_tokens": 282,
+              "provider_metrics": {
+                "total_duration": 8809597458
+              }
+            }
+          ],
+          "session_summary_model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 358,
+              "total_tokens": 805,
+              "output_tokens": 447,
+              "provider_metrics": {
+                "total_duration": 11375725606
+              }
+            }
+          ]
+        },
+        "duration": 21.20553529204335,
+        "input_tokens": 966,
+        "total_tokens": 1695,
+        "output_tokens": 729,
+        "time_to_first_token": 1.5129045830108225
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "web-research-agent",
+      "messages": [
+        {
+          "id": "39eba390-b3c3-4972-8147-33d5f1e8dad3",
+          "role": "system",
+          "content": "<additional_information>\n- Use markdown to format your answers.\n- The current time is 2026-04-25 19:08:38.431073.\n</additional_information>",
+          "created_at": 1777108118,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "9d120cd4-be44-4c2f-ac06-dd24b9f48428",
+          "role": "user",
+          "content": "Which tools do you have access to?",
+          "created_at": 1777108118,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "b86c3e63-68a8-44e7-81c6-6ee48d487ae4",
+          "role": "assistant",
+          "content": "Here are the tools I have access to:\n\n1. **get_top_hackernews_stories** \u2014 Fetches the top stories from Hacker News. You can specify how many stories to return (defaults to 10).\n\n2. **get_user_details** \u2014 Retrieves details about a Hacker News user by their username.\n\n3. **store_task_output** \u2014 Stores the output of a completed task in TypeDB for later retrieval. Requires a task name (a short, unique identifier) and the full text output/result to persist.\n\n4. **fetch_task_output** \u2014 Retrieves a previously stored task output from TypeDB by its task name.\n\n5. **list_task_outputs** \u2014 Lists all task names that have stored outputs in TypeDB.\n\n6. **run_typeql_query** \u2014 Runs a read-only (match/fetch) TypeQL query directly against TypeDB. This is for advanced retrieval beyond stored task outputs. It cannot be used for write queries (use `store_task_output` for writes).\n\n---\n\nIn summary, I can:\n- **Browse Hacker News** (top stories & user details)\n- **Store & retrieve task outputs** in TypeDB\n- **Run TypeQL queries** for advanced data retrieval from TypeDB\n\nLet me know how I can help!",
+          "metrics": {
+            "input_tokens": 608,
+            "total_tokens": 890,
+            "output_tokens": 282,
+            "provider_metrics": {
+              "total_duration": 8809597458
+            },
+            "time_to_first_token": 1.8861431250115857
+          },
+          "created_at": 1777108118,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Web Research Agent",
+      "created_at": 1777108118,
+      "session_id": "b71c28f5-4291-4b08-b4c5-e402aa83c644",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-25T09:08:38+00:00",
+  "updated_at": "2026-04-25T09:08:38+00:00"
+}

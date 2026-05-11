@@ -1,0 +1,8 @@
+# Perplexity Chat Analysis Pipeline
+# Install: pip install -r requirements.txt
+
+python-frontmatter>=1.1.0
+agno>=2.5
+psycopg[binary]>=3.1
+sqlalchemy>=2.0
+python-dotenv>=1.0

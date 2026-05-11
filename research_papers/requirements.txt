@@ -1,0 +1,8 @@
+# Research Papers Knowledge Base
+# Install: pip install -r requirements.txt
+
+markitdown[all]>=0.1.5
+agno>=2.5
+psycopg[binary]>=3.1
+sqlalchemy>=2.0
+python-dotenv>=1.0

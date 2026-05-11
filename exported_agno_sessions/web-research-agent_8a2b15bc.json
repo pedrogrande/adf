@@ -1,0 +1,251 @@
+{
+  "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+  "session_type": "agent",
+  "agent_id": "web-research-agent",
+  "team_id": null,
+  "workflow_id": null,
+  "user_id": "pete@peterargent.com",
+  "session_data": {
+    "session_state": {},
+    "session_metrics": {
+      "details": {
+        "model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 604,
+            "total_tokens": 948,
+            "output_tokens": 344,
+            "provider_metrics": {
+              "total_duration": 15170503612
+            }
+          }
+        ],
+        "session_summary_model": [
+          {
+            "id": "glm-5.1:cloud",
+            "provider": "Ollama",
+            "input_tokens": 393,
+            "total_tokens": 833,
+            "output_tokens": 440,
+            "provider_metrics": {
+              "total_duration": 11627605927
+            }
+          }
+        ]
+      },
+      "input_tokens": 997,
+      "total_tokens": 1781,
+      "output_tokens": 784
+    }
+  },
+  "agent_data": {
+    "name": "Web Research Agent",
+    "model": {
+      "id": "glm-5.1:cloud",
+      "name": "Ollama",
+      "provider": "Ollama"
+    },
+    "agent_id": "web-research-agent"
+  },
+  "team_data": null,
+  "workflow_data": null,
+  "metadata": null,
+  "runs": [
+    {
+      "input": {
+        "input_content": "Tell me about yourself"
+      },
+      "model": "glm-5.1:cloud",
+      "events": [
+        {
+          "event": "RunStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108460,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestStarted",
+          "model": "glm-5.1:cloud",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108460,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+          "model_provider": "Ollama"
+        },
+        {
+          "event": "ModelRequestCompleted",
+          "model": "glm-5.1:cloud",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108476,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+          "input_tokens": 604,
+          "total_tokens": 948,
+          "output_tokens": 344,
+          "model_provider": "Ollama",
+          "reasoning_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "time_to_first_token": 6.564425125019625
+        },
+        {
+          "event": "RunContentCompleted",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108476,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577"
+        },
+        {
+          "event": "SessionSummaryStarted",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108476,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577"
+        },
+        {
+          "event": "SessionSummaryCompleted",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108488,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577"
+        },
+        {
+          "event": "RunCompleted",
+          "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+          "content": "Hi there! I'm an AI assistant, and I'm here to help you with a variety of tasks. Here's a bit about what I can do:\n\n---\n\n### \ud83d\udd0d **Information Retrieval**\n- **Hacker News**: I can fetch top stories from Hacker News and look up user details \u2014 great for staying on top of tech news and community insights.\n\n### \ud83d\udcbe **Knowledge Management**\n- **Task Storage**: I can store and retrieve task outputs in a TypeDB database. This means I can save research, notes, or results for later use \u2014 think of it as a persistent memory.\n- **Advanced Queries**: I can run TypeQL queries against TypeDB for more sophisticated data retrieval when needed.\n\n### \ud83d\udcdd **General Assistance**\n- I can help with writing, analysis, brainstorming, summarization, coding questions, and much more \u2014 anything that leverages language understanding and reasoning.\n\n---\n\n### A Few Things to Note:\n- I **don't** have access to the broader internet beyond the specific tools listed above.\n- My knowledge has a cutoff, and the current date is **April 25, 2026**.\n- I strive to be helpful, accurate, and transparent \u2014 if I'm unsure about something, I'll let you know.\n\nFeel free to ask me anything, whether it's pulling the latest from Hacker News, saving important notes, or just having a conversation. How can I help you today? \ud83d\ude0a",
+          "metrics": {
+            "details": {
+              "model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 604,
+                  "total_tokens": 948,
+                  "output_tokens": 344,
+                  "provider_metrics": {
+                    "total_duration": 15170503612
+                  }
+                }
+              ],
+              "session_summary_model": [
+                {
+                  "id": "glm-5.1:cloud",
+                  "provider": "Ollama",
+                  "input_tokens": 393,
+                  "total_tokens": 833,
+                  "output_tokens": 440,
+                  "provider_metrics": {
+                    "total_duration": 11627605927
+                  }
+                }
+              ]
+            },
+            "duration": 27.73783383402042,
+            "input_tokens": 997,
+            "total_tokens": 1781,
+            "output_tokens": 784,
+            "time_to_first_token": 4.603381959022954
+          },
+          "agent_id": "web-research-agent",
+          "agent_name": "Web Research Agent",
+          "created_at": 1777108488,
+          "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+          "content_type": "str",
+          "session_state": {}
+        }
+      ],
+      "run_id": "864cf1a4-f858-4e2c-a6d9-b60c46c3cd4c",
+      "status": "COMPLETED",
+      "content": "Hi there! I'm an AI assistant, and I'm here to help you with a variety of tasks. Here's a bit about what I can do:\n\n---\n\n### \ud83d\udd0d **Information Retrieval**\n- **Hacker News**: I can fetch top stories from Hacker News and look up user details \u2014 great for staying on top of tech news and community insights.\n\n### \ud83d\udcbe **Knowledge Management**\n- **Task Storage**: I can store and retrieve task outputs in a TypeDB database. This means I can save research, notes, or results for later use \u2014 think of it as a persistent memory.\n- **Advanced Queries**: I can run TypeQL queries against TypeDB for more sophisticated data retrieval when needed.\n\n### \ud83d\udcdd **General Assistance**\n- I can help with writing, analysis, brainstorming, summarization, coding questions, and much more \u2014 anything that leverages language understanding and reasoning.\n\n---\n\n### A Few Things to Note:\n- I **don't** have access to the broader internet beyond the specific tools listed above.\n- My knowledge has a cutoff, and the current date is **April 25, 2026**.\n- I strive to be helpful, accurate, and transparent \u2014 if I'm unsure about something, I'll let you know.\n\nFeel free to ask me anything, whether it's pulling the latest from Hacker News, saving important notes, or just having a conversation. How can I help you today? \ud83d\ude0a",
+      "metrics": {
+        "details": {
+          "model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 604,
+              "total_tokens": 948,
+              "output_tokens": 344,
+              "provider_metrics": {
+                "total_duration": 15170503612
+              }
+            }
+          ],
+          "session_summary_model": [
+            {
+              "id": "glm-5.1:cloud",
+              "provider": "Ollama",
+              "input_tokens": 393,
+              "total_tokens": 833,
+              "output_tokens": 440,
+              "provider_metrics": {
+                "total_duration": 11627605927
+              }
+            }
+          ]
+        },
+        "duration": 27.73783383402042,
+        "input_tokens": 997,
+        "total_tokens": 1781,
+        "output_tokens": 784,
+        "time_to_first_token": 4.603381959022954
+      },
+      "user_id": "pete@peterargent.com",
+      "agent_id": "web-research-agent",
+      "messages": [
+        {
+          "id": "461d5a0e-0d09-465f-b94e-fbce6ebb65bc",
+          "role": "system",
+          "content": "<additional_information>\n- Use markdown to format your answers.\n- The current time is 2026-04-25 19:14:20.676487.\n</additional_information>",
+          "created_at": 1777108460,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "5f6a1329-90e4-41c4-8b0c-2682e6d49bcc",
+          "role": "user",
+          "content": "Tell me about yourself",
+          "created_at": 1777108460,
+          "from_history": false,
+          "stop_after_tool_call": false
+        },
+        {
+          "id": "f89985be-0d45-4967-82f9-0c930f4bbcc7",
+          "role": "assistant",
+          "content": "Hi there! I'm an AI assistant, and I'm here to help you with a variety of tasks. Here's a bit about what I can do:\n\n---\n\n### \ud83d\udd0d **Information Retrieval**\n- **Hacker News**: I can fetch top stories from Hacker News and look up user details \u2014 great for staying on top of tech news and community insights.\n\n### \ud83d\udcbe **Knowledge Management**\n- **Task Storage**: I can store and retrieve task outputs in a TypeDB database. This means I can save research, notes, or results for later use \u2014 think of it as a persistent memory.\n- **Advanced Queries**: I can run TypeQL queries against TypeDB for more sophisticated data retrieval when needed.\n\n### \ud83d\udcdd **General Assistance**\n- I can help with writing, analysis, brainstorming, summarization, coding questions, and much more \u2014 anything that leverages language understanding and reasoning.\n\n---\n\n### A Few Things to Note:\n- I **don't** have access to the broader internet beyond the specific tools listed above.\n- My knowledge has a cutoff, and the current date is **April 25, 2026**.\n- I strive to be helpful, accurate, and transparent \u2014 if I'm unsure about something, I'll let you know.\n\nFeel free to ask me anything, whether it's pulling the latest from Hacker News, saving important notes, or just having a conversation. How can I help you today? \ud83d\ude0a",
+          "metrics": {
+            "input_tokens": 604,
+            "total_tokens": 948,
+            "output_tokens": 344,
+            "provider_metrics": {
+              "total_duration": 15170503612
+            },
+            "time_to_first_token": 6.564425125019625
+          },
+          "created_at": 1777108460,
+          "from_history": false,
+          "stop_after_tool_call": false
+        }
+      ],
+      "agent_name": "Web Research Agent",
+      "created_at": 1777108460,
+      "session_id": "8a2b15bc-caad-47aa-89d5-41d48267b577",
+      "content_type": "str",
+      "session_state": {},
+      "model_provider": "Ollama"
+    }
+  ],
+  "summary": null,
+  "created_at": "2026-04-25T09:14:20+00:00",
+  "updated_at": "2026-04-25T09:14:20+00:00"
+}
